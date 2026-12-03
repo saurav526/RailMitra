@@ -1,0 +1,2264 @@
+{
+  "directed": true,
+  "multigraph": true,
+  "graph": {},
+  "nodes": [
+    {
+      "name": "Chhatrapati Shivaji Maharaj Terminus",
+      "state": "Maharashtra",
+      "zone": "CR",
+      "latitude": 18.9398,
+      "longitude": 72.8355,
+      "id": "CSMT"
+    },
+    {
+      "name": "Dadar",
+      "state": "Maharashtra",
+      "zone": "CR",
+      "latitude": 19.0178,
+      "longitude": 72.8428,
+      "id": "DR"
+    },
+    {
+      "name": "Thane",
+      "state": "Maharashtra",
+      "zone": "CR",
+      "latitude": 19.186,
+      "longitude": 72.9759,
+      "id": "TNA"
+    },
+    {
+      "name": "Kalyan Junction",
+      "state": "Maharashtra",
+      "zone": "CR",
+      "latitude": 19.235,
+      "longitude": 73.1305,
+      "id": "KYN"
+    },
+    {
+      "name": "Karjat",
+      "state": "Maharashtra",
+      "zone": "CR",
+      "latitude": 18.9107,
+      "longitude": 73.3204,
+      "id": "KJT"
+    },
+    {
+      "name": "Lonavala",
+      "state": "Maharashtra",
+      "zone": "CR",
+      "latitude": 18.7481,
+      "longitude": 73.4072,
+      "id": "LNL"
+    },
+    {
+      "name": "Pune Junction",
+      "state": "Maharashtra",
+      "zone": "CR",
+      "latitude": 18.5289,
+      "longitude": 73.8744,
+      "id": "PUNE"
+    },
+    {
+      "name": "Solapur",
+      "state": "Maharashtra",
+      "zone": "CR",
+      "latitude": 17.6599,
+      "longitude": 75.9064,
+      "id": "SUR"
+    },
+    {
+      "name": "Daund Junction",
+      "state": "Maharashtra",
+      "zone": "CR",
+      "latitude": 18.4636,
+      "longitude": 74.5812,
+      "id": "DD"
+    },
+    {
+      "name": "Manmad Junction",
+      "state": "Maharashtra",
+      "zone": "CR",
+      "latitude": 20.255,
+      "longitude": 74.4394,
+      "id": "MMR"
+    },
+    {
+      "name": "Bhusaval Junction",
+      "state": "Maharashtra",
+      "zone": "CR",
+      "latitude": 21.0457,
+      "longitude": 75.7851,
+      "id": "BSL"
+    },
+    {
+      "name": "Nagpur Junction",
+      "state": "Maharashtra",
+      "zone": "CR",
+      "latitude": 21.152,
+      "longitude": 79.0888,
+      "id": "NGP"
+    },
+    {
+      "name": "Mumbai Central",
+      "state": "Maharashtra",
+      "zone": "WR",
+      "latitude": 18.9696,
+      "longitude": 72.8194,
+      "id": "BCT"
+    },
+    {
+      "name": "Bandra Terminus",
+      "state": "Maharashtra",
+      "zone": "WR",
+      "latitude": 19.0607,
+      "longitude": 72.8407,
+      "id": "BDTS"
+    },
+    {
+      "name": "Borivali",
+      "state": "Maharashtra",
+      "zone": "WR",
+      "latitude": 19.2291,
+      "longitude": 72.8573,
+      "id": "BVI"
+    },
+    {
+      "name": "Vapi",
+      "state": "Gujarat",
+      "zone": "WR",
+      "latitude": 20.3718,
+      "longitude": 72.9056,
+      "id": "VAPI"
+    },
+    {
+      "name": "Surat",
+      "state": "Gujarat",
+      "zone": "WR",
+      "latitude": 21.2049,
+      "longitude": 72.8411,
+      "id": "ST"
+    },
+    {
+      "name": "Vadodara Junction",
+      "state": "Gujarat",
+      "zone": "WR",
+      "latitude": 22.3106,
+      "longitude": 73.1812,
+      "id": "BRC"
+    },
+    {
+      "name": "Ahmedabad Junction",
+      "state": "Gujarat",
+      "zone": "WR",
+      "latitude": 23.0265,
+      "longitude": 72.601,
+      "id": "ADI"
+    },
+    {
+      "name": "Gandhinagar Capital",
+      "state": "Gujarat",
+      "zone": "WR",
+      "latitude": 23.2225,
+      "longitude": 72.6348,
+      "id": "GNC"
+    },
+    {
+      "name": "Rajkot Junction",
+      "state": "Gujarat",
+      "zone": "WR",
+      "latitude": 22.3108,
+      "longitude": 70.8022,
+      "id": "RJT"
+    },
+    {
+      "name": "Ratlam Junction",
+      "state": "MP",
+      "zone": "WR",
+      "latitude": 23.3413,
+      "longitude": 75.0496,
+      "id": "RTM"
+    },
+    {
+      "name": "Nagda Junction",
+      "state": "MP",
+      "zone": "WR",
+      "latitude": 23.4578,
+      "longitude": 75.4177,
+      "id": "NAD"
+    },
+    {
+      "name": "Kota Junction",
+      "state": "Rajasthan",
+      "zone": "WCR",
+      "latitude": 25.2232,
+      "longitude": 75.8811,
+      "id": "KOTA"
+    },
+    {
+      "name": "Sawai Madhopur",
+      "state": "Rajasthan",
+      "zone": "WCR",
+      "latitude": 26.0173,
+      "longitude": 76.356,
+      "id": "SWM"
+    },
+    {
+      "name": "Mathura Junction",
+      "state": "UP",
+      "zone": "NCR",
+      "latitude": 27.4767,
+      "longitude": 77.673,
+      "id": "MTJ"
+    },
+    {
+      "name": "Agra Cantt",
+      "state": "UP",
+      "zone": "NCR",
+      "latitude": 27.1578,
+      "longitude": 77.9904,
+      "id": "AGC"
+    },
+    {
+      "name": "Gwalior Junction",
+      "state": "MP",
+      "zone": "NCR",
+      "latitude": 26.2143,
+      "longitude": 78.1814,
+      "id": "GWL"
+    },
+    {
+      "name": "Virangana Lakshmibai Jhansi",
+      "state": "UP",
+      "zone": "NCR",
+      "latitude": 25.4417,
+      "longitude": 78.5553,
+      "id": "VGLJ"
+    },
+    {
+      "name": "Bhopal Junction",
+      "state": "MP",
+      "zone": "WCR",
+      "latitude": 23.2683,
+      "longitude": 77.4133,
+      "id": "BPL"
+    },
+    {
+      "name": "Rani Kamalapati",
+      "state": "MP",
+      "zone": "WCR",
+      "latitude": 23.2211,
+      "longitude": 77.4395,
+      "id": "RKMP"
+    },
+    {
+      "name": "Itarsi Junction",
+      "state": "MP",
+      "zone": "WCR",
+      "latitude": 22.6085,
+      "longitude": 77.7686,
+      "id": "ET"
+    },
+    {
+      "name": "Hazrat Nizamuddin",
+      "state": "Delhi",
+      "zone": "NR",
+      "latitude": 28.5889,
+      "longitude": 77.2536,
+      "id": "NZM"
+    },
+    {
+      "name": "New Delhi",
+      "state": "Delhi",
+      "zone": "NR",
+      "latitude": 28.6429,
+      "longitude": 77.2191,
+      "id": "NDLS"
+    },
+    {
+      "name": "Jaipur Junction",
+      "state": "Rajasthan",
+      "zone": "NWR",
+      "latitude": 26.9196,
+      "longitude": 75.7878,
+      "id": "JP"
+    },
+    {
+      "name": "Ajmer Junction",
+      "state": "Rajasthan",
+      "zone": "NWR",
+      "latitude": 26.4563,
+      "longitude": 74.6377,
+      "id": "AII"
+    },
+    {
+      "name": "Rewari Junction",
+      "state": "Haryana",
+      "zone": "NWR",
+      "latitude": 28.1983,
+      "longitude": 76.6122,
+      "id": "RE"
+    },
+    {
+      "name": "Gurugram",
+      "state": "Haryana",
+      "zone": "NR",
+      "latitude": 28.49,
+      "longitude": 77.011,
+      "id": "GGN"
+    },
+    {
+      "name": "Alwar",
+      "state": "Rajasthan",
+      "zone": "NWR",
+      "latitude": 27.553,
+      "longitude": 76.6346,
+      "id": "ALW"
+    },
+    {
+      "name": "Kanpur Central",
+      "state": "UP",
+      "zone": "NCR",
+      "latitude": 26.4539,
+      "longitude": 80.3511,
+      "id": "CNB"
+    },
+    {
+      "name": "Prayagraj Junction",
+      "state": "UP",
+      "zone": "NCR",
+      "latitude": 25.4449,
+      "longitude": 81.8295,
+      "id": "PRYJ"
+    },
+    {
+      "name": "Pt. Deen Dayal Upadhyaya Jn",
+      "state": "UP",
+      "zone": "ECR",
+      "latitude": 25.2801,
+      "longitude": 83.119,
+      "id": "DDU"
+    },
+    {
+      "name": "Varanasi Junction",
+      "state": "UP",
+      "zone": "NR",
+      "latitude": 25.327,
+      "longitude": 82.9873,
+      "id": "BSB"
+    },
+    {
+      "name": "Lucknow Charbagh",
+      "state": "UP",
+      "zone": "NR",
+      "latitude": 26.8318,
+      "longitude": 80.9212,
+      "id": "LKO"
+    },
+    {
+      "name": "Patna Junction",
+      "state": "Bihar",
+      "zone": "ECR",
+      "latitude": 25.6033,
+      "longitude": 85.1376,
+      "id": "PNBE"
+    },
+    {
+      "name": "Gaya Junction",
+      "state": "Bihar",
+      "zone": "ECR",
+      "latitude": 24.8035,
+      "longitude": 84.999,
+      "id": "GAYA"
+    },
+    {
+      "name": "Dhanbad Junction",
+      "state": "Jharkhand",
+      "zone": "ECR",
+      "latitude": 23.7916,
+      "longitude": 86.4293,
+      "id": "DHN"
+    },
+    {
+      "name": "Asansol Junction",
+      "state": "West Bengal",
+      "zone": "ER",
+      "latitude": 23.6914,
+      "longitude": 86.9765,
+      "id": "ASN"
+    },
+    {
+      "name": "Howrah Junction",
+      "state": "West Bengal",
+      "zone": "ER",
+      "latitude": 22.5839,
+      "longitude": 88.3426,
+      "id": "HWH"
+    },
+    {
+      "name": "Kolkata Terminal",
+      "state": "West Bengal",
+      "zone": "ER",
+      "latitude": 22.6012,
+      "longitude": 88.3834,
+      "id": "KOAA"
+    },
+    {
+      "name": "Puratchi Thalaivar Dr. MGR Chennai Central",
+      "state": "Tamil Nadu",
+      "zone": "SR",
+      "latitude": 13.0827,
+      "longitude": 80.275,
+      "id": "MAS"
+    },
+    {
+      "name": "Arakkonam Junction",
+      "state": "Tamil Nadu",
+      "zone": "SR",
+      "latitude": 13.0821,
+      "longitude": 79.6695,
+      "id": "AJJ"
+    },
+    {
+      "name": "Katpadi Junction",
+      "state": "Tamil Nadu",
+      "zone": "SR",
+      "latitude": 12.9718,
+      "longitude": 79.1382,
+      "id": "KPD"
+    },
+    {
+      "name": "Jolarpettai Junction",
+      "state": "Tamil Nadu",
+      "zone": "SR",
+      "latitude": 12.5673,
+      "longitude": 78.5734,
+      "id": "JTJ"
+    },
+    {
+      "name": "Krishnarajapuram",
+      "state": "Karnataka",
+      "zone": "SWR",
+      "latitude": 13.0005,
+      "longitude": 77.6749,
+      "id": "KJM"
+    },
+    {
+      "name": "KSR Bengaluru City",
+      "state": "Karnataka",
+      "zone": "SWR",
+      "latitude": 12.9784,
+      "longitude": 77.5716,
+      "id": "SBC"
+    },
+    {
+      "name": "Mysuru Junction",
+      "state": "Karnataka",
+      "zone": "SWR",
+      "latitude": 12.3168,
+      "longitude": 76.6458,
+      "id": "MYS"
+    },
+    {
+      "name": "Hubballi Junction",
+      "state": "Karnataka",
+      "zone": "SWR",
+      "latitude": 15.3458,
+      "longitude": 75.1436,
+      "id": "UBL"
+    },
+    {
+      "name": "Kalaburagi",
+      "state": "Karnataka",
+      "zone": "CR",
+      "latitude": 17.3297,
+      "longitude": 76.8343,
+      "id": "KLBG"
+    },
+    {
+      "name": "Secunderabad Junction",
+      "state": "Telangana",
+      "zone": "SCR",
+      "latitude": 17.4344,
+      "longitude": 78.5013,
+      "id": "SC"
+    },
+    {
+      "name": "Kazipet Junction",
+      "state": "Telangana",
+      "zone": "SCR",
+      "latitude": 17.9746,
+      "longitude": 79.5123,
+      "id": "KZJ"
+    },
+    {
+      "name": "Vijayawada Junction",
+      "state": "AP",
+      "zone": "SCR",
+      "latitude": 16.5186,
+      "longitude": 80.6197,
+      "id": "BZA"
+    },
+    {
+      "name": "Balharshah",
+      "state": "Maharashtra",
+      "zone": "CR",
+      "latitude": 19.8452,
+      "longitude": 79.3547,
+      "id": "BPQ"
+    },
+    {
+      "name": "Madgaon Junction",
+      "state": "Goa",
+      "zone": "KR",
+      "latitude": 15.2689,
+      "longitude": 73.9697,
+      "id": "MAO"
+    },
+    {
+      "name": "Puri",
+      "state": "Odisha",
+      "zone": "ECOR",
+      "latitude": 19.8077,
+      "longitude": 85.839,
+      "id": "PURI"
+    },
+    {
+      "name": "Bhubaneswar",
+      "state": "Odisha",
+      "zone": "ECOR",
+      "latitude": 20.2669,
+      "longitude": 85.8436,
+      "id": "BBS"
+    }
+  ],
+  "edges": [
+    {
+      "train_number": "11007",
+      "runs_on": "1111111",
+      "from_seq": 1,
+      "to_seq": 2,
+      "distance_km": 9.0,
+      "duration_minutes": 12,
+      "source": "CSMT",
+      "target": "DR",
+      "key": "11007:1"
+    },
+    {
+      "train_number": "12123",
+      "runs_on": "1111111",
+      "from_seq": 1,
+      "to_seq": 2,
+      "distance_km": 9.0,
+      "duration_minutes": 10,
+      "source": "CSMT",
+      "target": "DR",
+      "key": "12123:1"
+    },
+    {
+      "train_number": "22119",
+      "runs_on": "0110111",
+      "from_seq": 1,
+      "to_seq": 2,
+      "distance_km": 9.0,
+      "duration_minutes": 10,
+      "source": "CSMT",
+      "target": "DR",
+      "key": "22119:1"
+    },
+    {
+      "train_number": "22225",
+      "runs_on": "1101111",
+      "from_seq": 1,
+      "to_seq": 2,
+      "distance_km": 9.0,
+      "duration_minutes": 10,
+      "source": "CSMT",
+      "target": "DR",
+      "key": "22225:1"
+    },
+    {
+      "train_number": "11007",
+      "runs_on": "1111111",
+      "from_seq": 2,
+      "to_seq": 3,
+      "distance_km": 25.0,
+      "duration_minutes": 21,
+      "source": "DR",
+      "target": "TNA",
+      "key": "11007:2"
+    },
+    {
+      "train_number": "22119",
+      "runs_on": "0110111",
+      "from_seq": 2,
+      "to_seq": 3,
+      "distance_km": 25.0,
+      "duration_minutes": 20,
+      "source": "DR",
+      "target": "TNA",
+      "key": "22119:2"
+    },
+    {
+      "train_number": "12123",
+      "runs_on": "1111111",
+      "from_seq": 2,
+      "to_seq": 3,
+      "distance_km": 91.0,
+      "duration_minutes": 73,
+      "source": "DR",
+      "target": "KJT",
+      "key": "12123:2"
+    },
+    {
+      "train_number": "12124",
+      "runs_on": "1111111",
+      "from_seq": 4,
+      "to_seq": 5,
+      "distance_km": 9.0,
+      "duration_minutes": 11,
+      "source": "DR",
+      "target": "CSMT",
+      "key": "12124:4"
+    },
+    {
+      "train_number": "12163",
+      "runs_on": "1111111",
+      "from_seq": 1,
+      "to_seq": 2,
+      "distance_km": 45.0,
+      "duration_minutes": 45,
+      "source": "DR",
+      "target": "KYN",
+      "key": "12163:1"
+    },
+    {
+      "train_number": "22225",
+      "runs_on": "1101111",
+      "from_seq": 2,
+      "to_seq": 3,
+      "distance_km": 45.0,
+      "duration_minutes": 36,
+      "source": "DR",
+      "target": "KYN",
+      "key": "22225:2"
+    },
+    {
+      "train_number": "11007",
+      "runs_on": "1111111",
+      "from_seq": 3,
+      "to_seq": 4,
+      "distance_km": 20.0,
+      "duration_minutes": 18,
+      "source": "TNA",
+      "target": "KYN",
+      "key": "11007:3"
+    },
+    {
+      "train_number": "22119",
+      "runs_on": "0110111",
+      "from_seq": 3,
+      "to_seq": 4,
+      "distance_km": 547.0,
+      "duration_minutes": 496,
+      "source": "TNA",
+      "target": "MAO",
+      "key": "22119:3"
+    },
+    {
+      "train_number": "11007",
+      "runs_on": "1111111",
+      "from_seq": 4,
+      "to_seq": 5,
+      "distance_km": 46.0,
+      "duration_minutes": 42,
+      "source": "KYN",
+      "target": "KJT",
+      "key": "11007:4"
+    },
+    {
+      "train_number": "12163",
+      "runs_on": "1111111",
+      "from_seq": 2,
+      "to_seq": 3,
+      "distance_km": 74.0,
+      "duration_minutes": 95,
+      "source": "KYN",
+      "target": "LNL",
+      "key": "12163:2"
+    },
+    {
+      "train_number": "22225",
+      "runs_on": "1101111",
+      "from_seq": 3,
+      "to_seq": 4,
+      "distance_km": 138.0,
+      "duration_minutes": 135,
+      "source": "KYN",
+      "target": "PUNE",
+      "key": "22225:3"
+    },
+    {
+      "train_number": "11007",
+      "runs_on": "1111111",
+      "from_seq": 5,
+      "to_seq": 6,
+      "distance_km": 28.0,
+      "duration_minutes": 46,
+      "source": "KJT",
+      "target": "LNL",
+      "key": "11007:5"
+    },
+    {
+      "train_number": "12123",
+      "runs_on": "1111111",
+      "from_seq": 3,
+      "to_seq": 4,
+      "distance_km": 28.0,
+      "duration_minutes": 43,
+      "source": "KJT",
+      "target": "LNL",
+      "key": "12123:3"
+    },
+    {
+      "train_number": "12124",
+      "runs_on": "1111111",
+      "from_seq": 3,
+      "to_seq": 4,
+      "distance_km": 91.0,
+      "duration_minutes": 78,
+      "source": "KJT",
+      "target": "DR",
+      "key": "12124:3"
+    },
+    {
+      "train_number": "11007",
+      "runs_on": "1111111",
+      "from_seq": 6,
+      "to_seq": 7,
+      "distance_km": 64.0,
+      "duration_minutes": 95,
+      "source": "LNL",
+      "target": "PUNE",
+      "key": "11007:6"
+    },
+    {
+      "train_number": "12123",
+      "runs_on": "1111111",
+      "from_seq": 4,
+      "to_seq": 5,
+      "distance_km": 64.0,
+      "duration_minutes": 63,
+      "source": "LNL",
+      "target": "PUNE",
+      "key": "12123:4"
+    },
+    {
+      "train_number": "12163",
+      "runs_on": "1111111",
+      "from_seq": 3,
+      "to_seq": 4,
+      "distance_km": 64.0,
+      "duration_minutes": 75,
+      "source": "LNL",
+      "target": "PUNE",
+      "key": "12163:3"
+    },
+    {
+      "train_number": "12124",
+      "runs_on": "1111111",
+      "from_seq": 2,
+      "to_seq": 3,
+      "distance_km": 28.0,
+      "duration_minutes": 40,
+      "source": "LNL",
+      "target": "KJT",
+      "key": "12124:2"
+    },
+    {
+      "train_number": "12263",
+      "runs_on": "0100100",
+      "from_seq": 2,
+      "to_seq": 3,
+      "distance_km": 191.0,
+      "duration_minutes": 188,
+      "source": "LNL",
+      "target": "VAPI",
+      "key": "12263:2"
+    },
+    {
+      "train_number": "11077",
+      "runs_on": "1111111",
+      "from_seq": 1,
+      "to_seq": 2,
+      "distance_km": 76.0,
+      "duration_minutes": 75,
+      "source": "PUNE",
+      "target": "DD",
+      "key": "11077:1"
+    },
+    {
+      "train_number": "22225",
+      "runs_on": "1101111",
+      "from_seq": 4,
+      "to_seq": 5,
+      "distance_km": 76.0,
+      "duration_minutes": 53,
+      "source": "PUNE",
+      "target": "DD",
+      "key": "22225:4"
+    },
+    {
+      "train_number": "12124",
+      "runs_on": "1111111",
+      "from_seq": 1,
+      "to_seq": 2,
+      "distance_km": 64.0,
+      "duration_minutes": 55,
+      "source": "PUNE",
+      "target": "LNL",
+      "key": "12124:1"
+    },
+    {
+      "train_number": "12263",
+      "runs_on": "0100100",
+      "from_seq": 1,
+      "to_seq": 2,
+      "distance_km": 64.0,
+      "duration_minutes": 55,
+      "source": "PUNE",
+      "target": "LNL",
+      "key": "12263:1"
+    },
+    {
+      "train_number": "12163",
+      "runs_on": "1111111",
+      "from_seq": 4,
+      "to_seq": 5,
+      "distance_km": 263.0,
+      "duration_minutes": 265,
+      "source": "PUNE",
+      "target": "SUR",
+      "key": "12163:4"
+    },
+    {
+      "train_number": "12163",
+      "runs_on": "1111111",
+      "from_seq": 5,
+      "to_seq": 6,
+      "distance_km": 113.0,
+      "duration_minutes": 100,
+      "source": "SUR",
+      "target": "KLBG",
+      "key": "12163:5"
+    },
+    {
+      "train_number": "12627",
+      "runs_on": "1111111",
+      "from_seq": 3,
+      "to_seq": 4,
+      "distance_km": 187.0,
+      "duration_minutes": 150,
+      "source": "SUR",
+      "target": "DD",
+      "key": "12627:3"
+    },
+    {
+      "train_number": "11077",
+      "runs_on": "1111111",
+      "from_seq": 2,
+      "to_seq": 3,
+      "distance_km": 237.0,
+      "duration_minutes": 250,
+      "source": "DD",
+      "target": "MMR",
+      "key": "11077:2"
+    },
+    {
+      "train_number": "12627",
+      "runs_on": "1111111",
+      "from_seq": 4,
+      "to_seq": 5,
+      "distance_km": 237.0,
+      "duration_minutes": 250,
+      "source": "DD",
+      "target": "MMR",
+      "key": "12627:4"
+    },
+    {
+      "train_number": "22225",
+      "runs_on": "1101111",
+      "from_seq": 5,
+      "to_seq": 6,
+      "distance_km": 187.0,
+      "duration_minutes": 150,
+      "source": "DD",
+      "target": "SUR",
+      "key": "22225:5"
+    },
+    {
+      "train_number": "11077",
+      "runs_on": "1111111",
+      "from_seq": 3,
+      "to_seq": 4,
+      "distance_km": 184.0,
+      "duration_minutes": 150,
+      "source": "MMR",
+      "target": "BSL",
+      "key": "11077:3"
+    },
+    {
+      "train_number": "12627",
+      "runs_on": "1111111",
+      "from_seq": 5,
+      "to_seq": 6,
+      "distance_km": 184.0,
+      "duration_minutes": 145,
+      "source": "MMR",
+      "target": "BSL",
+      "key": "12627:5"
+    },
+    {
+      "train_number": "11077",
+      "runs_on": "1111111",
+      "from_seq": 4,
+      "to_seq": 5,
+      "distance_km": 307.0,
+      "duration_minutes": 285,
+      "source": "BSL",
+      "target": "ET",
+      "key": "11077:4"
+    },
+    {
+      "train_number": "12627",
+      "runs_on": "1111111",
+      "from_seq": 6,
+      "to_seq": 7,
+      "distance_km": 307.0,
+      "duration_minutes": 250,
+      "source": "BSL",
+      "target": "ET",
+      "key": "12627:6"
+    },
+    {
+      "train_number": "12009",
+      "runs_on": "1111110",
+      "from_seq": 1,
+      "to_seq": 2,
+      "distance_km": 30.0,
+      "duration_minutes": 24,
+      "source": "BCT",
+      "target": "BVI",
+      "key": "12009:1"
+    },
+    {
+      "train_number": "12951",
+      "runs_on": "1111111",
+      "from_seq": 1,
+      "to_seq": 2,
+      "distance_km": 30.0,
+      "duration_minutes": 22,
+      "source": "BCT",
+      "target": "BVI",
+      "key": "12951:1"
+    },
+    {
+      "train_number": "12953",
+      "runs_on": "1111111",
+      "from_seq": 1,
+      "to_seq": 2,
+      "distance_km": 30.0,
+      "duration_minutes": 24,
+      "source": "BCT",
+      "target": "BVI",
+      "key": "12953:1"
+    },
+    {
+      "train_number": "12955",
+      "runs_on": "1111111",
+      "from_seq": 1,
+      "to_seq": 2,
+      "distance_km": 30.0,
+      "duration_minutes": 28,
+      "source": "BCT",
+      "target": "BVI",
+      "key": "12955:1"
+    },
+    {
+      "train_number": "20901",
+      "runs_on": "1111101",
+      "from_seq": 1,
+      "to_seq": 2,
+      "distance_km": 30.0,
+      "duration_minutes": 22,
+      "source": "BCT",
+      "target": "BVI",
+      "key": "20901:1"
+    },
+    {
+      "train_number": "82901",
+      "runs_on": "1110111",
+      "from_seq": 1,
+      "to_seq": 2,
+      "distance_km": 30.0,
+      "duration_minutes": 25,
+      "source": "BCT",
+      "target": "BVI",
+      "key": "82901:1"
+    },
+    {
+      "train_number": "12267",
+      "runs_on": "1111111",
+      "from_seq": 1,
+      "to_seq": 2,
+      "distance_km": 392.0,
+      "duration_minutes": 305,
+      "source": "BCT",
+      "target": "BRC",
+      "key": "12267:1"
+    },
+    {
+      "train_number": "12009",
+      "runs_on": "1111110",
+      "from_seq": 2,
+      "to_seq": 3,
+      "distance_km": 138.0,
+      "duration_minutes": 80,
+      "source": "BVI",
+      "target": "VAPI",
+      "key": "12009:2"
+    },
+    {
+      "train_number": "12953",
+      "runs_on": "1111111",
+      "from_seq": 2,
+      "to_seq": 3,
+      "distance_km": 138.0,
+      "duration_minutes": 87,
+      "source": "BVI",
+      "target": "VAPI",
+      "key": "12953:2"
+    },
+    {
+      "train_number": "20901",
+      "runs_on": "1111101",
+      "from_seq": 2,
+      "to_seq": 3,
+      "distance_km": 138.0,
+      "duration_minutes": 86,
+      "source": "BVI",
+      "target": "VAPI",
+      "key": "20901:2"
+    },
+    {
+      "train_number": "82901",
+      "runs_on": "1110111",
+      "from_seq": 2,
+      "to_seq": 3,
+      "distance_km": 138.0,
+      "duration_minutes": 86,
+      "source": "BVI",
+      "target": "VAPI",
+      "key": "82901:2"
+    },
+    {
+      "train_number": "12951",
+      "runs_on": "1111111",
+      "from_seq": 2,
+      "to_seq": 3,
+      "distance_km": 233.0,
+      "duration_minutes": 139,
+      "source": "BVI",
+      "target": "ST",
+      "key": "12951:2"
+    },
+    {
+      "train_number": "12955",
+      "runs_on": "1111111",
+      "from_seq": 2,
+      "to_seq": 3,
+      "distance_km": 233.0,
+      "duration_minutes": 180,
+      "source": "BVI",
+      "target": "ST",
+      "key": "12955:2"
+    },
+    {
+      "train_number": "12952",
+      "runs_on": "1111111",
+      "from_seq": 6,
+      "to_seq": 7,
+      "distance_km": 30.0,
+      "duration_minutes": 58,
+      "source": "BVI",
+      "target": "BCT",
+      "key": "12952:6"
+    },
+    {
+      "train_number": "12009",
+      "runs_on": "1111110",
+      "from_seq": 3,
+      "to_seq": 4,
+      "distance_km": 95.0,
+      "duration_minutes": 67,
+      "source": "VAPI",
+      "target": "ST",
+      "key": "12009:3"
+    },
+    {
+      "train_number": "12953",
+      "runs_on": "1111111",
+      "from_seq": 3,
+      "to_seq": 4,
+      "distance_km": 95.0,
+      "duration_minutes": 65,
+      "source": "VAPI",
+      "target": "ST",
+      "key": "12953:3"
+    },
+    {
+      "train_number": "20901",
+      "runs_on": "1111101",
+      "from_seq": 3,
+      "to_seq": 4,
+      "distance_km": 95.0,
+      "duration_minutes": 58,
+      "source": "VAPI",
+      "target": "ST",
+      "key": "20901:3"
+    },
+    {
+      "train_number": "82901",
+      "runs_on": "1110111",
+      "from_seq": 3,
+      "to_seq": 4,
+      "distance_km": 95.0,
+      "duration_minutes": 65,
+      "source": "VAPI",
+      "target": "ST",
+      "key": "82901:3"
+    },
+    {
+      "train_number": "12263",
+      "runs_on": "0100100",
+      "from_seq": 3,
+      "to_seq": 4,
+      "distance_km": 223.0,
+      "duration_minutes": 173,
+      "source": "VAPI",
+      "target": "BRC",
+      "key": "12263:3"
+    },
+    {
+      "train_number": "12009",
+      "runs_on": "1111110",
+      "from_seq": 4,
+      "to_seq": 5,
+      "distance_km": 129.0,
+      "duration_minutes": 82,
+      "source": "ST",
+      "target": "BRC",
+      "key": "12009:4"
+    },
+    {
+      "train_number": "12951",
+      "runs_on": "1111111",
+      "from_seq": 3,
+      "to_seq": 4,
+      "distance_km": 129.0,
+      "duration_minutes": 78,
+      "source": "ST",
+      "target": "BRC",
+      "key": "12951:3"
+    },
+    {
+      "train_number": "12953",
+      "runs_on": "1111111",
+      "from_seq": 4,
+      "to_seq": 5,
+      "distance_km": 129.0,
+      "duration_minutes": 85,
+      "source": "ST",
+      "target": "BRC",
+      "key": "12953:4"
+    },
+    {
+      "train_number": "12955",
+      "runs_on": "1111111",
+      "from_seq": 3,
+      "to_seq": 4,
+      "distance_km": 129.0,
+      "duration_minutes": 95,
+      "source": "ST",
+      "target": "BRC",
+      "key": "12955:3"
+    },
+    {
+      "train_number": "20901",
+      "runs_on": "1111101",
+      "from_seq": 4,
+      "to_seq": 5,
+      "distance_km": 129.0,
+      "duration_minutes": 79,
+      "source": "ST",
+      "target": "BRC",
+      "key": "20901:4"
+    },
+    {
+      "train_number": "82901",
+      "runs_on": "1110111",
+      "from_seq": 4,
+      "to_seq": 5,
+      "distance_km": 129.0,
+      "duration_minutes": 80,
+      "source": "ST",
+      "target": "BRC",
+      "key": "82901:4"
+    },
+    {
+      "train_number": "12952",
+      "runs_on": "1111111",
+      "from_seq": 5,
+      "to_seq": 6,
+      "distance_km": 233.0,
+      "duration_minutes": 137,
+      "source": "ST",
+      "target": "BVI",
+      "key": "12952:5"
+    },
+    {
+      "train_number": "12009",
+      "runs_on": "1111110",
+      "from_seq": 5,
+      "to_seq": 6,
+      "distance_km": 99.0,
+      "duration_minutes": 118,
+      "source": "BRC",
+      "target": "ADI",
+      "key": "12009:5"
+    },
+    {
+      "train_number": "12267",
+      "runs_on": "1111111",
+      "from_seq": 2,
+      "to_seq": 3,
+      "distance_km": 99.0,
+      "duration_minutes": 95,
+      "source": "BRC",
+      "target": "ADI",
+      "key": "12267:2"
+    },
+    {
+      "train_number": "20901",
+      "runs_on": "1111101",
+      "from_seq": 5,
+      "to_seq": 6,
+      "distance_km": 99.0,
+      "duration_minutes": 68,
+      "source": "BRC",
+      "target": "ADI",
+      "key": "20901:5"
+    },
+    {
+      "train_number": "82901",
+      "runs_on": "1110111",
+      "from_seq": 5,
+      "to_seq": 6,
+      "distance_km": 99.0,
+      "duration_minutes": 120,
+      "source": "BRC",
+      "target": "ADI",
+      "key": "82901:5"
+    },
+    {
+      "train_number": "12263",
+      "runs_on": "0100100",
+      "from_seq": 4,
+      "to_seq": 5,
+      "distance_km": 261.0,
+      "duration_minutes": 200,
+      "source": "BRC",
+      "target": "RTM",
+      "key": "12263:4"
+    },
+    {
+      "train_number": "12951",
+      "runs_on": "1111111",
+      "from_seq": 4,
+      "to_seq": 5,
+      "distance_km": 261.0,
+      "duration_minutes": 189,
+      "source": "BRC",
+      "target": "RTM",
+      "key": "12951:4"
+    },
+    {
+      "train_number": "12953",
+      "runs_on": "1111111",
+      "from_seq": 5,
+      "to_seq": 6,
+      "distance_km": 261.0,
+      "duration_minutes": 202,
+      "source": "BRC",
+      "target": "RTM",
+      "key": "12953:5"
+    },
+    {
+      "train_number": "12955",
+      "runs_on": "1111111",
+      "from_seq": 4,
+      "to_seq": 5,
+      "distance_km": 261.0,
+      "duration_minutes": 225,
+      "source": "BRC",
+      "target": "RTM",
+      "key": "12955:4"
+    },
+    {
+      "train_number": "12952",
+      "runs_on": "1111111",
+      "from_seq": 4,
+      "to_seq": 5,
+      "distance_km": 129.0,
+      "duration_minutes": 83,
+      "source": "BRC",
+      "target": "ST",
+      "key": "12952:4"
+    },
+    {
+      "train_number": "12267",
+      "runs_on": "1111111",
+      "from_seq": 3,
+      "to_seq": 4,
+      "distance_km": 247.0,
+      "duration_minutes": 245,
+      "source": "ADI",
+      "target": "RJT",
+      "key": "12267:3"
+    },
+    {
+      "train_number": "12957",
+      "runs_on": "1111111",
+      "from_seq": 1,
+      "to_seq": 2,
+      "distance_km": 615.0,
+      "duration_minutes": 530,
+      "source": "ADI",
+      "target": "JP",
+      "key": "12957:1"
+    },
+    {
+      "train_number": "20901",
+      "runs_on": "1111101",
+      "from_seq": 6,
+      "to_seq": 7,
+      "distance_km": 29.0,
+      "duration_minutes": 55,
+      "source": "ADI",
+      "target": "GNC",
+      "key": "20901:6"
+    },
+    {
+      "train_number": "12263",
+      "runs_on": "0100100",
+      "from_seq": 5,
+      "to_seq": 6,
+      "distance_km": 267.0,
+      "duration_minutes": 185,
+      "source": "RTM",
+      "target": "KOTA",
+      "key": "12263:5"
+    },
+    {
+      "train_number": "12951",
+      "runs_on": "1111111",
+      "from_seq": 5,
+      "to_seq": 6,
+      "distance_km": 267.0,
+      "duration_minutes": 172,
+      "source": "RTM",
+      "target": "KOTA",
+      "key": "12951:5"
+    },
+    {
+      "train_number": "12953",
+      "runs_on": "1111111",
+      "from_seq": 6,
+      "to_seq": 7,
+      "distance_km": 267.0,
+      "duration_minutes": 170,
+      "source": "RTM",
+      "target": "KOTA",
+      "key": "12953:6"
+    },
+    {
+      "train_number": "12952",
+      "runs_on": "1111111",
+      "from_seq": 3,
+      "to_seq": 4,
+      "distance_km": 261.0,
+      "duration_minutes": 192,
+      "source": "RTM",
+      "target": "BRC",
+      "key": "12952:3"
+    },
+    {
+      "train_number": "12955",
+      "runs_on": "1111111",
+      "from_seq": 5,
+      "to_seq": 6,
+      "distance_km": 41.0,
+      "duration_minutes": 40,
+      "source": "RTM",
+      "target": "NAD",
+      "key": "12955:5"
+    },
+    {
+      "train_number": "12955",
+      "runs_on": "1111111",
+      "from_seq": 6,
+      "to_seq": 7,
+      "distance_km": 226.0,
+      "duration_minutes": 178,
+      "source": "NAD",
+      "target": "KOTA",
+      "key": "12955:6"
+    },
+    {
+      "train_number": "12263",
+      "runs_on": "0100100",
+      "from_seq": 6,
+      "to_seq": 7,
+      "distance_km": 457.0,
+      "duration_minutes": 345,
+      "source": "KOTA",
+      "target": "NZM",
+      "key": "12263:6"
+    },
+    {
+      "train_number": "12951",
+      "runs_on": "1111111",
+      "from_seq": 6,
+      "to_seq": 7,
+      "distance_km": 464.0,
+      "duration_minutes": 302,
+      "source": "KOTA",
+      "target": "NDLS",
+      "key": "12951:6"
+    },
+    {
+      "train_number": "12952",
+      "runs_on": "1111111",
+      "from_seq": 2,
+      "to_seq": 3,
+      "distance_km": 267.0,
+      "duration_minutes": 165,
+      "source": "KOTA",
+      "target": "RTM",
+      "key": "12952:2"
+    },
+    {
+      "train_number": "12953",
+      "runs_on": "1111111",
+      "from_seq": 7,
+      "to_seq": 8,
+      "distance_km": 108.0,
+      "duration_minutes": 70,
+      "source": "KOTA",
+      "target": "SWM",
+      "key": "12953:7"
+    },
+    {
+      "train_number": "12955",
+      "runs_on": "1111111",
+      "from_seq": 7,
+      "to_seq": 8,
+      "distance_km": 108.0,
+      "duration_minutes": 90,
+      "source": "KOTA",
+      "target": "SWM",
+      "key": "12955:7"
+    },
+    {
+      "train_number": "12953",
+      "runs_on": "1111111",
+      "from_seq": 8,
+      "to_seq": 9,
+      "distance_km": 216.0,
+      "duration_minutes": 151,
+      "source": "SWM",
+      "target": "MTJ",
+      "key": "12953:8"
+    },
+    {
+      "train_number": "12955",
+      "runs_on": "1111111",
+      "from_seq": 8,
+      "to_seq": 9,
+      "distance_km": 132.0,
+      "duration_minutes": 145,
+      "source": "SWM",
+      "target": "JP",
+      "key": "12955:8"
+    },
+    {
+      "train_number": "11077",
+      "runs_on": "1111111",
+      "from_seq": 10,
+      "to_seq": 11,
+      "distance_km": 134.0,
+      "duration_minutes": 155,
+      "source": "MTJ",
+      "target": "NZM",
+      "key": "11077:10"
+    },
+    {
+      "train_number": "12627",
+      "runs_on": "1111111",
+      "from_seq": 12,
+      "to_seq": 13,
+      "distance_km": 134.0,
+      "duration_minutes": 133,
+      "source": "MTJ",
+      "target": "NZM",
+      "key": "12627:12"
+    },
+    {
+      "train_number": "12953",
+      "runs_on": "1111111",
+      "from_seq": 9,
+      "to_seq": 10,
+      "distance_km": 133.0,
+      "duration_minutes": 103,
+      "source": "MTJ",
+      "target": "NZM",
+      "key": "12953:9"
+    },
+    {
+      "train_number": "12002",
+      "runs_on": "1111111",
+      "from_seq": 2,
+      "to_seq": 3,
+      "distance_km": 54.0,
+      "duration_minutes": 36,
+      "source": "MTJ",
+      "target": "AGC",
+      "key": "12002:2"
+    },
+    {
+      "train_number": "11077",
+      "runs_on": "1111111",
+      "from_seq": 9,
+      "to_seq": 10,
+      "distance_km": 54.0,
+      "duration_minutes": 50,
+      "source": "AGC",
+      "target": "MTJ",
+      "key": "11077:9"
+    },
+    {
+      "train_number": "12627",
+      "runs_on": "1111111",
+      "from_seq": 11,
+      "to_seq": 12,
+      "distance_km": 54.0,
+      "duration_minutes": 45,
+      "source": "AGC",
+      "target": "MTJ",
+      "key": "12627:11"
+    },
+    {
+      "train_number": "12002",
+      "runs_on": "1111111",
+      "from_seq": 3,
+      "to_seq": 4,
+      "distance_km": 118.0,
+      "duration_minutes": 75,
+      "source": "AGC",
+      "target": "GWL",
+      "key": "12002:3"
+    },
+    {
+      "train_number": "11077",
+      "runs_on": "1111111",
+      "from_seq": 8,
+      "to_seq": 9,
+      "distance_km": 118.0,
+      "duration_minutes": 130,
+      "source": "GWL",
+      "target": "AGC",
+      "key": "11077:8"
+    },
+    {
+      "train_number": "12627",
+      "runs_on": "1111111",
+      "from_seq": 10,
+      "to_seq": 11,
+      "distance_km": 118.0,
+      "duration_minutes": 97,
+      "source": "GWL",
+      "target": "AGC",
+      "key": "12627:10"
+    },
+    {
+      "train_number": "12002",
+      "runs_on": "1111111",
+      "from_seq": 4,
+      "to_seq": 5,
+      "distance_km": 97.0,
+      "duration_minutes": 78,
+      "source": "GWL",
+      "target": "VGLJ",
+      "key": "12002:4"
+    },
+    {
+      "train_number": "11077",
+      "runs_on": "1111111",
+      "from_seq": 7,
+      "to_seq": 8,
+      "distance_km": 97.0,
+      "duration_minutes": 80,
+      "source": "VGLJ",
+      "target": "GWL",
+      "key": "11077:7"
+    },
+    {
+      "train_number": "12627",
+      "runs_on": "1111111",
+      "from_seq": 9,
+      "to_seq": 10,
+      "distance_km": 97.0,
+      "duration_minutes": 67,
+      "source": "VGLJ",
+      "target": "GWL",
+      "key": "12627:9"
+    },
+    {
+      "train_number": "12002",
+      "runs_on": "1111111",
+      "from_seq": 5,
+      "to_seq": 6,
+      "distance_km": 291.0,
+      "duration_minutes": 200,
+      "source": "VGLJ",
+      "target": "BPL",
+      "key": "12002:5"
+    },
+    {
+      "train_number": "11077",
+      "runs_on": "1111111",
+      "from_seq": 6,
+      "to_seq": 7,
+      "distance_km": 291.0,
+      "duration_minutes": 270,
+      "source": "BPL",
+      "target": "VGLJ",
+      "key": "11077:6"
+    },
+    {
+      "train_number": "12627",
+      "runs_on": "1111111",
+      "from_seq": 8,
+      "to_seq": 9,
+      "distance_km": 291.0,
+      "duration_minutes": 240,
+      "source": "BPL",
+      "target": "VGLJ",
+      "key": "12627:8"
+    },
+    {
+      "train_number": "12002",
+      "runs_on": "1111111",
+      "from_seq": 6,
+      "to_seq": 7,
+      "distance_km": 6.0,
+      "duration_minutes": 15,
+      "source": "BPL",
+      "target": "RKMP",
+      "key": "12002:6"
+    },
+    {
+      "train_number": "11077",
+      "runs_on": "1111111",
+      "from_seq": 5,
+      "to_seq": 6,
+      "distance_km": 98.0,
+      "duration_minutes": 110,
+      "source": "ET",
+      "target": "BPL",
+      "key": "11077:5"
+    },
+    {
+      "train_number": "12627",
+      "runs_on": "1111111",
+      "from_seq": 7,
+      "to_seq": 8,
+      "distance_km": 98.0,
+      "duration_minutes": 100,
+      "source": "ET",
+      "target": "BPL",
+      "key": "12627:7"
+    },
+    {
+      "train_number": "11077",
+      "runs_on": "1111111",
+      "from_seq": 11,
+      "to_seq": 12,
+      "distance_km": 7.0,
+      "duration_minutes": 78,
+      "source": "NZM",
+      "target": "NDLS",
+      "key": "11077:11"
+    },
+    {
+      "train_number": "12627",
+      "runs_on": "1111111",
+      "from_seq": 13,
+      "to_seq": 14,
+      "distance_km": 7.0,
+      "duration_minutes": 28,
+      "source": "NZM",
+      "target": "NDLS",
+      "key": "12627:13"
+    },
+    {
+      "train_number": "12002",
+      "runs_on": "1111111",
+      "from_seq": 1,
+      "to_seq": 2,
+      "distance_km": 141.0,
+      "duration_minutes": 82,
+      "source": "NDLS",
+      "target": "MTJ",
+      "key": "12002:1"
+    },
+    {
+      "train_number": "12015",
+      "runs_on": "1111111",
+      "from_seq": 1,
+      "to_seq": 2,
+      "distance_km": 33.0,
+      "duration_minutes": 38,
+      "source": "NDLS",
+      "target": "GGN",
+      "key": "12015:1"
+    },
+    {
+      "train_number": "12302",
+      "runs_on": "1111011",
+      "from_seq": 1,
+      "to_seq": 2,
+      "distance_km": 440.0,
+      "duration_minutes": 275,
+      "source": "NDLS",
+      "target": "CNB",
+      "key": "12302:1"
+    },
+    {
+      "train_number": "22436",
+      "runs_on": "1011111",
+      "from_seq": 1,
+      "to_seq": 2,
+      "distance_km": 440.0,
+      "duration_minutes": 248,
+      "source": "NDLS",
+      "target": "CNB",
+      "key": "22436:1"
+    },
+    {
+      "train_number": "12952",
+      "runs_on": "1111111",
+      "from_seq": 1,
+      "to_seq": 2,
+      "distance_km": 464.0,
+      "duration_minutes": 275,
+      "source": "NDLS",
+      "target": "KOTA",
+      "key": "12952:1"
+    },
+    {
+      "train_number": "12015",
+      "runs_on": "1111111",
+      "from_seq": 5,
+      "to_seq": 6,
+      "distance_km": 135.0,
+      "duration_minutes": 125,
+      "source": "JP",
+      "target": "AII",
+      "key": "12015:5"
+    },
+    {
+      "train_number": "12957",
+      "runs_on": "1111111",
+      "from_seq": 2,
+      "to_seq": 3,
+      "distance_km": 150.0,
+      "duration_minutes": 115,
+      "source": "JP",
+      "target": "ALW",
+      "key": "12957:2"
+    },
+    {
+      "train_number": "12015",
+      "runs_on": "1111111",
+      "from_seq": 3,
+      "to_seq": 4,
+      "distance_km": 74.0,
+      "duration_minutes": 53,
+      "source": "RE",
+      "target": "ALW",
+      "key": "12015:3"
+    },
+    {
+      "train_number": "12957",
+      "runs_on": "1111111",
+      "from_seq": 4,
+      "to_seq": 5,
+      "distance_km": 51.0,
+      "duration_minutes": 48,
+      "source": "RE",
+      "target": "GGN",
+      "key": "12957:4"
+    },
+    {
+      "train_number": "12015",
+      "runs_on": "1111111",
+      "from_seq": 2,
+      "to_seq": 3,
+      "distance_km": 51.0,
+      "duration_minutes": 45,
+      "source": "GGN",
+      "target": "RE",
+      "key": "12015:2"
+    },
+    {
+      "train_number": "12957",
+      "runs_on": "1111111",
+      "from_seq": 5,
+      "to_seq": 6,
+      "distance_km": 33.0,
+      "duration_minutes": 48,
+      "source": "GGN",
+      "target": "NDLS",
+      "key": "12957:5"
+    },
+    {
+      "train_number": "12015",
+      "runs_on": "1111111",
+      "from_seq": 4,
+      "to_seq": 5,
+      "distance_km": 150.0,
+      "duration_minutes": 128,
+      "source": "ALW",
+      "target": "JP",
+      "key": "12015:4"
+    },
+    {
+      "train_number": "12957",
+      "runs_on": "1111111",
+      "from_seq": 3,
+      "to_seq": 4,
+      "distance_km": 74.0,
+      "duration_minutes": 68,
+      "source": "ALW",
+      "target": "RE",
+      "key": "12957:3"
+    },
+    {
+      "train_number": "12301",
+      "runs_on": "1111101",
+      "from_seq": 7,
+      "to_seq": 8,
+      "distance_km": 440.0,
+      "duration_minutes": 285,
+      "source": "CNB",
+      "target": "NDLS",
+      "key": "12301:7"
+    },
+    {
+      "train_number": "12801",
+      "runs_on": "1111111",
+      "from_seq": 7,
+      "to_seq": 8,
+      "distance_km": 440.0,
+      "duration_minutes": 515,
+      "source": "CNB",
+      "target": "NDLS",
+      "key": "12801:7"
+    },
+    {
+      "train_number": "12302",
+      "runs_on": "1111011",
+      "from_seq": 2,
+      "to_seq": 3,
+      "distance_km": 195.0,
+      "duration_minutes": 130,
+      "source": "CNB",
+      "target": "PRYJ",
+      "key": "12302:2"
+    },
+    {
+      "train_number": "22436",
+      "runs_on": "1011111",
+      "from_seq": 2,
+      "to_seq": 3,
+      "distance_km": 195.0,
+      "duration_minutes": 118,
+      "source": "CNB",
+      "target": "PRYJ",
+      "key": "22436:2"
+    },
+    {
+      "train_number": "12301",
+      "runs_on": "1111101",
+      "from_seq": 6,
+      "to_seq": 7,
+      "distance_km": 195.0,
+      "duration_minutes": 133,
+      "source": "PRYJ",
+      "target": "CNB",
+      "key": "12301:6"
+    },
+    {
+      "train_number": "12801",
+      "runs_on": "1111111",
+      "from_seq": 6,
+      "to_seq": 7,
+      "distance_km": 195.0,
+      "duration_minutes": 155,
+      "source": "PRYJ",
+      "target": "CNB",
+      "key": "12801:6"
+    },
+    {
+      "train_number": "12302",
+      "runs_on": "1111011",
+      "from_seq": 3,
+      "to_seq": 4,
+      "distance_km": 152.0,
+      "duration_minutes": 113,
+      "source": "PRYJ",
+      "target": "DDU",
+      "key": "12302:3"
+    },
+    {
+      "train_number": "22436",
+      "runs_on": "1011111",
+      "from_seq": 3,
+      "to_seq": 4,
+      "distance_km": 124.0,
+      "duration_minutes": 110,
+      "source": "PRYJ",
+      "target": "BSB",
+      "key": "22436:3"
+    },
+    {
+      "train_number": "12301",
+      "runs_on": "1111101",
+      "from_seq": 5,
+      "to_seq": 6,
+      "distance_km": 152.0,
+      "duration_minutes": 105,
+      "source": "DDU",
+      "target": "PRYJ",
+      "key": "12301:5"
+    },
+    {
+      "train_number": "12801",
+      "runs_on": "1111111",
+      "from_seq": 5,
+      "to_seq": 6,
+      "distance_km": 152.0,
+      "duration_minutes": 145,
+      "source": "DDU",
+      "target": "PRYJ",
+      "key": "12801:5"
+    },
+    {
+      "train_number": "12302",
+      "runs_on": "1111011",
+      "from_seq": 4,
+      "to_seq": 5,
+      "distance_km": 203.0,
+      "duration_minutes": 125,
+      "source": "DDU",
+      "target": "GAYA",
+      "key": "12302:4"
+    },
+    {
+      "train_number": "12301",
+      "runs_on": "1111101",
+      "from_seq": 4,
+      "to_seq": 5,
+      "distance_km": 203.0,
+      "duration_minutes": 137,
+      "source": "GAYA",
+      "target": "DDU",
+      "key": "12301:4"
+    },
+    {
+      "train_number": "12801",
+      "runs_on": "1111111",
+      "from_seq": 4,
+      "to_seq": 5,
+      "distance_km": 203.0,
+      "duration_minutes": 155,
+      "source": "GAYA",
+      "target": "DDU",
+      "key": "12801:4"
+    },
+    {
+      "train_number": "12302",
+      "runs_on": "1111011",
+      "from_seq": 5,
+      "to_seq": 6,
+      "distance_km": 199.0,
+      "duration_minutes": 157,
+      "source": "GAYA",
+      "target": "DHN",
+      "key": "12302:5"
+    },
+    {
+      "train_number": "12301",
+      "runs_on": "1111101",
+      "from_seq": 3,
+      "to_seq": 4,
+      "distance_km": 199.0,
+      "duration_minutes": 160,
+      "source": "DHN",
+      "target": "GAYA",
+      "key": "12301:3"
+    },
+    {
+      "train_number": "12801",
+      "runs_on": "1111111",
+      "from_seq": 3,
+      "to_seq": 4,
+      "distance_km": 199.0,
+      "duration_minutes": 190,
+      "source": "DHN",
+      "target": "GAYA",
+      "key": "12801:3"
+    },
+    {
+      "train_number": "12302",
+      "runs_on": "1111011",
+      "from_seq": 6,
+      "to_seq": 7,
+      "distance_km": 59.0,
+      "duration_minutes": 55,
+      "source": "DHN",
+      "target": "ASN",
+      "key": "12302:6"
+    },
+    {
+      "train_number": "12301",
+      "runs_on": "1111101",
+      "from_seq": 2,
+      "to_seq": 3,
+      "distance_km": 59.0,
+      "duration_minutes": 55,
+      "source": "ASN",
+      "target": "DHN",
+      "key": "12301:2"
+    },
+    {
+      "train_number": "12302",
+      "runs_on": "1111011",
+      "from_seq": 7,
+      "to_seq": 8,
+      "distance_km": 200.0,
+      "duration_minutes": 138,
+      "source": "ASN",
+      "target": "HWH",
+      "key": "12302:7"
+    },
+    {
+      "train_number": "12301",
+      "runs_on": "1111101",
+      "from_seq": 1,
+      "to_seq": 2,
+      "distance_km": 200.0,
+      "duration_minutes": 133,
+      "source": "HWH",
+      "target": "ASN",
+      "key": "12301:1"
+    },
+    {
+      "train_number": "12007",
+      "runs_on": "1101111",
+      "from_seq": 1,
+      "to_seq": 2,
+      "distance_km": 130.0,
+      "duration_minutes": 95,
+      "source": "MAS",
+      "target": "KPD",
+      "key": "12007:1"
+    },
+    {
+      "train_number": "12609",
+      "runs_on": "1111111",
+      "from_seq": 1,
+      "to_seq": 2,
+      "distance_km": 69.0,
+      "duration_minutes": 60,
+      "source": "MAS",
+      "target": "AJJ",
+      "key": "12609:1"
+    },
+    {
+      "train_number": "12609",
+      "runs_on": "1111111",
+      "from_seq": 2,
+      "to_seq": 3,
+      "distance_km": 61.0,
+      "duration_minutes": 48,
+      "source": "AJJ",
+      "target": "KPD",
+      "key": "12609:2"
+    },
+    {
+      "train_number": "12007",
+      "runs_on": "1101111",
+      "from_seq": 2,
+      "to_seq": 3,
+      "distance_km": 232.0,
+      "duration_minutes": 188,
+      "source": "KPD",
+      "target": "SBC",
+      "key": "12007:2"
+    },
+    {
+      "train_number": "12609",
+      "runs_on": "1111111",
+      "from_seq": 3,
+      "to_seq": 4,
+      "distance_km": 84.0,
+      "duration_minutes": 73,
+      "source": "KPD",
+      "target": "JTJ",
+      "key": "12609:3"
+    },
+    {
+      "train_number": "12609",
+      "runs_on": "1111111",
+      "from_seq": 4,
+      "to_seq": 5,
+      "distance_km": 134.0,
+      "duration_minutes": 148,
+      "source": "JTJ",
+      "target": "KJM",
+      "key": "12609:4"
+    },
+    {
+      "train_number": "12609",
+      "runs_on": "1111111",
+      "from_seq": 5,
+      "to_seq": 6,
+      "distance_km": 14.0,
+      "duration_minutes": 48,
+      "source": "KJM",
+      "target": "SBC",
+      "key": "12609:5"
+    },
+    {
+      "train_number": "12007",
+      "runs_on": "1101111",
+      "from_seq": 3,
+      "to_seq": 4,
+      "distance_km": 138.0,
+      "duration_minutes": 130,
+      "source": "SBC",
+      "target": "MYS",
+      "key": "12007:3"
+    },
+    {
+      "train_number": "12627",
+      "runs_on": "1111111",
+      "from_seq": 1,
+      "to_seq": 2,
+      "distance_km": 568.0,
+      "duration_minutes": 570,
+      "source": "SBC",
+      "target": "KLBG",
+      "key": "12627:1"
+    },
+    {
+      "train_number": "12163",
+      "runs_on": "1111111",
+      "from_seq": 6,
+      "to_seq": 7,
+      "distance_km": 226.0,
+      "duration_minutes": 227,
+      "source": "KLBG",
+      "target": "SC",
+      "key": "12163:6"
+    },
+    {
+      "train_number": "12627",
+      "runs_on": "1111111",
+      "from_seq": 2,
+      "to_seq": 3,
+      "distance_km": 113.0,
+      "duration_minutes": 115,
+      "source": "KLBG",
+      "target": "SUR",
+      "key": "12627:2"
+    },
+    {
+      "train_number": "12163",
+      "runs_on": "1111111",
+      "from_seq": 7,
+      "to_seq": 8,
+      "distance_km": 132.0,
+      "duration_minutes": 115,
+      "source": "SC",
+      "target": "KZJ",
+      "key": "12163:7"
+    },
+    {
+      "train_number": "12163",
+      "runs_on": "1111111",
+      "from_seq": 8,
+      "to_seq": 9,
+      "distance_km": 218.0,
+      "duration_minutes": 218,
+      "source": "KZJ",
+      "target": "BZA",
+      "key": "12163:8"
+    },
+    {
+      "train_number": "12163",
+      "runs_on": "1111111",
+      "from_seq": 9,
+      "to_seq": 10,
+      "distance_km": 431.0,
+      "duration_minutes": 345,
+      "source": "BZA",
+      "target": "MAS",
+      "key": "12163:9"
+    },
+    {
+      "train_number": "12801",
+      "runs_on": "1111111",
+      "from_seq": 1,
+      "to_seq": 2,
+      "distance_km": 63.0,
+      "duration_minutes": 70,
+      "source": "PURI",
+      "target": "BBS",
+      "key": "12801:1"
+    },
+    {
+      "train_number": "12801",
+      "runs_on": "1111111",
+      "from_seq": 2,
+      "to_seq": 3,
+      "distance_km": 499.0,
+      "duration_minutes": 540,
+      "source": "BBS",
+      "target": "DHN",
+      "key": "12801:2"
+    }
+  ]
+}

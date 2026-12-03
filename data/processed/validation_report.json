@@ -1,0 +1,10 @@
+{
+  "valid": true,
+  "error_count": 0,
+  "errors": [],
+  "summary": {
+    "stations": 66,
+    "trains": 26,
+    "schedules": 183
+  }
+}

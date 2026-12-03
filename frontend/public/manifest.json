@@ -1,0 +1,10 @@
+{
+  "name": "RailMitra",
+  "short_name": "RailMitra",
+  "description": "Multilingual Indian Railways Live Status Chatbot",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#1e3a8a",
+  "icons": []
+}

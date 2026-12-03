@@ -1,0 +1,45 @@
+"""FastAPI application entry point for RailMitra."""
+
+from collections.abc import AsyncGenerator
+from contextlib import asynccontextmanager
+
+from fastapi import FastAPI
+from fastapi.middleware.cors import CORSMiddleware
+
+from app.api.router import api_router
+from app.config import get_settings
+from app.db.redis_client import close_redis_client
+from app.db.session import get_engine
+from app.utils.logger import configure_logging, get_logger
+
+settings = get_settings()
+configure_logging(settings.LOG_LEVEL)
+logger = get_logger(__name__)
+
+
+@asynccontextmanager
+async def lifespan(app: FastAPI) -> AsyncGenerator[None, None]:
+    """Manage startup and shutdown lifecycle."""
+    logger.info(f"Starting {settings.APP_NAME} v{settings.APP_VERSION} ({settings.APP_ENV})")
+    yield
+    await close_redis_client()
+    await get_engine().dispose()
+    logger.info(f"Shutting down {settings.APP_NAME}")
+
+
+app = FastAPI(
+    title=settings.APP_NAME,
+    version=settings.APP_VERSION,
+    description="Multilingual Indian Railways live status chatbot API",
+    lifespan=lifespan,
+)
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=settings.CORS_ORIGINS,
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
+
+app.include_router(api_router, prefix=settings.API_V1_PREFIX)
