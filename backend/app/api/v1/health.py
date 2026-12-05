@@ -11,6 +11,7 @@ router = APIRouter(tags=["health"])
 
 
 @router.get("/health", summary="Service health check")
+@router.get("/health/ready", summary="Service readiness probe")
 async def health_check(response: Response) -> dict[str, object]:
     """Check API, PostgreSQL, Redis, and optional LLM availability."""
     settings = get_settings()
