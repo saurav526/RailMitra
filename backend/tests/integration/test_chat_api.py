@@ -155,6 +155,9 @@ def chat_stack(tmp_path_factory: pytest.TempPathFactory):
         running_list_loader=_load_all,
         now_fn=lambda: datetime(2026, 12, 3, 21, 0, tzinfo=IST),
     )
+    mock_provider.force_cancel("12951", False)
+    mock_provider.force_cancel("12627", False)
+    mock_provider.force_cancel("12124", False)
     chain = ProviderChain([mock_provider])
     chat_engine = ChatEngine(state_manager=StateManager(redis_client=mem_redis))
 
@@ -249,7 +252,8 @@ def test_ten_scripted_multi_turn_dialogues(chat_stack) -> None:
     mock_provider.force_cancel("12123", False)
 
     # Stale fallback on outage for 12951
-    mem_redis.store.pop("train:12951:2026-12-03", None)
+    for k in [k for k in mem_redis.store if k.startswith("train:12951:")]:
+        mem_redis.store.pop(k, None)
     mock_provider.set_outage(True)
     stale_reply = _send(client, str(uuid.uuid4()), "Where is 12951 now?")
     assert "cached" in stale_reply["text"].lower()

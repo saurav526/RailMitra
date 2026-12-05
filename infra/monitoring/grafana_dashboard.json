@@ -1,1 +1,24 @@
-﻿
+﻿{
+  "title": "RailMitra Overview",
+  "schemaVersion": 39,
+  "panels": [
+    {
+      "id": 1,
+      "title": "Total Chat Turns",
+      "type": "stat",
+      "targets": [{ "expr": "total_chat_turns" }]
+    },
+    {
+      "id": 2,
+      "title": "LLM Fallback Rate",
+      "type": "gauge",
+      "targets": [{ "expr": "llm_fallback_rate" }]
+    },
+    {
+      "id": 3,
+      "title": "Cache Hit Rate",
+      "type": "stat",
+      "targets": [{ "expr": "cache_hit_rate" }]
+    }
+  ]
+}

@@ -78,7 +78,7 @@ class MockLiveDataProvider(LiveDataProvider):
         self._sim_anchor = datetime.combine(self._real_anchor.date(), time(0, 0), tzinfo=IST)
 
         # Scenario overrides (can be controlled via admin endpoints or tests)
-        self._forced_cancels: set[str] = set()
+        self._cancel_overrides: dict[str, bool] = {}
         self._forced_delays: dict[str, int] = {}
         self._outage_enabled: bool = settings.SIMULATION_FORCE_OUTAGE
 
@@ -93,12 +93,9 @@ class MockLiveDataProvider(LiveDataProvider):
         return self._sim_anchor + elapsed
 
     def force_cancel(self, train_no: str, enabled: bool = True) -> None:
-        """Force a train to report as cancelled (or clear the override)."""
+        """Force a train's cancellation state (True/False)."""
         num = train_no.strip().zfill(5)
-        if enabled:
-            self._forced_cancels.add(num)
-        else:
-            self._forced_cancels.discard(num)
+        self._cancel_overrides[num] = enabled
 
     def force_delay(self, train_no: str, minutes: int | None) -> None:
         """Force a specific delay in minutes for a train (or clear with None)."""
@@ -161,8 +158,8 @@ class MockLiveDataProvider(LiveDataProvider):
         return delays
 
     def _is_cancelled(self, train_no: str, start_date: date) -> bool:
-        if train_no in self._forced_cancels:
-            return True
+        if train_no in self._cancel_overrides:
+            return self._cancel_overrides[train_no]
         # ~4% deterministic cancellation rate
         return (_seed_int(f"cancel:{train_no}:{start_date.isoformat()}") % 25) == 0
 

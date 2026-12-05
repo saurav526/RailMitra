@@ -1,1 +1,28 @@
-﻿
+﻿apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: railmitra-worker
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: railmitra-worker
+  template:
+    metadata:
+      labels:
+        app: railmitra-worker
+    spec:
+      containers:
+        - name: worker
+          image: ghcr.io/your-org/railmitra-backend:latest
+          command: ["celery", "-A", "workers.celery_app", "worker", "--loglevel=info"]
+          envFrom:
+            - secretRef:
+                name: railmitra-secrets
+          resources:
+            requests:
+              cpu: "200m"
+              memory: "256Mi"
+            limits:
+              cpu: "500m"
+              memory: "512Mi"

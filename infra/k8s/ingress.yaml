@@ -1,1 +1,29 @@
-﻿
+﻿apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: railmitra-ingress
+  annotations:
+    cert-manager.io/cluster-issuer: letsencrypt-prod
+spec:
+  tls:
+    - hosts:
+        - railmitra.example.com
+      secretName: railmitra-tls
+  rules:
+    - host: railmitra.example.com
+      http:
+        paths:
+          - path: /api
+            pathType: Prefix
+            backend:
+              service:
+                name: railmitra-backend
+                port:
+                  number: 8000
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: railmitra-frontend
+                port:
+                  number: 80

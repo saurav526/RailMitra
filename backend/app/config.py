@@ -87,7 +87,15 @@ class Settings(BaseSettings):
     # Channels
     WHATSAPP_VERIFY_TOKEN: str = ""
     WHATSAPP_ACCESS_TOKEN: str = ""
+    WHATSAPP_APP_SECRET: str = ""
+    WHATSAPP_PHONE_NUMBER_ID: str = ""
+    WHATSAPP_MOCK_MODE: bool = True
+    PHONE_HASH_SALT: str = "railmitra-dev-salt"
+    PHONE_ENCRYPTION_KEY: str = ""
     TELEGRAM_BOT_TOKEN: str = ""
+    TELEGRAM_WEBHOOK_SECRET: str = ""
+    TELEGRAM_MODE: Literal["webhook", "polling"] = "webhook"
+    TELEGRAM_MOCK_MODE: bool = True
 
 
 @lru_cache

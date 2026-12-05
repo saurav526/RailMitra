@@ -18,6 +18,7 @@ try:
         include=[
             "workers.poll_live_status",
             "workers.refresh_schedules",
+            "workers.send_alerts",
         ],
     )
 
@@ -37,6 +38,10 @@ try:
             "poll-priority-trains-every-30s": {
                 "task": "workers.poll_live_status.poll_priority_trains_task",
                 "schedule": 30.0,
+            },
+            "send-proactive-alerts-every-120s": {
+                "task": "workers.send_alerts.send_alerts_task",
+                "schedule": 120.0,
             },
             "refresh-static-schedules-daily": {
                 "task": "workers.refresh_schedules.refresh_schedules_task",

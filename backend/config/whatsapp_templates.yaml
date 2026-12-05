@@ -1,0 +1,17 @@
+# Proposed WhatsApp Business Cloud API templates (must be created and approved in Meta Business Manager before use).
+
+templates:
+  train_delay_alert:
+    en: "RailMitra Alert: Train {{1}} ({{2}}) is running {{3}} min late. Next stop: {{4}}, expected at {{5}}. Reply STOP to unsubscribe."
+    hi: "रेलमित्र अलर्ट: गाड़ी {{1}} ({{2}}) {{3}} मिनट लेट चल रही है। अगला स्टेशन: {{4}}, संभावित समय {{5}}। रोकने के लिए STOP लिखें।"
+    mr: "रेलमित्र अलर्ट: गाडी {{1}} ({{2}}) {{3}} मिनिटे उशिराने धावत आहे. पुढील स्थानक: {{4}}, अपेक्षित वेळ {{5}}. बंद करण्यासाठी STOP लिहा."
+
+  platform_change_alert:
+    en: "RailMitra Alert: Train {{1}} is now expected on Platform {{2}} at {{3}}."
+    hi: "रेलमित्र अलर्ट: गाड़ी {{1}} अब {{3}} के प्लेटफॉर्म {{2}} पर आने की संभावना है।"
+    mr: "रेलमित्र अलर्ट: गाडी {{1}} आता {{3}} येथे फलाट क्रमांक {{2}} वर येण्याची शक्यता आहे."
+
+  train_cancelled_alert:
+    en: "RailMitra Alert: Train {{1}} ({{2}}) has been CANCELLED for {{3}}. Please verify on official Indian Railways channels."
+    hi: "रेलमित्र अलर्ट: गाड़ी {{1}} ({{2}}) {{3}} के लिए रद्द (CANCELLED) कर दी गई है। कृपया आधिकारिक भारतीय रेल पर पुष्टि करें।"
+    mr: "रेलमित्र अलर्ट: गाडी {{1}} ({{2}}) {{3}} साठी रद्द (CANCELLED) करण्यात आली आहे. कृपया अधिकृत भारतीय रेल्वेवर खात्री करा."

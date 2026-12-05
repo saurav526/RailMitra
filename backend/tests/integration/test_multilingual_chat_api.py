@@ -156,6 +156,8 @@ def ml_stack(tmp_path_factory: pytest.TempPathFactory):
         running_list_loader=_load_all,
         now_fn=lambda: datetime(2026, 12, 3, 21, 0, tzinfo=IST),
     )
+    mock_provider.force_cancel("12951", False)
+    mock_provider.force_cancel("12124", False)
     chain = ProviderChain([mock_provider])
     chat_engine = ChatEngine(state_manager=StateManager(redis_client=mem_redis))
 
