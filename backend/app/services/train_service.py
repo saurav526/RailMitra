@@ -122,6 +122,17 @@ async def search_trains(
     ]
 
 
+async def list_trains(
+    db: AsyncSession,
+    limit: int = 200,
+    offset: int = 0,
+) -> list[TrainOut]:
+    """Return all trains ordered by train number."""
+    stmt = select(Train).order_by(Train.number).offset(offset).limit(limit)
+    rows = (await db.scalars(stmt)).all()
+    return [TrainOut.model_validate(t) for t in rows]
+
+
 async def get_train_route(db: AsyncSession, number: str) -> TrainRouteOut | None:
     """Return a train and its ordered list of stops with station names."""
     train = await get_train_by_number(db, number)
@@ -129,7 +140,7 @@ async def get_train_route(db: AsyncSession, number: str) -> TrainRouteOut | None
         return None
 
     stmt = (
-        select(Route, Station.name)
+        select(Route, Station.name, Station.is_junction)
         .join(Station, Route.station_code == Station.code)
         .where(Route.train_number == train.number)
         .order_by(Route.stop_sequence)
@@ -140,6 +151,7 @@ async def get_train_route(db: AsyncSession, number: str) -> TrainRouteOut | None
             stop_sequence=route.stop_sequence,
             station_code=route.station_code,
             station_name=station_name,
+            is_junction=bool(is_junction),
             arrival_time=route.arrival_time,
             departure_time=route.departure_time,
             day_offset=route.day_offset,
@@ -147,7 +159,7 @@ async def get_train_route(db: AsyncSession, number: str) -> TrainRouteOut | None
             halt_minutes=route.halt_minutes,
             default_platform=route.default_platform,
         )
-        for route, station_name in rows
+        for route, station_name, is_junction in rows
     ]
     return TrainRouteOut(train=TrainOut.model_validate(train), stops=stops)
 

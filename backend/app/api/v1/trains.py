@@ -25,11 +25,22 @@ from app.services.train_service import (
     get_train_location_service,
     get_train_route,
     get_trains_between,
+    list_trains,
     search_trains,
 )
 from app.utils.rate_limiter import rate_limit_dependency
 
 router = APIRouter(prefix="/trains", tags=["trains"])
+
+
+@router.get("", response_model=list[TrainOut], summary="List all trains")
+async def list_trains_endpoint(
+    limit: int = Query(200, ge=1, le=500),
+    offset: int = Query(0, ge=0),
+    db: AsyncSession = Depends(get_db),
+) -> list[TrainOut]:
+    """Return all trains ordered by train number."""
+    return await list_trains(db, limit=limit, offset=offset)
 
 
 def get_cache_service() -> CacheService:

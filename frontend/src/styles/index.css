@@ -1,3 +1,70 @@
 ﻿@tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+@keyframes rail-train-glide {
+  0% {
+    transform: translate3d(-460px, 0, 0);
+  }
+  100% {
+    transform: translate3d(calc(100vw + 120px), 0, 0);
+  }
+}
+
+@keyframes rail-train-reverse {
+  0% {
+    transform: translate3d(calc(100vw + 120px), 0, 0);
+  }
+  100% {
+    transform: translate3d(-420px, 0, 0);
+  }
+}
+
+@keyframes rail-track-scroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-48px, 0, 0);
+  }
+}
+
+@keyframes rail-signal-pulse {
+  0%,
+  100% {
+    opacity: 0.45;
+    transform: scale(0.95);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.12);
+  }
+}
+
+.animate-rail-train {
+  animation: rail-train-glide 16s linear infinite;
+  will-change: transform;
+}
+
+.animate-rail-train-slow {
+  animation: rail-train-reverse 26s linear infinite;
+  will-change: transform;
+}
+
+.animate-rail-sleepers {
+  animation: rail-track-scroll 0.9s linear infinite;
+  will-change: transform;
+}
+
+.animate-rail-signal {
+  animation: rail-signal-pulse 2.4s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-rail-train,
+  .animate-rail-train-slow,
+  .animate-rail-sleepers,
+  .animate-rail-signal {
+    animation: none !important;
+  }
+}

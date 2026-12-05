@@ -27,6 +27,21 @@ def _fuzzy_score(query: str, candidate: str) -> float:
     return round(SequenceMatcher(None, q, c).ratio() * 100.0, 2)
 
 
+async def list_stations(
+    db: AsyncSession,
+    junctions_only: bool = False,
+    limit: int = 500,
+    offset: int = 0,
+) -> list[StationOut]:
+    """Return all stations (or junctions only) ordered by station code."""
+    stmt = select(Station)
+    if junctions_only:
+        stmt = stmt.where(Station.is_junction.is_(True))
+    stmt = stmt.order_by(Station.code).offset(offset).limit(limit)
+    rows = (await db.scalars(stmt)).all()
+    return [StationOut.model_validate(s) for s in rows]
+
+
 async def get_station_by_code(db: AsyncSession, code: str) -> Station | None:
     """Fetch a station by its uppercase station code (or exact alias fallback)."""
     normalized = code.strip().upper()

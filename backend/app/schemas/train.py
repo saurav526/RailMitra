@@ -95,6 +95,7 @@ class RouteStopOut(BaseModel):
     stop_sequence: int
     station_code: str
     station_name: str
+    is_junction: bool = False
     arrival_time: time | None = None
     departure_time: time | None = None
     day_offset: int

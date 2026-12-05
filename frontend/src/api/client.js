@@ -47,6 +47,16 @@ export const api = {
   /** @param {string} trainNo */
   getTrainLocation: (trainNo) => request(`/trains/${encodeURIComponent(trainNo)}/location`),
 
+  /** @param {string} trainNo */
+  getTrainRoute: (trainNo) => request(`/trains/${encodeURIComponent(trainNo)}/route`),
+
+  /** @param {number} [limit=200] */
+  listTrains: (limit = 200) => request(`/trains?limit=${limit}`),
+
+  /** @param {boolean} [junctionsOnly=false] */
+  listStations: (junctionsOnly = false) =>
+    request(`/stations?junctions_only=${junctionsOnly}&limit=500`),
+
   /** @param {string} query */
   searchStations: (query) =>
     request(`/stations/search?q=${encodeURIComponent(query)}&limit=6`),

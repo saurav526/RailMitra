@@ -8,11 +8,22 @@ from app.db.session import get_db
 from app.providers.provider_factory import ProviderChain
 from app.schemas.station import StationBoardOut, StationOut, StationSearchMatch
 from app.services.cache_service import CacheService
-from app.services.station_service import get_station_by_code, search_stations
+from app.services.station_service import get_station_by_code, list_stations, search_stations
 from app.services.train_service import StationNotFoundError, get_station_board_service
 from app.utils.rate_limiter import rate_limit_dependency
 
 router = APIRouter(prefix="/stations", tags=["stations"])
+
+
+@router.get("", response_model=list[StationOut], summary="List all stations and junctions")
+async def list_stations_endpoint(
+    junctions_only: bool = Query(False, description="Return only junction stations"),
+    limit: int = Query(500, ge=1, le=1000),
+    offset: int = Query(0, ge=0),
+    db: AsyncSession = Depends(get_db),
+) -> list[StationOut]:
+    """Return all stations and junctions ordered by code."""
+    return await list_stations(db, junctions_only=junctions_only, limit=limit, offset=offset)
 
 
 @router.get("/search", response_model=list[StationSearchMatch], summary="Fuzzy search stations")

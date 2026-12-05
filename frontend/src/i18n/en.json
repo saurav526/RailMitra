@@ -4,6 +4,7 @@
   "navChat": "Chat",
   "navTrack": "Track Train",
   "navBoard": "Station Board",
+  "navDirectory": "Trains & Routes",
   "inputPlaceholder": "Ask about a train (e.g. Where is 12951?)",
   "send": "Send",
   "offlineBanner": "You are offline. Showing cached info where available.",
