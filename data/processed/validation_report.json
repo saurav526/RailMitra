@@ -3,8 +3,8 @@
   "error_count": 0,
   "errors": [],
   "summary": {
-    "stations": 66,
-    "trains": 26,
-    "schedules": 183
+    "stations": 186,
+    "trains": 65,
+    "schedules": 546
   }
 }

@@ -142,6 +142,9 @@ def load_to_db(
                 counts["trains"]["updated"] += 1
         session.flush()
 
+        valid_station_codes = {str(c) for c in stations_df["code"]}
+        valid_train_numbers = {str(n) for n in trains_df["number"]}
+
         # 3. Routes
         existing_routes = {
             (r.train_number, r.stop_sequence): r for r in session.scalars(select(Route)).all()
@@ -174,12 +177,17 @@ def load_to_db(
                 obj.halt_minutes = int(row["halt_minutes"])
                 obj.default_platform = plat
                 counts["routes"]["updated"] += 1
+        session.flush()
 
         # 4. Station Aliases
         existing_stn_aliases = {sa.alias: sa for sa in session.scalars(select(StationAlias)).all()}
+        skipped_stn_codes: set[str] = set()
         for _, row in station_aliases_df.iterrows():
             alias = str(row["alias"])
             code = str(row["station_code"])
+            if code not in valid_station_codes:
+                skipped_stn_codes.add(code)
+                continue
             obj = existing_stn_aliases.get(alias)
             if obj is None:
                 session.add(StationAlias(alias=alias, station_code=code))
@@ -187,18 +195,33 @@ def load_to_db(
             else:
                 obj.station_code = code
                 counts["station_aliases"]["updated"] += 1
+        if skipped_stn_codes:
+            logger.warning(
+                "Skipped station_aliases for unseeded station_code(s): %s",
+                sorted(skipped_stn_codes),
+            )
+        session.flush()
 
         # 5. Train Aliases
         existing_trn_aliases = {
             (ta.alias, ta.train_number): ta for ta in session.scalars(select(TrainAlias)).all()
         }
+        skipped_trn_numbers: set[str] = set()
         for _, row in train_aliases_df.iterrows():
             key = (str(row["alias"]), str(row["train_number"]))
+            if key[1] not in valid_train_numbers:
+                skipped_trn_numbers.add(key[1])
+                continue
             if key not in existing_trn_aliases:
                 session.add(TrainAlias(alias=key[0], train_number=key[1]))
                 counts["train_aliases"]["inserted"] += 1
             else:
                 counts["train_aliases"]["updated"] += 1
+        if skipped_trn_numbers:
+            logger.warning(
+                "Skipped train_aliases for unseeded train_number(s): %s",
+                sorted(skipped_trn_numbers),
+            )
 
     engine.dispose()
     logger.info("DB load complete: %s", counts)
