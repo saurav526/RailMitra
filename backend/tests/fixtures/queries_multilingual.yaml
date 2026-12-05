@@ -1,0 +1,642 @@
+- query: 12951 कहाँ है?
+  language: hi
+  intent: live_status
+  train_number: '12951'
+- query: १२९५१??
+  language: hi
+  intent: live_status
+  train_number: '12951'
+- query: मुंबई राजधानी अभी कहाँ है
+  language: hi
+  intent: live_status
+  train_number: '12951'
+- query: 12627 किधर है अभी
+  language: hi
+  intent: live_status
+  train_number: '12627'
+- query: 12124 का रनिंग स्टेटस क्या है
+  language: hi
+  intent: live_status
+  train_number: '12124'
+- query: गाड़ी 12301 कहाँ पहुंची है
+  language: hi
+  intent: live_status
+  train_number: '12301'
+- query: 12951 सूरत कब पहुँचेगी?
+  language: hi
+  intent: arrival_time
+  train_number: '12951'
+  station: ST
+- query: १२६२७ पुणे कितने बजे आएगी
+  language: hi
+  intent: arrival_time
+  train_number: '12627'
+  station: PUNE
+- query: 12124 नई दिल्ली कब पहुंचेगी
+  language: hi
+  intent: arrival_time
+  train_number: '12124'
+  station: NDLS
+- query: 12301 कानपुर कब आएगी
+  language: hi
+  intent: arrival_time
+  train_number: '12301'
+  station: CNB
+- query: 12951 मुंबई सेंट्रल से कब छूटेगी?
+  language: hi
+  intent: departure_time
+  train_number: '12951'
+  station: BCT
+- query: 12124 पुणे से कब निकलेगी
+  language: hi
+  intent: departure_time
+  train_number: '12124'
+  station: PUNE
+- query: 12627 भोपाल से कब चलेगी
+  language: hi
+  intent: departure_time
+  train_number: '12627'
+  station: BPL
+- query: 12951 कितनी लेट है?
+  language: hi
+  intent: delay_info
+  train_number: '12951'
+- query: १२६२७ कितना लेट चल रही है
+  language: hi
+  intent: delay_info
+  train_number: '12627'
+- query: क्या ट्रेन 12124 समय पर है
+  language: hi
+  intent: delay_info
+  train_number: '12124'
+- query: मुंबई राजधानी कितनी लेट है
+  language: hi
+  intent: delay_info
+  train_number: '12951'
+- query: 12627 पुणे के किस प्लेटफॉर्म पर आएगी?
+  language: hi
+  intent: platform_info
+  train_number: '12627'
+  station: PUNE
+- query: 12951 सूरत प्लेटफॉर्म नंबर बताओ
+  language: hi
+  intent: platform_info
+  train_number: '12951'
+  station: ST
+- query: पुणे से नई दिल्ली के लिए ट्रेन बताओ
+  language: hi
+  intent: trains_between
+  from_station: PUNE
+  to_station: NDLS
+- query: मुंबई से पुणे कल कौन सी ट्रेन है
+  language: hi
+  intent: trains_between
+  from_station: CSMT
+  to_station: PUNE
+- query: पुणे से सूरत ट्रेन
+  language: hi
+  intent: trains_between
+  from_station: PUNE
+  to_station: ST
+- query: 12951 का पूरा टाइम टेबल बताओ
+  language: hi
+  intent: train_schedule
+  train_number: '12951'
+- query: १२१२४ कहाँ कहाँ रुकती है
+  language: hi
+  intent: train_schedule
+  train_number: '12124'
+- query: ट्रेन 12627 का रूट दिखाओ
+  language: hi
+  intent: train_schedule
+  train_number: '12627'
+- query: मेरा पीएनआर 1234567890 चेक करो
+  language: hi
+  intent: pnr_status
+- query: पीएनआर स्टेटस बताओ
+  language: hi
+  intent: pnr_status
+- query: 12951 में सीट खाली है क्या?
+  language: hi
+  intent: seat_availability
+  train_number: '12951'
+- query: 12124 में टिकट मिल जाएगी क्या
+  language: hi
+  intent: seat_availability
+  train_number: '12124'
+- query: क्या 12951 आज रद्द है?
+  language: hi
+  intent: cancellations
+  train_number: '12951'
+- query: १२१२४ कैंसल हुई है क्या
+  language: hi
+  intent: cancellations
+  train_number: '12124'
+- query: मदद करो
+  language: hi
+  intent: help
+- query: आप क्या कर सकते हो
+  language: hi
+  intent: help
+- query: नमस्ते
+  language: hi
+  intent: greeting
+- query: धन्यवाद
+  language: hi
+  intent: thanks
+- query: बहुत शुक्रिया
+  language: hi
+  intent: thanks
+- query: अलविदा
+  language: hi
+  intent: goodbye
+- query: आज मौसम कैसा है
+  language: hi
+  intent: out_of_scope
+- query: कोई चुटकुला सुनाओ
+  language: hi
+  intent: out_of_scope
+- query: 12951 ND से कब निकलेगी
+  language: hi
+  intent: departure_time
+  train_number: '12951'
+  station: NDLS
+- query: 12951 kahan hai abhi
+  language: hi-Latn
+  intent: live_status
+  train_number: '12951'
+- query: 12951 kahan hai now?
+  language: hi-Latn
+  intent: live_status
+  train_number: '12951'
+- query: mumbai rajdhani kahan hai
+  language: hi-Latn
+  intent: live_status
+  train_number: '12951'
+- query: 12627 kidhar hai
+  language: hi-Latn
+  intent: live_status
+  train_number: '12627'
+- query: gaadi 12124 kahaan h
+  language: hi-Latn
+  intent: live_status
+  train_number: '12124'
+- query: 12301 live status batao
+  language: hi-Latn
+  intent: live_status
+  train_number: '12301'
+- query: 12951 surat kab pahunchegi
+  language: hi-Latn
+  intent: arrival_time
+  train_number: '12951'
+  station: ST
+- query: 12627 pune kb pahuchegi
+  language: hi-Latn
+  intent: arrival_time
+  train_number: '12627'
+  station: PUNE
+- query: 12124 csmt kitne baje aayegi
+  language: hi-Latn
+  intent: arrival_time
+  train_number: '12124'
+  station: CSMT
+- query: 12951 vadodara kab pohonchegi
+  language: hi-Latn
+  intent: arrival_time
+  train_number: '12951'
+  station: BRC
+- query: 12951 surat se kab niklegi
+  language: hi-Latn
+  intent: departure_time
+  train_number: '12951'
+  station: ST
+- query: 12124 pune se kab chhutegi
+  language: hi-Latn
+  intent: departure_time
+  train_number: '12124'
+  station: PUNE
+- query: 12627 bhopal se kb chalegi
+  language: hi-Latn
+  intent: departure_time
+  train_number: '12627'
+  station: BPL
+- query: Mumbai Rajdhani kitni late hai?
+  language: hi-Latn
+  intent: delay_info
+  train_number: '12951'
+- query: 12951 kitni late h
+  language: hi-Latn
+  intent: delay_info
+  train_number: '12951'
+- query: 12627 kitna late chal rahi hai
+  language: hi-Latn
+  intent: delay_info
+  train_number: '12627'
+- query: kya 12124 time par hai
+  language: hi-Latn
+  intent: delay_info
+  train_number: '12124'
+- query: 12627 pune par kaun se platform par aayegi
+  language: hi-Latn
+  intent: platform_info
+  train_number: '12627'
+  station: PUNE
+- query: 12951 surat kis platform pe aayegi
+  language: hi-Latn
+  intent: platform_info
+  train_number: '12951'
+  station: ST
+- query: pune se delhi ke liye trains batao
+  language: hi-Latn
+  intent: trains_between
+  from_station: PUNE
+  to_station: NDLS
+- query: mumbai se pune kal kaun si train hai
+  language: hi-Latn
+  intent: trains_between
+  from_station: CSMT
+  to_station: PUNE
+- query: surat aur vadodara ke beech trains
+  language: hi-Latn
+  intent: trains_between
+  from_station: ST
+  to_station: BRC
+- query: 12951 ka pura timetable batao
+  language: hi-Latn
+  intent: train_schedule
+  train_number: '12951'
+- query: 12124 kahan kahan rukti hai
+  language: hi-Latn
+  intent: train_schedule
+  train_number: '12124'
+- query: 12627 ke stops batao
+  language: hi-Latn
+  intent: train_schedule
+  train_number: '12627'
+- query: mera pnr 1234567890 check karo
+  language: hi-Latn
+  intent: pnr_status
+- query: pnr status batao
+  language: hi-Latn
+  intent: pnr_status
+- query: 12951 mein seat khali hai kya
+  language: hi-Latn
+  intent: seat_availability
+  train_number: '12951'
+- query: 12124 mein ticket mil jayegi kya
+  language: hi-Latn
+  intent: seat_availability
+  train_number: '12124'
+- query: kya 12951 aaj cancel hai
+  language: hi-Latn
+  intent: cancellations
+  train_number: '12951'
+- query: 12124 radd toh nahi hui
+  language: hi-Latn
+  intent: cancellations
+  train_number: '12124'
+- query: madad karo
+  language: hi-Latn
+  intent: help
+- query: kya kar sakte ho
+  language: hi-Latn
+  intent: help
+- query: namaste ji
+  language: hi-Latn
+  intent: greeting
+- query: kaise ho
+  language: hi-Latn
+  intent: greeting
+- query: shukriya
+  language: hi-Latn
+  intent: thanks
+- query: dhanyawad
+  language: hi-Latn
+  intent: thanks
+- query: alvida
+  language: hi-Latn
+  intent: goodbye
+- query: aaj mausam kaisa hai
+  language: hi-Latn
+  intent: out_of_scope
+- query: koi joke sunao
+  language: hi-Latn
+  intent: out_of_scope
+- query: 12951 आता कुठे आहे?
+  language: mr
+  intent: live_status
+  train_number: '12951'
+- query: १२१२४ सध्या कोठे आहे
+  language: mr
+  intent: live_status
+  train_number: '12124'
+- query: गाडी 12627 कुठे पोहोचली आहे
+  language: mr
+  intent: live_status
+  train_number: '12627'
+- query: डेक्कन क्वीन आता कुठे आहे
+  language: mr
+  intent: live_status
+  train_number: '12124'
+- query: 12951 चे लाईव्ह लोकेशन सांगा
+  language: mr
+  intent: live_status
+  train_number: '12951'
+- query: 12951 सुरत ला कधी पोहोचेल?
+  language: mr
+  intent: arrival_time
+  train_number: '12951'
+  station: ST
+- query: १२६२७ पुणे ला किती वाजता येईल
+  language: mr
+  intent: arrival_time
+  train_number: '12627'
+  station: PUNE
+- query: गाडी 12124 मुंबई वर कधी पोचेल
+  language: mr
+  intent: arrival_time
+  train_number: '12124'
+  station: CSMT
+- query: 12951 मुंबई सेंट्रल पासून कधी सुटेल?
+  language: mr
+  intent: departure_time
+  train_number: '12951'
+  station: BCT
+- query: 12124 पुणे वरून कधी निघेल
+  language: mr
+  intent: departure_time
+  train_number: '12124'
+  station: PUNE
+- query: गाडी 12627 भोपाळ पासून कधी सुटते
+  language: mr
+  intent: departure_time
+  train_number: '12627'
+  station: BPL
+- query: 12951 किती उशिराने धावत आहे?
+  language: mr
+  intent: delay_info
+  train_number: '12951'
+- query: १२१२४ किती लेट आहे
+  language: mr
+  intent: delay_info
+  train_number: '12124'
+- query: डेक्कन क्वीन किती उशिरा आहे
+  language: mr
+  intent: delay_info
+  train_number: '12124'
+- query: गाडी 12627 वेळेवर आहे का
+  language: mr
+  intent: delay_info
+  train_number: '12627'
+- query: 12627 पुणे मध्ये कोणत्या प्लॅटफॉर्मवर येईल?
+  language: mr
+  intent: platform_info
+  train_number: '12627'
+  station: PUNE
+- query: 12951 सुरत फलाट क्रमांक किती आहे
+  language: mr
+  intent: platform_info
+  train_number: '12951'
+  station: ST
+- query: पुणे ते नवी दिल्ली गाड्या दाखवा
+  language: mr
+  intent: trains_between
+  from_station: PUNE
+  to_station: NDLS
+- query: पुणे पासून मुंबई पर्यंत उद्या कोणती गाडी आहे
+  language: mr
+  intent: trains_between
+  from_station: PUNE
+  to_station: CSMT
+- query: मुंबई ते पुणे गाड्या सांगा
+  language: mr
+  intent: trains_between
+  from_station: CSMT
+  to_station: PUNE
+- query: 12951 चे वेळापत्रक सांगा
+  language: mr
+  intent: train_schedule
+  train_number: '12951'
+- query: १२१२४ कुठे कुठे थांबते
+  language: mr
+  intent: train_schedule
+  train_number: '12124'
+- query: गाडी 12627 चा पूर्ण मार्ग दाखवा
+  language: mr
+  intent: train_schedule
+  train_number: '12627'
+- query: माझा पीएनआर 1234567890 तपासा
+  language: mr
+  intent: pnr_status
+- query: पीएनआर स्टेटस सांगा
+  language: mr
+  intent: pnr_status
+- query: 12951 मध्ये जागा उपलब्ध आहे का?
+  language: mr
+  intent: seat_availability
+  train_number: '12951'
+- query: उद्या 12124 मध्ये सीट आहे का
+  language: mr
+  intent: seat_availability
+  train_number: '12124'
+- query: आज 12951 रद्द आहे का?
+  language: mr
+  intent: cancellations
+  train_number: '12951'
+- query: १२१२४ कॅन्सल झाली आहे का
+  language: mr
+  intent: cancellations
+  train_number: '12124'
+- query: मदत करा
+  language: mr
+  intent: help
+- query: तुम्ही काय करू शकता
+  language: mr
+  intent: help
+- query: नमस्कार
+  language: mr
+  intent: greeting
+- query: शुभ सकाळ
+  language: mr
+  intent: greeting
+- query: धन्यवाद
+  language: mr
+  intent: thanks
+- query: खूप आभार
+  language: mr
+  intent: thanks
+- query: निरोप
+  language: mr
+  intent: goodbye
+- query: पुन्हा भेटू
+  language: mr
+  intent: goodbye
+- query: आज हवामान कसे आहे
+  language: mr
+  intent: out_of_scope
+- query: एक विनोद सांगा
+  language: mr
+  intent: out_of_scope
+- query: 12951 आज कुठे आहे
+  language: mr
+  intent: live_status
+  train_number: '12951'
+- query: 12951 kuthe ahe ata
+  language: mr-Latn
+  intent: live_status
+  train_number: '12951'
+- query: 12124 kothe aahe
+  language: mr-Latn
+  intent: live_status
+  train_number: '12124'
+- query: gadi 12627 kuthe pohochli ahe
+  language: mr-Latn
+  intent: live_status
+  train_number: '12627'
+- query: 12951 live status sanga
+  language: mr-Latn
+  intent: live_status
+  train_number: '12951'
+- query: 12951 surat la kadhi pohochel
+  language: mr-Latn
+  intent: arrival_time
+  train_number: '12951'
+  station: ST
+- query: 12627 pune la kiti vajta yeil
+  language: mr-Latn
+  intent: arrival_time
+  train_number: '12627'
+  station: PUNE
+- query: gadi 12124 csmt kadhi pochel
+  language: mr-Latn
+  intent: arrival_time
+  train_number: '12124'
+  station: CSMT
+- query: 12951 surat pasun kadhi sutel
+  language: mr-Latn
+  intent: departure_time
+  train_number: '12951'
+  station: ST
+- query: 12124 pune varun kadhi nighel
+  language: mr-Latn
+  intent: departure_time
+  train_number: '12124'
+  station: PUNE
+- query: gadi 12627 bhopal pasun kadhi sutte
+  language: mr-Latn
+  intent: departure_time
+  train_number: '12627'
+  station: BPL
+- query: 12951 kiti ushir ahe
+  language: mr-Latn
+  intent: delay_info
+  train_number: '12951'
+- query: 12124 kiti ushira aahe
+  language: mr-Latn
+  intent: delay_info
+  train_number: '12124'
+- query: deccan queen kiti ushir ahe
+  language: mr-Latn
+  intent: delay_info
+  train_number: '12124'
+- query: gadi 12627 velevar ahe ka
+  language: mr-Latn
+  intent: delay_info
+  train_number: '12627'
+- query: 12627 pune la kontya platform var yeil
+  language: mr-Latn
+  intent: platform_info
+  train_number: '12627'
+  station: PUNE
+- query: 12951 surat kuthlya falat var yeil
+  language: mr-Latn
+  intent: platform_info
+  train_number: '12951'
+  station: ST
+- query: pune pasun delhi paryant trains sanga
+  language: mr-Latn
+  intent: trains_between
+  from_station: PUNE
+  to_station: NDLS
+- query: pune te mumbai udya konti gadi ahe
+  language: mr-Latn
+  intent: trains_between
+  from_station: PUNE
+  to_station: CSMT
+- query: mumbai ani pune madhlya gadya dakhva
+  language: mr-Latn
+  intent: trains_between
+  from_station: CSMT
+  to_station: PUNE
+- query: 12951 che velapatrak sanga
+  language: mr-Latn
+  intent: train_schedule
+  train_number: '12951'
+- query: 12124 kuthe kuthe thambte
+  language: mr-Latn
+  intent: train_schedule
+  train_number: '12124'
+- query: gadi 12627 cha route sanga
+  language: mr-Latn
+  intent: train_schedule
+  train_number: '12627'
+- query: maza pnr 1234567890 check kara
+  language: mr-Latn
+  intent: pnr_status
+- query: pnr status sanga
+  language: mr-Latn
+  intent: pnr_status
+- query: 12951 madhe jaga ahe ka
+  language: mr-Latn
+  intent: seat_availability
+  train_number: '12951'
+- query: udya 12124 madhe seat uplabdha ahe ka
+  language: mr-Latn
+  intent: seat_availability
+  train_number: '12124'
+- query: aaj 12951 radd ahe ka
+  language: mr-Latn
+  intent: cancellations
+  train_number: '12951'
+- query: 12124 cancel jhali ahe ka
+  language: mr-Latn
+  intent: cancellations
+  train_number: '12124'
+- query: madat kara
+  language: mr-Latn
+  intent: help
+- query: tumhi kay karu shakta
+  language: mr-Latn
+  intent: help
+- query: namaskar
+  language: mr-Latn
+  intent: greeting
+- query: kase ahat
+  language: mr-Latn
+  intent: greeting
+- query: dhanyavad
+  language: mr-Latn
+  intent: thanks
+- query: khup abhar
+  language: mr-Latn
+  intent: thanks
+- query: punha bhetu
+  language: mr-Latn
+  intent: goodbye
+- query: chala bye
+  language: mr-Latn
+  intent: goodbye
+- query: aaj havaman kase ahe
+  language: mr-Latn
+  intent: out_of_scope
+- query: ek vinod sanga
+  language: mr-Latn
+  intent: out_of_scope
+- query: 12951 kuthe ahe
+  language: mr-Latn
+  intent: live_status
+  train_number: '12951'
+- query: 12627 kiti ushir ahe
+  language: mr-Latn
+  intent: delay_info
+  train_number: '12627'

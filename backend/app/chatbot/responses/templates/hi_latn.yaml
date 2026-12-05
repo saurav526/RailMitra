@@ -1,0 +1,147 @@
+# DRAFT - needs native speaker review
+# Roman-script Hindi (Hinglish) templates.
+
+live_status_running:
+  - >
+    🚆 Train {{ train_no }} {{ train_name }} {{ delay_phrase(delay_minutes, 'hi-Latn') }}.
+    {% if last_station %}Abhi {{ last_station }} cross kar chuki hai{% endif %}
+    {% if next_station %} aur {{ next_station }}{% if next_eta %} par lagbhag {{ fmt_dt(next_eta, 'hi-Latn') }} pahunchegi{% if next_scheduled %} (scheduled {{ fmt_dt(next_scheduled, 'hi-Latn') }}){% endif %}{% endif %}{% endif %}.
+    {% if expected_platform %}Expected platform: {{ expected_platform }}.{% endif %}
+    {% if is_stale %}Note: live feed abhi down hai; {{ updated_min_ago }} min pehle ka cached data dikha rahe hain.{% else %}{{ updated_min_ago }} min pehle updated.{% endif %}
+
+live_status_not_started:
+  - >
+    🚆 Train {{ train_no }} {{ train_name }} abhi start nahi hui hai.
+    {% if next_station %}Origin: {{ next_station }}{% if next_eta %}, expected departure {{ fmt_dt(next_eta, 'hi-Latn') }}{% endif %}.{% endif %}
+    {% if is_stale %}({{ updated_min_ago }} min pehle ka cached data.){% else %}{{ updated_min_ago }} min pehle updated.{% endif %}
+
+live_status_terminated:
+  - >
+    🚆 Train {{ train_no }} {{ train_name }} apna safar poora kar chuki hai{% if last_station %} ({{ last_station }} par){% endif %}.
+    ({{ delay_phrase(delay_minutes, 'hi-Latn') }}). {{ updated_min_ago }} min pehle updated.
+
+live_status_cancelled:
+  - "⚠️ Train {{ train_no }} {{ train_name }} is journey ke liye CANCELLED hai. Please travel karne se pehle official Indian Railways par verify zaroor karein."
+
+not_cancelled:
+  - "🚆 Train {{ train_no }} {{ train_name }} cancel nahi hai — status: {{ status }} ({{ delay_phrase(delay_minutes, 'hi-Latn') }}). {{ updated_min_ago }} min pehle updated."
+
+train_not_running_on_date:
+  - "Train {{ train_no }} {{ train_name }} {{ date_str }} ko nahi chalti hai. Yeh {{ weekdays }} ko chalti hai."
+
+train_not_found:
+  - "Sorry, train {{ train_no }} mere database mein nahi mili. Please 5-digit train number check karein."
+
+provider_unavailable:
+  - "Train {{ train_no }} ka live status abhi available nahi hai aur koi cached data bhi nahi mila. Thodi der baad try karein."
+
+station_eta:
+  - >
+    🚆 Train {{ train_no }} {{ train_name }} {{ station_name }} ({{ station_code }}) par
+    {{ fmt_dt(expected_time, 'hi-Latn') }} baje {{ 'niklegi' if mode == 'departure' else 'pahunchegi' }}
+    {% if scheduled_time %}(scheduled {{ fmt_dt(scheduled_time, 'hi-Latn') }}){% endif %} — {{ delay_phrase(delay_minutes, 'hi-Latn') }}.
+    {% if platform %}Expected platform: {{ platform }}.{% endif %}
+    {% if is_stale %}Cached update ({{ updated_min_ago }} min pehle).{% else %}{{ updated_min_ago }} min pehle updated.{% endif %}
+
+station_eta_departed:
+  - >
+    🚆 Train {{ train_no }} {{ train_name }} {{ station_name }} ({{ station_code }}) se pehle hi nikal chuki hai
+    {% if expected_time %}({{ fmt_dt(expected_time, 'hi-Latn') }} baje){% endif %} ({{ delay_phrase(delay_minutes, 'hi-Latn') }}).
+    {{ updated_min_ago }} min pehle updated.
+
+station_not_on_route:
+  - "Train {{ train_no }} {{ train_name }} {{ station_code }} station par nahi rukti hai. Iske kuch stops: {{ nearest_stops }}."
+
+delay_info:
+  - >
+    🚆 Train {{ train_no }} {{ train_name }} abhi {{ delay_phrase(delay_minutes, 'hi-Latn') }}.
+    {% if trend == 'recovering' %}Aage ke halts par kuch time recover hone ki ummeed hai.{% endif %}
+    {% if next_station %}Agla station: {{ next_station }}.{% endif %}
+    {% if is_stale %}Cached data ({{ updated_min_ago }} min pehle).{% else %}{{ updated_min_ago }} min pehle updated.{% endif %}
+
+platform_known:
+  - >
+    Train {{ train_no }} {{ train_name }} {{ station_name }} ({{ station_code }}) ke Platform {{ platform }} par aane ki ummeed hai
+    {% if expected_time %}(lagbhag {{ fmt_dt(expected_time, 'hi-Latn') }}){% endif %}.
+    (Platform last moment par badal sakta hai — station board zaroor check karein.)
+
+platform_unknown:
+  - "{{ station_name }} ({{ station_code }}) par train {{ train_no }} {{ train_name }} ka platform abhi announce nahi hua hai. Please station enquiry board par check karein."
+
+trains_between_found:
+  - >
+    {{ from_code }} se {{ to_code }} ({{ date_str }}) ke liye {{ total_count }} direct trains mili hain:
+    {% for t in trains %}
+    • {{ t.number }} {{ t.name }} ({{ t.type }}): {{ t.departure }} → {{ t.arrival }} ({{ t.distance_km }} km)
+    {% endfor %}
+
+trains_between_empty:
+  - "{{ from_code }} se {{ to_code }} ke beech {{ date_str }} ke liye koi direct train nahi mili."
+
+train_schedule:
+  - >
+    {{ train_no }} {{ train_name }} ka schedule (total {{ total_stops }} stops):
+    {% for s in stops %}
+    {{ loop.index }}. {{ s.name }} ({{ s.code }}) — Arr {{ s.arr }}, Dep {{ s.dep }} (Day {{ s.day }})
+    {% endfor %}
+    {% if has_more %}Pehle 8 stops dikhaye gaye hain.{% endif %}
+
+pnr_stub:
+  - "PNR status feature jald aa raha hai! Security ke liye hum aapka PNR store nahi karte. Please https://www.irctc.co.in ya NTES par check karein."
+
+seat_stub:
+  - "Live seat availability jald aa rahi hai! Please https://www.irctc.co.in par seats check aur book karein."
+
+greeting:
+  - "Namaste! Main RailMitra hoon. Aap mujhse train ki live status, delay, platform ya trains between stations pooch sakte hain."
+
+thanks:
+  - "Aapka swagat hai! Safe travels!"
+
+goodbye:
+  - "Alvida! Aapki yatra shubh ho."
+
+help:
+  - >
+    Main aapki in cheezon mein madad kar sakta hoon:
+    • Live status: "12951 kahan hai?"
+    • Delay check: "Mumbai Rajdhani kitni late hai?"
+    • Platform: "12627 Pune par kis platform par aayegi?"
+    • Trains between stations: "Pune se Delhi kal trains"
+    Note: Live data thoda delay ho sakta hai; please station ya official Indian Railways par verify zaroor karein.
+
+out_of_scope:
+  - "Main RailMitra hoon, aapka Indian Railways assistant — main sirf train status, delay, schedule, platform aur routes ki jaankari de sakta hoon."
+
+ask_train_number:
+  - "Aap kis train ka status dekhna chahte hain? Please 5-digit train number ya naam batayein."
+
+ask_station:
+  - "Is train ke liye kaun sa station check karna hai? (jaise Pune, Surat, NDLS)"
+
+ask_from_station:
+  - "Aap kis station se journey start kar rahe hain?"
+
+ask_to_station:
+  - "Aapko kis station tak jaana hai?"
+
+ask_disambiguate_train:
+  - >
+    Mujhe ek se zyada matching trains mili hain. Aap kaun si train puch rahe hain?
+    {% for c in candidates %}
+    {{ loop.index }}. {{ c.number }} — {{ c.name }}
+    {% endfor %}
+
+ask_disambiguate_date:
+  - "'{{ date_text }}' se aapka matlab aane wala kal (tomorrow) hai ya beeta hua kal (yesterday)?"
+
+fallback_clarify:
+  - "Mujhe samajh nahi aaya. Aap aise pooch sakte hain: '12951 kahan hai?' ya 'Pune se Delhi kal trains'."
+
+fallback_help_menu:
+  - >
+    Mujhe samajhne mein dikkat ho rahi hai. Inmein se koi example try karein:
+    • "12951 kahan hai?"
+    • "Mumbai Rajdhani kitni late hai?"
+    • "Pune se Delhi kal trains"
+    Saare options dekhne ke liye 'help' likhein.

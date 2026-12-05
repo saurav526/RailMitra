@@ -1,1 +1,18 @@
-﻿
+﻿{
+  "appTitle": "RailMitra",
+  "subtitle": "Indian Railways Assistant",
+  "navChat": "Chat",
+  "navTrack": "Track Train",
+  "navBoard": "Station Board",
+  "inputPlaceholder": "Ask about a train (e.g. Where is 12951?)",
+  "send": "Send",
+  "offlineBanner": "You are offline. Showing cached info where available.",
+  "staleWarning": "Live feed unavailable — showing cached update",
+  "trackHint": "Enter a 5-digit train number (e.g. 12951)",
+  "searchTrain": "Track",
+  "showMap": "Show Live Map",
+  "hideMap": "Hide Map",
+  "stationHint": "Search station (e.g. PUNE, CSMT, NDLS)",
+  "voiceListening": "Listening...",
+  "voiceUnsupported": "Voice input is not supported in this browser"
+}

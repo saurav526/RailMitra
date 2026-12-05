@@ -52,15 +52,33 @@ class Settings(BaseSettings):
 
     # Live Data Provider
     LIVE_DATA_PROVIDER: Literal["mock", "thirdparty", "ntes"] = "mock"
-    LIVE_DATA_CACHE_TTL_SECONDS: int = 180
+    PROVIDER_CHAIN: str = "mock"
+    LIVE_DATA_CACHE_TTL_SECONDS: int = 120
+    LIVE_DATA_STALE_TTL_SECONDS: int = 1800
+    SIMULATION_SPEED: float = 1.0
+    SIMULATION_FORCE_OUTAGE: bool = False
+    ADMIN_API_KEY: str = ""
+    CIRCUIT_BREAKER_THRESHOLD: int = 3
+    CIRCUIT_BREAKER_COOLDOWN_SECONDS: int = 60
+    MAX_DELAY_RECOVERY_PER_SECTION: int = 10
     THIRDPARTY_API_BASE_URL: str = ""
     THIRDPARTY_API_KEY: str = ""
 
-    # Optional LLM Fallback
-    ENABLE_LLM_FALLBACK: bool = False
-    LLM_PROVIDER: str = "openai"
-    LLM_API_KEY: str = ""
-    LLM_MODEL: str = "gpt-4o-mini"
+    # Optional Gemini LLM (disabled by default; no hardcoded default model in code)
+    LLM_ENABLED: bool = False
+    GEMINI_API_KEY: str = ""
+    GEMINI_MODEL: str = ""
+    LLM_MAX_REQUESTS_PER_MINUTE: int = 10
+    LLM_TIMEOUT_SECONDS: float = 8.0
+    LLM_CACHE_TTL_SECONDS: int = 300
+
+    # NLU & Dialogue
+    NLU_HIGH_CONFIDENCE: float = 0.72
+    NLU_MEDIUM_CONFIDENCE: float = 0.45
+    NLU_MIN_MACRO_F1: float = 0.85
+    NLU_MODEL_DIR: str = ""
+    DIALOGUE_STATE_TTL_SECONDS: int = 1800
+    USE_DEVANAGARI_DIGITS: bool = False
 
     # Rate Limiting
     RATE_LIMIT_REQUESTS: int = 60

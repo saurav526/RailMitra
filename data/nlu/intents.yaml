@@ -1,1 +1,16 @@
-﻿
+﻿intents:
+  - live_status
+  - arrival_time
+  - departure_time
+  - delay_info
+  - platform_info
+  - trains_between
+  - train_schedule
+  - pnr_status
+  - seat_availability
+  - cancellations
+  - help
+  - greeting
+  - thanks
+  - goodbye
+  - out_of_scope

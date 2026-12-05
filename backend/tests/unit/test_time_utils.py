@@ -1,10 +1,11 @@
 """Unit tests for IST time utilities, midnight crossings, and multi-day weekday logic."""
 
-from datetime import date, time
+from datetime import date, datetime, time
 
 from app.utils.time_utils import (
     IST,
     get_train_start_date,
+    resolve_running_start_date,
     runs_on_date,
     runs_on_stop_date,
     to_ist_datetime,
@@ -44,3 +45,27 @@ def test_weekday_of_start_date_for_multiday_train() -> None:
     assert get_train_start_date(wednesday, day_offset=1) == tuesday
     assert runs_on_stop_date(runs_on, wednesday, stop_day_offset=1) is True
     assert runs_on_stop_date(runs_on, wednesday, stop_day_offset=0) is False
+
+
+def test_resolve_running_start_date_overnight_and_multiday() -> None:
+    """Overnight train at 02:00 IST on Dec 4 belongs to start_date Dec 3."""
+    now_overnight = datetime(2026, 12, 4, 2, 0, tzinfo=IST)
+    resolved = resolve_running_start_date(
+        runs_on="1111111",
+        first_dep_time=time(17, 0),
+        last_arr_time=time(8, 32),
+        last_day_offset=1,
+        now=now_overnight,
+    )
+    assert resolved == date(2026, 12, 3)
+
+    # 2-day train (runs Tuesdays only: '0100000') at 06:00 IST on Dec 3 belongs to start_date Dec 1
+    now_2day = datetime(2026, 12, 3, 6, 0, tzinfo=IST)
+    resolved_2day = resolve_running_start_date(
+        runs_on="0100000",
+        first_dep_time=time(19, 20),
+        last_arr_time=time(9, 0),
+        last_day_offset=2,
+        now=now_2day,
+    )
+    assert resolved_2day == date(2026, 12, 1)

@@ -1,1 +1,153 @@
-﻿
+﻿# DRAFT - needs native speaker review
+# Note: ट्रेन/गाड़ी is feminine in Hindi; keep verbs feminine (चल रही है, पहुँचेगी, रुकी है).
+
+live_status_running:
+  - >
+    🚆 गाड़ी {{ train_no }} {{ train_name }} {{ delay_phrase(delay_minutes, 'hi') }}।
+    {% if last_station %}यह अभी {{ last_station }} पार कर चुकी है{% endif %}
+    {% if next_station %} और {{ next_station }}{% if next_eta %} पर लगभग {{ fmt_dt(next_eta, 'hi') }} पहुँचेगी{% if next_scheduled %} (निर्धारित {{ fmt_dt(next_scheduled, 'hi') }}){% endif %}{% endif %}{% endif %}।
+    {% if expected_platform %}संभावित प्लेटफॉर्म: {{ expected_platform }}।{% endif %}
+    {% if is_stale %}नोट: लाइव डेटा अस्थायी रूप से उपलब्ध नहीं है; {{ updated_min_ago }} मिनट पहले की जानकारी दिखा रहे हैं।{% else %}{{ updated_min_ago }} मिनट पहले अपडेट किया गया।{% endif %}
+  - >
+    🚆 {{ train_no }} {{ train_name }} अभी {{ delay_phrase(delay_minutes, 'hi') }} ({{ progress_percent | int }}% सफर पूरा)।
+    {% if last_station %}पिछला स्टेशन: {{ last_station }}।{% endif %}
+    {% if next_station %} अगला स्टेशन: {{ next_station }}{% if next_eta %} ({{ fmt_dt(next_eta, 'hi') }}){% endif %}।{% endif %}
+    {% if is_stale %}कैश्ड डेटा ({{ updated_min_ago }} मिनट पहले का)।{% else %}{{ updated_min_ago }} मिनट पहले अपडेट।{% endif %}
+
+live_status_not_started:
+  - >
+    🚆 गाड़ी {{ train_no }} {{ train_name }} अभी शुरू नहीं हुई है।
+    {% if next_station %}शुरुआती स्टेशन: {{ next_station }}{% if next_eta %}, संभावित प्रस्थान {{ fmt_dt(next_eta, 'hi') }}{% endif %}।{% endif %}
+    {% if is_stale %}({{ updated_min_ago }} मिनट पहले का कैश्ड डेटा।){% else %}{{ updated_min_ago }} मिनट पहले अपडेट किया गया।{% endif %}
+
+live_status_terminated:
+  - >
+    🚆 गाड़ी {{ train_no }} {{ train_name }} अपना सफर पूरा कर चुकी है{% if last_station %} ({{ last_station }} पर){% endif %}।
+    ({{ delay_phrase(delay_minutes, 'hi') }})। {{ updated_min_ago }} मिनट पहले अपडेट किया गया।
+
+live_status_cancelled:
+  - "⚠️ गाड़ी {{ train_no }} {{ train_name }} इस यात्रा के लिए रद्द (CANCELLED) है। कृपया यात्रा से पहले आधिकारिक भारतीय रेल चैनल पर पुष्टि करें।"
+
+not_cancelled:
+  - "🚆 गाड़ी {{ train_no }} {{ train_name }} रद्द नहीं है — वर्तमान स्थिति: {{ status }} ({{ delay_phrase(delay_minutes, 'hi') }})। {{ updated_min_ago }} मिनट पहले अपडेट।"
+
+train_not_running_on_date:
+  - "गाड़ी {{ train_no }} {{ train_name }} {{ date_str }} को नहीं चलती है। यह {{ weekdays }} को चलती है।"
+
+train_not_found:
+  - "माफ़ कीजिए, गाड़ी {{ train_no }} मेरे डेटाबेस में नहीं मिली। कृपया 5 अंकों का ट्रेन नंबर दोबारा जाँचें।"
+
+provider_unavailable:
+  - "गाड़ी {{ train_no }} का लाइव स्टेटस अभी उपलब्ध नहीं है और कोई कैश्ड डेटा नहीं मिला। कृपया थोड़ी देर बाद प्रयास करें।"
+
+station_eta:
+  - >
+    🚆 गाड़ी {{ train_no }} {{ train_name }} {{ station_name }} ({{ station_code }}) पर
+    {{ 'लगभग' if mode == 'departure' else 'लगभग' }} {{ fmt_dt(expected_time, 'hi') }} बजे
+    {{ 'छूटेगी' if mode == 'departure' else 'पहुँचेगी' }}
+    {% if scheduled_time %}(निर्धारित {{ fmt_dt(scheduled_time, 'hi') }}){% endif %} — {{ delay_phrase(delay_minutes, 'hi') }}।
+    {% if platform %}संभावित प्लेटफॉर्म: {{ platform }}।{% endif %}
+    {% if is_stale %}कैश्ड जानकारी ({{ updated_min_ago }} मिनट पहले)।{% else %}{{ updated_min_ago }} मिनट पहले अपडेट।{% endif %}
+
+station_eta_departed:
+  - >
+    🚆 गाड़ी {{ train_no }} {{ train_name }} {{ station_name }} ({{ station_code }}) से पहले ही छूट चुकी है
+    {% if expected_time %}({{ fmt_dt(expected_time, 'hi') }} बजे){% endif %} ({{ delay_phrase(delay_minutes, 'hi') }})।
+    {{ updated_min_ago }} मिनट पहले अपडेट।
+
+station_not_on_route:
+  - "गाड़ी {{ train_no }} {{ train_name }} {{ station_code }} स्टेशन पर नहीं रुकती है। इसके कुछ प्रमुख स्टॉप: {{ nearest_stops }}।"
+
+delay_info:
+  - >
+    🚆 गाड़ी {{ train_no }} {{ train_name }} अभी {{ delay_phrase(delay_minutes, 'hi') }}।
+    {% if trend == 'recovering' %}आगे के बड़े स्टॉप पर कुछ समय की भरपाई होने की उम्मीद है।{% endif %}
+    {% if next_station %}अगला स्टेशन: {{ next_station }}।{% endif %}
+    {% if is_stale %}कैश्ड डेटा ({{ updated_min_ago }} मिनट पहले)।{% else %}{{ updated_min_ago }} मिनट पहले अपडेट।{% endif %}
+
+platform_known:
+  - >
+    गाड़ी {{ train_no }} {{ train_name }} {{ station_name }} ({{ station_code }}) के प्लेटफॉर्म {{ platform }} पर आने की संभावना है
+    {% if expected_time %}(लगभग {{ fmt_dt(expected_time, 'hi') }}){% endif %}।
+    (प्लेटफॉर्म अंतिम समय में बदल सकता है — कृपया स्टेशन बोर्ड पर जाँच लें।)
+
+platform_unknown:
+  - "{{ station_name }} ({{ station_code }}) पर गाड़ी {{ train_no }} {{ train_name }} का प्लेटफॉर्म अभी घोषित नहीं हुआ है। कृपया स्टेशन इन्क्वायरी बोर्ड पर देखें।"
+
+trains_between_found:
+  - >
+    {{ from_code }} से {{ to_code }} ({{ date_str }}) के लिए {{ total_count }} सीधी ट्रेनें मिलीं:
+    {% for t in trains %}
+    • {{ t.number }} {{ t.name }} ({{ t.type }}): {{ t.departure }} → {{ t.arrival }} ({{ t.distance_km }} km)
+    {% endfor %}
+
+trains_between_empty:
+  - "{{ from_code }} से {{ to_code }} के बीच {{ date_str }} के लिए कोई सीधी ट्रेन नहीं मिली।"
+
+train_schedule:
+  - >
+    {{ train_no }} {{ train_name }} का टाइम टेबल (कुल {{ total_stops }} स्टॉप):
+    {% for s in stops %}
+    {{ loop.index }}. {{ s.name }} ({{ s.code }}) — आगमन {{ s.arr }}, प्रस्थान {{ s.dep }} (दिन {{ s.day }})
+    {% endfor %}
+    {% if has_more %}पहले 8 स्टॉप दिखाए गए हैं।{% endif %}
+
+pnr_stub:
+  - "पीएनआर स्टेटस सुविधा जल्द ही आ रही है! सुरक्षा के लिए हम आपका पीएनआर सेव नहीं करते। कृपया https://www.irctc.co.in या NTES पर देखें।"
+
+seat_stub:
+  - "लाइव सीट उपलब्धता जल्द ही आ रही है! कृपया https://www.irctc.co.in पर सीट जाँचें और बुक करें।"
+
+greeting:
+  - "नमस्ते! मैं रेलमित्र हूँ। आप मुझसे ट्रेन की लाइव लोकेशन, लेट जानकारी, प्लेटफॉर्म या दो स्टेशनों के बीच की ट्रेनें पूछ सकते हैं।"
+
+thanks:
+  - "आपका स्वागत है! शुभ यात्रा!"
+
+goodbye:
+  - "अलविदा! आपकी यात्रा मंगलमय हो।"
+
+help:
+  - >
+    मैं आपकी इन कामों में मदद कर सकता हूँ:
+    • लाइव स्टेटस: "12951 कहाँ है?"
+    • देरी की जानकारी: "मुंबई राजधानी कितनी लेट है?"
+    • प्लेटफॉर्म: "12627 पुणे पर किस प्लेटफॉर्म पर आएगी?"
+    • दो स्टेशनों के बीच ट्रेनें: "पुणे से दिल्ली कल की ट्रेनें"
+    नोट: लाइव डेटा में थोड़ी देरी हो सकती है; कृपया स्टेशन या आधिकारिक भारतीय रेल माध्यम से पुष्टि करें।
+
+out_of_scope:
+  - "मैं रेलमित्र हूँ, आपका भारतीय रेल सहायक — मैं केवल ट्रेन स्टेटस, देरी, टाइम टेबल, प्लेटफॉर्म और रूट की जानकारी दे सकता हूँ।"
+
+ask_train_number:
+  - "आप किस ट्रेन की जानकारी चाहते हैं? कृपया 5 अंकों का ट्रेन नंबर या नाम बताएं।"
+
+ask_station:
+  - "इस ट्रेन के लिए कौन सा स्टेशन देखना है? (जैसे पुणे, सूरत, नई दिल्ली)"
+
+ask_from_station:
+  - "आप किस स्टेशन से यात्रा शुरू कर रहे हैं?"
+
+ask_to_station:
+  - "आपको किस स्टेशन तक जाना है?"
+
+ask_disambiguate_train:
+  - >
+    मुझे एक से अधिक मिलती-जुलती ट्रेनें मिली हैं। आप किसकी बात कर रहे हैं?
+    {% for c in candidates %}
+    {{ loop.index }}. {{ c.number }} — {{ c.name }}
+    {% endfor %}
+
+ask_disambiguate_date:
+  - "'{{ date_text }}' से आपका मतलब आने वाला कल (tomorrow) है या बीता हुआ कल (yesterday)?"
+
+fallback_clarify:
+  - "मैं समझ नहीं पाया। आप ऐसे पूछ सकते हैं: '12951 कहाँ है?' या 'पुणे से दिल्ली कल की ट्रेनें'।"
+
+fallback_help_menu:
+  - >
+    मुझे समझने में थोड़ी दिक्कत हो रही है। इनमें से कोई उदाहरण आज़माएं:
+    • "12951 कहाँ है?"
+    • "मुंबई राजधानी कितनी लेट है?"
+    • "पुणे से दिल्ली कल की ट्रेनें"
+    सभी विकल्प देखने के लिए 'मदद' लिखें।

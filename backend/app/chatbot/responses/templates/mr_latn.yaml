@@ -1,0 +1,34 @@
+# DRAFT - needs native speaker review
+# Short Roman Marathi fallback set for the 5 most common intents (falls back to mr.yaml for others).
+
+live_status_running:
+  - >
+    🚆 Gadi {{ train_no }} {{ train_name }} {{ delay_phrase(delay_minutes, 'mr-Latn') }}.
+    {% if last_station %}Hi gadi {{ last_station }} pudhe geli ahe{% endif %}
+    {% if next_station %} ani {{ next_station }}{% if next_eta %} la sumare {{ fmt_dt(next_eta, 'mr-Latn') }} pohochel{% endif %}{% endif %}.
+    {% if expected_platform %}Apekshit falat: {{ expected_platform }}.{% endif %}
+    {% if is_stale %}Cached mahiti ({{ updated_min_ago }} min aadhi).{% else %}{{ updated_min_ago }} min aadhi updated.{% endif %}
+
+delay_info:
+  - >
+    🚆 Gadi {{ train_no }} {{ train_name }} sadhya {{ delay_phrase(delay_minutes, 'mr-Latn') }}.
+    {% if next_station %}Pudhil station: {{ next_station }}.{% endif %}
+    {% if is_stale %}Cached mahiti ({{ updated_min_ago }} min aadhi).{% else %}{{ updated_min_ago }} min aadhi updated.{% endif %}
+
+station_eta:
+  - >
+    🚆 Gadi {{ train_no }} {{ train_name }} {{ station_name }} ({{ station_code }}) la
+    {{ fmt_dt(expected_time, 'mr-Latn') }} vajta {{ 'sutel' if mode == 'departure' else 'pohochel' }} — {{ delay_phrase(delay_minutes, 'mr-Latn') }}.
+    {% if platform %}Falat: {{ platform }}.{% endif %}
+
+platform_known:
+  - >
+    Gadi {{ train_no }} {{ train_name }} {{ station_name }} ({{ station_code }}) la Platform {{ platform }} var yenar ahe
+    {% if expected_time %}(sumare {{ fmt_dt(expected_time, 'mr-Latn') }}){% endif %}.
+
+trains_between_found:
+  - >
+    {{ from_code }} te {{ to_code }} ({{ date_str }}) sathi {{ total_count }} gadya sapadlya:
+    {% for t in trains %}
+    • {{ t.number }} {{ t.name }} ({{ t.type }}): {{ t.departure }} → {{ t.arrival }}
+    {% endfor %}

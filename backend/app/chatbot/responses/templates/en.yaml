@@ -1,1 +1,155 @@
-﻿
+﻿live_status_running:
+  - >
+    🚆 Train {{ train_no }} {{ train_name }} is {{ delay_phrase(delay_minutes) }}.
+    {% if last_station %}It last crossed {{ last_station }}{% endif %}
+    {% if next_station %} and will reach {{ next_station }}{% if next_eta %} at about {{ fmt_dt(next_eta) }}{% if next_scheduled %} (scheduled {{ fmt_dt(next_scheduled) }}){% endif %}{% endif %}{% endif %}.
+    {% if expected_platform %}Expected platform: {{ expected_platform }}.{% endif %}
+    {% if is_stale %}Note: live feed is temporarily unavailable; showing cached update from {{ updated_min_ago }} min ago.{% else %}Updated {{ updated_min_ago }} min ago.{% endif %}
+  - >
+    🚆 {{ train_no }} {{ train_name }} is currently {{ delay_phrase(delay_minutes) }} ({{ progress_percent | int }}% complete).
+    {% if last_station %}Last crossed: {{ last_station }}.{% endif %}
+    {% if next_station %} Next stop: {{ next_station }}{% if next_eta %} around {{ fmt_dt(next_eta) }}{% endif %}.{% endif %}
+    {% if is_stale %}Cached data ({{ updated_min_ago }} min ago) — live feed unavailable.{% else %}Updated {{ updated_min_ago }} min ago.{% endif %}
+
+live_status_not_started:
+  - >
+    🚆 Train {{ train_no }} {{ train_name }} has not started its journey yet.
+    {% if next_station %}Origin: {{ next_station }}{% if next_eta %}, expected departure {{ fmt_dt(next_eta) }}{% endif %}.{% endif %}
+    {% if is_stale %}(Cached {{ updated_min_ago }} min ago.){% else %}Updated {{ updated_min_ago }} min ago.{% endif %}
+
+live_status_terminated:
+  - >
+    🚆 Train {{ train_no }} {{ train_name }} has completed its journey{% if last_station %} at {{ last_station }}{% endif %}.
+    ({{ delay_phrase(delay_minutes) }}). Updated {{ updated_min_ago }} min ago.
+
+live_status_cancelled:
+  - "⚠️ Train {{ train_no }} {{ train_name }} is CANCELLED for this journey. Please verify on official Indian Railways channels before travelling."
+
+not_cancelled:
+  - "🚆 Train {{ train_no }} {{ train_name }} is NOT cancelled — current status: {{ status }} ({{ delay_phrase(delay_minutes) }}). Updated {{ updated_min_ago }} min ago."
+
+train_not_running_on_date:
+  - "Train {{ train_no }} {{ train_name }} does not run on {{ date_str }}. It runs on: {{ weekdays }}."
+
+train_not_found:
+  - "I couldn't find train {{ train_no }} in my database. Please double-check the 5-digit train number."
+
+provider_unavailable:
+  - "Live tracking for train {{ train_no }} is temporarily unavailable and no cached update was found. Please try again in a minute."
+
+station_eta:
+  - >
+    🚆 Train {{ train_no }} {{ train_name }} is expected to {{ 'depart' if mode == 'departure' else 'arrive at' }}
+    {{ station_name }} ({{ station_code }}) at {{ fmt_dt(expected_time) }}
+    {% if scheduled_time %}(scheduled {{ fmt_dt(scheduled_time) }}){% endif %} — {{ delay_phrase(delay_minutes) }}.
+    {% if platform %}Expected platform: {{ platform }}.{% endif %}
+    {% if is_stale %}Showing cached update ({{ updated_min_ago }} min ago).{% else %}Updated {{ updated_min_ago }} min ago.{% endif %}
+
+station_eta_departed:
+  - >
+    🚆 Train {{ train_no }} {{ train_name }} has already departed {{ station_name }} ({{ station_code }})
+    {% if expected_time %}at {{ fmt_dt(expected_time) }}{% endif %} ({{ delay_phrase(delay_minutes) }}).
+    Updated {{ updated_min_ago }} min ago.
+
+station_not_on_route:
+  - "Train {{ train_no }} {{ train_name }} does not stop at {{ station_code }}. Some stops on its route: {{ nearest_stops }}."
+
+delay_info:
+  - >
+    🚆 Train {{ train_no }} {{ train_name }} is currently {{ delay_phrase(delay_minutes) }}.
+    {% if trend == 'recovering' %}It is expected to recover a few minutes at upcoming halts.{% endif %}
+    {% if next_station %}Next stop: {{ next_station }}.{% endif %}
+    {% if is_stale %}Showing cached data ({{ updated_min_ago }} min ago).{% else %}Updated {{ updated_min_ago }} min ago.{% endif %}
+  - >
+    🚆 {{ train_no }} {{ train_name }} is {{ delay_phrase(delay_minutes) }} right now.
+    {% if is_stale %}(Cached {{ updated_min_ago }} min ago.){% else %}Updated {{ updated_min_ago }} min ago.{% endif %}
+
+platform_known:
+  - >
+    Train {{ train_no }} {{ train_name }} is expected on Platform {{ platform }} at {{ station_name }} ({{ station_code }})
+    {% if expected_time %}around {{ fmt_dt(expected_time) }}{% endif %}.
+    (Platforms can change at short notice — please confirm at the station display board.)
+
+platform_unknown:
+  - "The platform for train {{ train_no }} {{ train_name }} at {{ station_name }} ({{ station_code }}) has not been announced yet. I won't guess — please check the station enquiry board closer to arrival."
+
+trains_between_found:
+  - >
+    Found {{ total_count }} direct {{ 'train' if total_count == 1 else 'trains' }} from {{ from_code }} to {{ to_code }} ({{ date_str }}):
+    {% for t in trains %}
+    • {{ t.number }} {{ t.name }} ({{ t.type }}): {{ t.departure }} → {{ t.arrival }} ({{ t.distance_km }} km)
+    {% endfor %}
+
+trains_between_empty:
+  - "I found no direct trains from {{ from_code }} to {{ to_code }} for {{ date_str }} in my schedule."
+
+train_schedule:
+  - >
+    Schedule for {{ train_no }} {{ train_name }} ({{ total_stops }} stops):
+    {% for s in stops %}
+    {{ loop.index }}. {{ s.name }} ({{ s.code }}) — Arr {{ s.arr }}, Dep {{ s.dep }} (Day {{ s.day }})
+    {% endfor %}
+    {% if has_more %}Showing first 8 stops.{% endif %}
+
+pnr_stub:
+  - "PNR status lookup is coming soon! For security, I don't store your PNR. Please check your official PNR status directly on https://www.irctc.co.in or NTES."
+
+seat_stub:
+  - "Live seat availability is coming soon! Please check berth availability and book directly on https://www.irctc.co.in."
+
+greeting:
+  - "Hello! I'm RailMitra. Ask me about live train status, delays, platforms, or trains between stations."
+  - "Hi there! Tell me a 5-digit train number or train name, and I'll check its live status for you."
+
+thanks:
+  - "You're welcome! Safe travels!"
+  - "Happy to help! Have a great journey."
+
+goodbye:
+  - "Goodbye! Have a safe and pleasant journey."
+  - "Bye! Reach out anytime you need train updates."
+
+help:
+  - >
+    Here's what I can help with:
+    • Live status: "Where is 12951 now?"
+    • Delay check: "Mumbai Rajdhani kitni late hai?"
+    • Arrival/Platform: "Which platform will 12627 come at Pune?"
+    • Trains between stations: "Trains from Pune to Delhi tomorrow"
+    Note: Live data may be delayed; please verify critical timings at stations or official Indian Railways channels.
+
+out_of_scope:
+  - "I'm RailMitra, your Indian Railways assistant — I can only help with train status, delays, schedules, platforms, and routes."
+
+ask_train_number:
+  - "Which train would you like me to check? Please share the 5-digit train number or name."
+
+ask_station:
+  - "Which station should I check for this train? (e.g., Pune, Surat, NDLS)"
+
+ask_from_station:
+  - "Which station are you departing from?"
+
+ask_to_station:
+  - "Which destination station are you travelling to?"
+
+ask_disambiguate_train:
+  - >
+    I found multiple matching trains. Which one did you mean?
+    {% for c in candidates %}
+    {{ loop.index }}. {{ c.number }} — {{ c.name }}
+    {% endfor %}
+
+ask_disambiguate_date:
+  - "By '{{ date_text }}', did you mean tomorrow or yesterday?"
+
+fallback_clarify:
+  - "I didn't quite catch that. You can ask things like: 'Where is 12951 now?' or 'Trains from Pune to Delhi tomorrow'."
+
+fallback_help_menu:
+  - >
+    I'm still having trouble understanding. Try one of these examples:
+    • "Where is 12951 now?"
+    • "Mumbai Rajdhani kitni late hai?"
+    • "Trains from Pune to Delhi tomorrow"
+    Type 'help' anytime to see all options.

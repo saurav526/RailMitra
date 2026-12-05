@@ -1,0 +1,222 @@
+- query: "Where is 12951 now?"
+  intent: live_status
+  train_number: "12951"
+- query: "Where is Mumbai Rajdhani right now?"
+  intent: live_status
+  train_number: "12951"
+- query: "12951 status"
+  intent: live_status
+  train_number: "12951"
+- query: "12951??"
+  intent: live_status
+  train_number: "12951"
+- query: "live status of 12627"
+  intent: live_status
+  train_number: "12627"
+- query: "12124 kahan hai"
+  intent: live_status
+  train_number: "12124"
+- query: "august kranti kahan hai abhi"
+  intent: live_status
+  train_number: "12953"
+- query: "track train 22225"
+  intent: live_status
+  train_number: "22225"
+- query: "where is deccan queen now"
+  intent: live_status
+  train_number: "12124"
+- query: "12301 kidhar hai"
+  intent: live_status
+  train_number: "12301"
+- query: "current location of 12009"
+  intent: live_status
+  train_number: "12009"
+- query: "running status 12263"
+  intent: live_status
+  train_number: "12263"
+- query: "wher is 12801 nw"
+  intent: live_status
+  train_number: "12801"
+- query: "Mumbai Rajdhani kitni late hai?"
+  intent: delay_info
+  train_number: "12951"
+- query: "How late is 12951?"
+  intent: delay_info
+  train_number: "12951"
+- query: "Is 12627 running on time?"
+  intent: delay_info
+  train_number: "12627"
+- query: "delay of 12124"
+  intent: delay_info
+  train_number: "12124"
+- query: "12301 kitna late chal rahi hai"
+  intent: delay_info
+  train_number: "12301"
+- query: "is 22225 delayed today"
+  intent: delay_info
+  train_number: "22225"
+- query: "how many minutes late is 12953"
+  intent: delay_info
+  train_number: "12953"
+- query: "When will 12951 reach New Delhi?"
+  intent: arrival_time
+  train_number: "12951"
+- query: "Train kab pahunchegi Pune?"
+  intent: arrival_time
+- query: "when will 12627 arrive at Pune"
+  intent: arrival_time
+  train_number: "12627"
+- query: "ETA of 12951 at Surat"
+  intent: arrival_time
+  train_number: "12951"
+- query: "12124 CSMT kab pahunchegi"
+  intent: arrival_time
+  train_number: "12124"
+- query: "what time will 12301 reach Kanpur"
+  intent: arrival_time
+  train_number: "12301"
+- query: "12951 surat kab aayegi"
+  intent: arrival_time
+  train_number: "12951"
+- query: "When does 12951 depart from Mumbai Central?"
+  intent: departure_time
+  train_number: "12951"
+- query: "What is the departure time of 12124 from Pune?"
+  intent: departure_time
+  train_number: "12124"
+- query: "12951 vadodara se kab niklegi"
+  intent: departure_time
+  train_number: "12951"
+- query: "when will 12627 leave Bhopal"
+  intent: departure_time
+  train_number: "12627"
+- query: "12123 csmt se kab chhutegi"
+  intent: departure_time
+  train_number: "12123"
+- query: "Which platform will 12627 come at Pune?"
+  intent: platform_info
+  train_number: "12627"
+- query: "Platform number for 12951 at Surat"
+  intent: platform_info
+  train_number: "12951"
+- query: "12124 kaun se platform par aayegi"
+  intent: platform_info
+  train_number: "12124"
+- query: "which pf for 22225 at pune"
+  intent: platform_info
+  train_number: "22225"
+- query: "12951 surat kis platform par aayegi"
+  intent: platform_info
+  train_number: "12951"
+- query: "expected platform of 12301 at kanpur"
+  intent: platform_info
+  train_number: "12301"
+- query: "Trains from Pune to Delhi tomorrow"
+  intent: trains_between
+- query: "Trains between Mumbai and Pune"
+  intent: trains_between
+- query: "pune se mumbai ke liye trains"
+  intent: trains_between
+- query: "show trains from CSMT to Pune"
+  intent: trains_between
+- query: "trains from Mumbai to Delhi today"
+  intent: trains_between
+- query: "howrah to new delhi trains"
+  intent: trains_between
+- query: "trains between Pune and Solapur"
+  intent: trains_between
+- query: "delhi se jaipur ke beech trains"
+  intent: trains_between
+- query: "Show schedule of 12951"
+  intent: train_schedule
+  train_number: "12951"
+- query: "Route of 12627 Karnataka Express"
+  intent: train_schedule
+  train_number: "12627"
+- query: "12124 timetable"
+  intent: train_schedule
+  train_number: "12124"
+- query: "stops of 12301"
+  intent: train_schedule
+  train_number: "12301"
+- query: "full route of 12263"
+  intent: train_schedule
+  train_number: "12263"
+- query: "all halts of 12953"
+  intent: train_schedule
+  train_number: "12953"
+- query: "Is 12951 cancelled today?"
+  intent: cancellations
+  train_number: "12951"
+- query: "Was 12627 cancelled?"
+  intent: cancellations
+  train_number: "12627"
+- query: "12124 cancel hui hai kya"
+  intent: cancellations
+  train_number: "12124"
+- query: "12953 radd hui kya"
+  intent: cancellations
+  train_number: "12953"
+- query: "cancellation status of 12263"
+  intent: cancellations
+  train_number: "12263"
+- query: "Check PNR 1234567890"
+  intent: pnr_status
+- query: "PNR status 4512345678"
+  intent: pnr_status
+- query: "mera pnr status check karo"
+  intent: pnr_status
+- query: "what is my PNR status"
+  intent: pnr_status
+- query: "Check seat availability in 12951"
+  intent: seat_availability
+  train_number: "12951"
+- query: "Are seats available in 12124 tomorrow?"
+  intent: seat_availability
+  train_number: "12124"
+- query: "12951 mein seat hai kya"
+  intent: seat_availability
+  train_number: "12951"
+- query: "3A seat availability 12627"
+  intent: seat_availability
+  train_number: "12627"
+- query: "help"
+  intent: help
+- query: "what can you do"
+  intent: help
+- query: "how to use this bot"
+  intent: help
+- query: "show help menu"
+  intent: help
+- query: "hello"
+  intent: greeting
+- query: "hi railmitra"
+  intent: greeting
+- query: "namaste"
+  intent: greeting
+- query: "good morning"
+  intent: greeting
+- query: "thanks"
+  intent: thanks
+- query: "thank you so much"
+  intent: thanks
+- query: "shukriya"
+  intent: thanks
+- query: "dhanyawad"
+  intent: thanks
+- query: "bye"
+  intent: goodbye
+- query: "goodbye"
+  intent: goodbye
+- query: "see you"
+  intent: goodbye
+- query: "What is the weather in Mumbai today?"
+  intent: out_of_scope
+- query: "Who won the India vs Australia cricket match?"
+  intent: out_of_scope
+- query: "Tell me a joke"
+  intent: out_of_scope
+- query: "Book a flight from Pune to Delhi"
+  intent: out_of_scope
+- query: "What is Bitcoin price today?"
+  intent: out_of_scope

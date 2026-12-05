@@ -1,1 +1,3316 @@
-﻿
+text,intent,language,source
+Where is 12951 now?,live_status,en,handwritten
+Where is Mumbai Rajdhani right now?,live_status,en,handwritten
+12951 status,live_status,en,handwritten
+12951??,live_status,en,handwritten
+live status of 12627,live_status,en,handwritten
+running status 12124,live_status,en,handwritten
+where has 12301 reached,live_status,en,handwritten
+current location of 12953,live_status,en,handwritten
+track train 22225,live_status,en,handwritten
+locate 12009 shatabdi,live_status,en,handwritten
+where is deccan queen now,live_status,en,handwritten
+12124 live running status,live_status,en,handwritten
+status of august kranti,live_status,en,handwritten
+where is karnataka express,live_status,en,handwritten
+train 11077 location,live_status,en,handwritten
+live position of 12951,live_status,en,handwritten
+wher is 12951 nw,live_status,en,handwritten
+runnng status 12953,live_status,en,handwritten
+where is the train 12801,live_status,en,handwritten
+12007 status please,live_status,en,handwritten
+show me live status for 12951,live_status,en,handwritten
+tell me where 12124 is,live_status,en,handwritten
+is 12951 near surat,live_status,en,handwritten
+what is the current station of 12627,live_status,en,handwritten
+12955 live status,live_status,en,handwritten
+train 20901 vande bharat status,live_status,en,handwritten
+check running status 12951,live_status,en,handwritten
+status 12952,live_status,en,handwritten
+12163 running status,live_status,en,handwritten
+live train status 12002,live_status,en,handwritten
+track 12957,live_status,en,handwritten
+where is 82901 tejas,live_status,en,handwritten
+12609 live location,live_status,en,handwritten
+current status of 11007,live_status,en,handwritten
+train status 12267,live_status,en,handwritten
+where is purushottam express,live_status,en,handwritten
+live update 12951,live_status,en,handwritten
+where is 22436 vande bharat,live_status,en,handwritten
+locate 12263 duronto,live_status,en,handwritten
+12951 current position,live_status,en,handwritten
+where has 12124 reached now,live_status,en,handwritten
+running position of 12301,live_status,en,handwritten
+track 12953,live_status,en,handwritten
+train 12627 live status,live_status,en,handwritten
+status of 22225,live_status,en,handwritten
+When will 12951 reach New Delhi?,arrival_time,en,handwritten
+when will 12627 arrive at Pune,arrival_time,en,handwritten
+ETA of 12951 at Surat,arrival_time,en,handwritten
+what time will 12124 reach CSMT,arrival_time,en,handwritten
+and when will it reach Surat?,arrival_time,en,handwritten
+arrival time of 12301 at Kanpur,arrival_time,en,handwritten
+when does 12263 arrive at Kota,arrival_time,en,handwritten
+expected arrival of 12953 at Vadodara,arrival_time,en,handwritten
+when will it reach delhi,arrival_time,en,handwritten
+what time does deccan queen reach mumbai,arrival_time,en,handwritten
+reach time at pune for 11077,arrival_time,en,handwritten
+when will vande bharat reach solapur,arrival_time,en,handwritten
+eta for 12951 at ndls,arrival_time,en,handwritten
+arrival of 12627 at agra,arrival_time,en,handwritten
+when will 12801 reach new delhi,arrival_time,en,handwritten
+expected time of arrival 12951,arrival_time,en,handwritten
+when is 12123 arriving at pune,arrival_time,en,handwritten
+what time 12951 arrives at ratlam,arrival_time,en,handwritten
+reach time surat 12951,arrival_time,en,handwritten
+when will 20901 reach ahmedabad,arrival_time,en,handwritten
+arrival time at vadodara,arrival_time,en,handwritten
+eta at kota,arrival_time,en,handwritten
+when will 12002 reach bhopal,arrival_time,en,handwritten
+arrival of 22119 at madgaon,arrival_time,en,handwritten
+when does 12957 reach ndls,arrival_time,en,handwritten
+whn will 12951 reach surat,arrival_time,en,handwritten
+expected arrival 12163 chennai,arrival_time,en,handwritten
+what time will 11007 reach pune,arrival_time,en,handwritten
+arrival time 12015 jaipur,arrival_time,en,handwritten
+when will it arrive at vadodara,arrival_time,en,handwritten
+eta 12627 ndls,arrival_time,en,handwritten
+when does 12009 reach ahmedabad,arrival_time,en,handwritten
+expected arrival time 12301,arrival_time,en,handwritten
+when will 12955 reach jaipur,arrival_time,en,handwritten
+what time will 12267 reach rajkot,arrival_time,en,handwritten
+arrival at surat for 12951,arrival_time,en,handwritten
+eta of 22225 at pune,arrival_time,en,handwritten
+when is 12007 arriving at bangalore,arrival_time,en,handwritten
+reach time ndls 12951,arrival_time,en,handwritten
+expected arrival at pune 12627,arrival_time,en,handwritten
+when will 12609 reach bangalore,arrival_time,en,handwritten
+arrival time 12952 at mumbai,arrival_time,en,handwritten
+when does 22436 arrive at varanasi,arrival_time,en,handwritten
+eta for 12124 at dadar,arrival_time,en,handwritten
+what time will 12801 reach new delhi,arrival_time,en,handwritten
+When does 12951 depart from Mumbai Central?,departure_time,en,handwritten
+What is the departure time of 12124 from Pune?,departure_time,en,handwritten
+when will 12627 leave Bhopal,departure_time,en,handwritten
+departure time 12301 from Howrah,departure_time,en,handwritten
+what time does deccan queen start from pune,departure_time,en,handwritten
+when does 22225 depart from CSMT,departure_time,en,handwritten
+12009 departure from BCT,departure_time,en,handwritten
+expected departure of 12951 at vadodara,departure_time,en,handwritten
+when will 11077 leave pune,departure_time,en,handwritten
+departure of 12263 from pune,departure_time,en,handwritten
+when does 22436 leave new delhi,departure_time,en,handwritten
+start time of 12007 from chennai,departure_time,en,handwritten
+what time 12955 departs from mumbai,departure_time,en,handwritten
+leaving time of 12124 at lonavala,departure_time,en,handwritten
+when will 12627 depart from bangalore,departure_time,en,handwritten
+departure time at surat for 12951,departure_time,en,handwritten
+when does 82901 leave bct,departure_time,en,handwritten
+expected departure time 12951,departure_time,en,handwritten
+when will it leave pune,departure_time,en,handwritten
+departure from kalyan 22225,departure_time,en,handwritten
+what time does 12163 depart dadar,departure_time,en,handwritten
+when does 20901 start from mumbai,departure_time,en,handwritten
+leaving time 12957 ahmedabad,departure_time,en,handwritten
+when will 12002 leave agra,departure_time,en,handwritten
+departure of 22119 from thane,departure_time,en,handwritten
+when does 12609 depart mas,departure_time,en,handwritten
+dep time of 12124,departure_time,en,handwritten
+when will it depart,departure_time,en,handwritten
+start time 12951,departure_time,en,handwritten
+departure at kota 12951,departure_time,en,handwritten
+when does 12953 leave bct,departure_time,en,handwritten
+departure time for 11077,departure_time,en,handwritten
+when will 12801 depart from puri,departure_time,en,handwritten
+departure time 12952 from ndls,departure_time,en,handwritten
+when does 12015 leave new delhi,departure_time,en,handwritten
+start time 22225 from csmt,departure_time,en,handwritten
+expected departure 12267 from vadodara,departure_time,en,handwritten
+leaving time 12951 from surat,departure_time,en,handwritten
+when will 12302 depart ndls,departure_time,en,handwritten
+dep time 12627 from bangalore,departure_time,en,handwritten
+when does 11007 depart from csmt,departure_time,en,handwritten
+departure of 12009 from surat,departure_time,en,handwritten
+what time will 12951 leave vadodara,departure_time,en,handwritten
+when does 12123 depart from csmt,departure_time,en,handwritten
+departure schedule 12953,departure_time,en,handwritten
+How late is 12951?,delay_info,en,handwritten
+Is 12627 running on time?,delay_info,en,handwritten
+delay of 12951,delay_info,en,handwritten
+is deccan queen delayed,delay_info,en,handwritten
+how much delay for 12301,delay_info,en,handwritten
+is 22225 vande bharat on time,delay_info,en,handwritten
+delay status of 12263,delay_info,en,handwritten
+is 11077 running late,delay_info,en,handwritten
+check delay 12627,delay_info,en,handwritten
+is august kranti late today,delay_info,en,handwritten
+how many minutes late is 12009,delay_info,en,handwritten
+12951 on time or late,delay_info,en,handwritten
+is karnataka express delayed today,delay_info,en,handwritten
+delay in 12163,delay_info,en,handwritten
+is 20901 running late,delay_info,en,handwritten
+how late is it,delay_info,en,handwritten
+is it delayed,delay_info,en,handwritten
+delay info 12951,delay_info,en,handwritten
+is 12007 on schedule,delay_info,en,handwritten
+how much late is 12267,delay_info,en,handwritten
+is 22436 delayed,delay_info,en,handwritten
+delay of 11007 deccan express,delay_info,en,handwritten
+is 82901 late,delay_info,en,handwritten
+late running status 12951,delay_info,en,handwritten
+any delay on 22119,delay_info,en,handwritten
+is 12015 running on time,delay_info,en,handwritten
+how late 12952,delay_info,en,handwritten
+delay check 12951,delay_info,en,handwritten
+is my train delayed,delay_info,en,handwritten
+delay minutes for 12627,delay_info,en,handwritten
+is it recovering delay,delay_info,en,handwritten
+how late is 12801 running,delay_info,en,handwritten
+is 12955 delayed,delay_info,en,handwritten
+check delay for 12124,delay_info,en,handwritten
+is 12302 running on time,delay_info,en,handwritten
+how many mins late 12953,delay_info,en,handwritten
+current delay of 12002,delay_info,en,handwritten
+is 12609 late today,delay_info,en,handwritten
+delay report for 12951,delay_info,en,handwritten
+is 12957 running late,delay_info,en,handwritten
+how late is deccan queen,delay_info,en,handwritten
+delay status 12123,delay_info,en,handwritten
+is mumbai rajdhani late,delay_info,en,handwritten
+check if 12951 is delayed,delay_info,en,handwritten
+late status 12627,delay_info,en,handwritten
+Which platform will 12627 come at Pune?,platform_info,en,handwritten
+Platform number for 12951 at Surat,platform_info,en,handwritten
+which platform for 12951 at NDLS,platform_info,en,handwritten
+platform of 22225 at pune,platform_info,en,handwritten
+what platform will deccan queen arrive at csmt,platform_info,en,handwritten
+platform info 12301 at kanpur,platform_info,en,handwritten
+which pf for 12627 at bhopal,platform_info,en,handwritten
+12263 platform number at kota,platform_info,en,handwritten
+expected platform of 12953 at vadodara,platform_info,en,handwritten
+platform no 12009 at ahmedabad,platform_info,en,handwritten
+which platform does 11077 come at agra,platform_info,en,handwritten
+12951 platform at brc,platform_info,en,handwritten
+pf number for 20901 at surat,platform_info,en,handwritten
+platform for 12955 at jaipur,platform_info,en,handwritten
+which platform is 12163 arriving on,platform_info,en,handwritten
+platform number at pune for 11007,platform_info,en,handwritten
+12007 platform at bangalore,platform_info,en,handwritten
+expected pf 12951 ndls,platform_info,en,handwritten
+what platform does 22436 arrive on at varanasi,platform_info,en,handwritten
+platform at dadar for 12124,platform_info,en,handwritten
+platform check 12627,platform_info,en,handwritten
+which platform at kalyan,platform_info,en,handwritten
+12302 platform at howrah,platform_info,en,handwritten
+platform for 12957 at jaipur,platform_info,en,handwritten
+expected platform at surat,platform_info,en,handwritten
+platform number please,platform_info,en,handwritten
+which platform will it come,platform_info,en,handwritten
+12267 platform at rajkot,platform_info,en,handwritten
+pf for 82901 at vadodara,platform_info,en,handwritten
+platform info 12609 at sbc,platform_info,en,handwritten
+which platform 12015 at ajmer,platform_info,en,handwritten
+platform at madgaon for 22119,platform_info,en,handwritten
+12952 platform at mumbai central,platform_info,en,handwritten
+arrival platform 12124,platform_info,en,handwritten
+which pf 12951,platform_info,en,handwritten
+platform at lonavala,platform_info,en,handwritten
+11077 platform at jhansi,platform_info,en,handwritten
+platform details for 12953,platform_info,en,handwritten
+which platform does 12801 arrive at ndls,platform_info,en,handwritten
+pf no for 12002 at bhopal,platform_info,en,handwritten
+expected platform 12123 at pune,platform_info,en,handwritten
+platform for 12951 at kota,platform_info,en,handwritten
+which platform at vadodara for 12951,platform_info,en,handwritten
+pf info 22225 solapur,platform_info,en,handwritten
+platform number 12627 at ndls,platform_info,en,handwritten
+Trains from Pune to Delhi tomorrow,trains_between,en,handwritten
+Trains between Mumbai and Pune,trains_between,en,handwritten
+show trains from CSMT to Pune,trains_between,en,handwritten
+trains from Mumbai to Delhi today,trains_between,en,handwritten
+any train from Chennai to Bangalore,trains_between,en,handwritten
+howrah to new delhi trains,trains_between,en,handwritten
+trains between Pune and Solapur,trains_between,en,handwritten
+mumbai to ahmedabad trains tomorrow,trains_between,en,handwritten
+list trains from BCT to NDLS,trains_between,en,handwritten
+trains from pune to delhi on 5 Dec,trains_between,en,handwritten
+find trains from Surat to Delhi,trains_between,en,handwritten
+trains between Dadar and Chennai,trains_between,en,handwritten
+delhi to varanasi trains,trains_between,en,handwritten
+mumbai to goa trains,trains_between,en,handwritten
+trains from Pune to Nagpur,trains_between,en,handwritten
+bangalore to delhi trains,trains_between,en,handwritten
+trains between Vadodara and Kota,trains_between,en,handwritten
+show me trains from Mumbai to Jaipur,trains_between,en,handwritten
+trains from Ahmedabad to Delhi,trains_between,en,handwritten
+chennai to mysore trains,trains_between,en,handwritten
+puri to delhi trains,trains_between,en,handwritten
+delhi to bhopal trains today,trains_between,en,handwritten
+trains from Kalyan to Pune,trains_between,en,handwritten
+trains between Lonavala and CSMT,trains_between,en,handwritten
+mumbai central to surat trains,trains_between,en,handwritten
+trains from Pune to Nizamuddin,trains_between,en,handwritten
+search trains from MAS to SBC,trains_between,en,handwritten
+trains between HWH and NDLS,trains_between,en,handwritten
+find train from NDLS to AII,trains_between,en,handwritten
+trains going from BCT to ADI,trains_between,en,handwritten
+trains from Pune to Agra,trains_between,en,handwritten
+show trains between Surat and Vadodara,trains_between,en,handwritten
+delhi to kanpur trains,trains_between,en,handwritten
+trains from Nagpur to Delhi,trains_between,en,handwritten
+mumbai to rajkot trains,trains_between,en,handwritten
+trains from Pune to Bhopal,trains_between,en,handwritten
+direct trains from CSMT to SUR,trains_between,en,handwritten
+trains from Gaya to New Delhi,trains_between,en,handwritten
+mumbai pune trains,trains_between,en,handwritten
+pune delhi trains,trains_between,en,handwritten
+which trains run from pune to mumbai,trains_between,en,handwritten
+trains between bct and brc,trains_between,en,handwritten
+find trains from surat to vadodara,trains_between,en,handwritten
+trains from bangalore to pune,trains_between,en,handwritten
+show trains from ndls to bsb,trains_between,en,handwritten
+Show schedule of 12951,train_schedule,en,handwritten
+Route of 12627 Karnataka Express,train_schedule,en,handwritten
+12124 timetable,train_schedule,en,handwritten
+stops of 12951,train_schedule,en,handwritten
+full route of 12301,train_schedule,en,handwritten
+list stations of 12263,train_schedule,en,handwritten
+timetable for deccan queen,train_schedule,en,handwritten
+11077 stops and timings,train_schedule,en,handwritten
+show all halts of 12951,train_schedule,en,handwritten
+route map of 22225,train_schedule,en,handwritten
+12009 shatabdi schedule,train_schedule,en,handwritten
+what are the stops of 12955,train_schedule,en,handwritten
+12801 route and schedule,train_schedule,en,handwritten
+train timetable 12163,train_schedule,en,handwritten
+show stops for 20901,train_schedule,en,handwritten
+halts of 12627,train_schedule,en,handwritten
+full timetable of august kranti,train_schedule,en,handwritten
+route details 12007,train_schedule,en,handwritten
+schedule of 22436 vande bharat,train_schedule,en,handwritten
+12957 route,train_schedule,en,handwritten
+stops of 11007,train_schedule,en,handwritten
+show time table of 12267,train_schedule,en,handwritten
+12002 schedule,train_schedule,en,handwritten
+station list for 12952,train_schedule,en,handwritten
+where does 12951 stop,train_schedule,en,handwritten
+12609 stops,train_schedule,en,handwritten
+timetable 22119 tejas,train_schedule,en,handwritten
+82901 schedule,train_schedule,en,handwritten
+route of 12015,train_schedule,en,handwritten
+all stations on 12302,train_schedule,en,handwritten
+schedule for train 12123,train_schedule,en,handwritten
+show route 12951,train_schedule,en,handwritten
+halts and timings 12263,train_schedule,en,handwritten
+full stop list 12627,train_schedule,en,handwritten
+what stations does 12953 stop at,train_schedule,en,handwritten
+timetable of purushottam express,train_schedule,en,handwritten
+schedule 12951 please,train_schedule,en,handwritten
+route info 12124,train_schedule,en,handwritten
+show stops 11077,train_schedule,en,handwritten
+train route 22225,train_schedule,en,handwritten
+timings of 12009,train_schedule,en,handwritten
+all halts 12951,train_schedule,en,handwritten
+stop list for 12124,train_schedule,en,handwritten
+route schedule of 12627,train_schedule,en,handwritten
+12951 time table,train_schedule,en,handwritten
+Check PNR 1234567890,pnr_status,en,handwritten
+PNR status 4512345678,pnr_status,en,handwritten
+what is my PNR status,pnr_status,en,handwritten
+pnr 9876543210,pnr_status,en,handwritten
+check ticket pnr status,pnr_status,en,handwritten
+is my ticket confirmed pnr 2345678901,pnr_status,en,handwritten
+pnr enquiry 6543210987,pnr_status,en,handwritten
+status of pnr 1122334455,pnr_status,en,handwritten
+check my pnr,pnr_status,en,handwritten
+pnr check,pnr_status,en,handwritten
+pnr status please,pnr_status,en,handwritten
+is pnr 5544332211 confirmed,pnr_status,en,handwritten
+waiting list pnr check,pnr_status,en,handwritten
+rac pnr status 8877665544,pnr_status,en,handwritten
+pnr 3344556677 status,pnr_status,en,handwritten
+ticket confirmation status pnr,pnr_status,en,handwritten
+pnr number 7788990011,pnr_status,en,handwritten
+check pnr status for 1029384756,pnr_status,en,handwritten
+irctc pnr check,pnr_status,en,handwritten
+pnr 4455667788,pnr_status,en,handwritten
+is my waitlist cleared pnr,pnr_status,en,handwritten
+check 10 digit pnr,pnr_status,en,handwritten
+pnr status inquiry,pnr_status,en,handwritten
+status for pnr 9988776655,pnr_status,en,handwritten
+can you check pnr,pnr_status,en,handwritten
+pnr live status,pnr_status,en,handwritten
+ticket status by pnr,pnr_status,en,handwritten
+pnr 1357924680,pnr_status,en,handwritten
+check my train ticket pnr,pnr_status,en,handwritten
+wl status pnr,pnr_status,en,handwritten
+my pnr is 2468013579,pnr_status,en,handwritten
+verify pnr 1112223334,pnr_status,en,handwritten
+pnr details,pnr_status,en,handwritten
+show pnr status,pnr_status,en,handwritten
+pnr 5678901234,pnr_status,en,handwritten
+check ticket status,pnr_status,en,handwritten
+is my berth confirmed,pnr_status,en,handwritten
+pnr chart status,pnr_status,en,handwritten
+pnr prediction,pnr_status,en,handwritten
+check pnr no 6677889900,pnr_status,en,handwritten
+pnr 1122334455 confirmation,pnr_status,en,handwritten
+current pnr status,pnr_status,en,handwritten
+pnr status check,pnr_status,en,handwritten
+ticket pnr enquiry,pnr_status,en,handwritten
+check pnr 9900112233,pnr_status,en,handwritten
+Check seat availability in 12951,seat_availability,en,handwritten
+Are seats available in 12124 tomorrow?,seat_availability,en,handwritten
+3A seat availability 12627,seat_availability,en,handwritten
+sleeper seats available in 11077,seat_availability,en,handwritten
+check availability Pune to Mumbai,seat_availability,en,handwritten
+any seats left in 22225 vande bharat,seat_availability,en,handwritten
+ticket availability for 12953,seat_availability,en,handwritten
+2A seat availability 12301,seat_availability,en,handwritten
+seats in deccan queen tomorrow,seat_availability,en,handwritten
+is 12009 available,seat_availability,en,handwritten
+check berth availability 12263,seat_availability,en,handwritten
+seat status 12951,seat_availability,en,handwritten
+availability in 12955,seat_availability,en,handwritten
+can i book 12951 for tomorrow,seat_availability,en,handwritten
+check tatkal seat availability,seat_availability,en,handwritten
+empty seats in 20901,seat_availability,en,handwritten
+chair car availability 12007,seat_availability,en,handwritten
+seat availability pune to delhi,seat_availability,en,handwritten
+12801 sleeper availability,seat_availability,en,handwritten
+tickets available for 12163,seat_availability,en,handwritten
+check 3AC seats 12951,seat_availability,en,handwritten
+is there any seat in 12267,seat_availability,en,handwritten
+availability check 12957,seat_availability,en,handwritten
+seats available on 5 Dec in 12951,seat_availability,en,handwritten
+check seat in august kranti,seat_availability,en,handwritten
+berth available in 12627,seat_availability,en,handwritten
+check quota availability,seat_availability,en,handwritten
+sleeper ticket availability,seat_availability,en,handwritten
+ac 3 tier seats 12302,seat_availability,en,handwritten
+2S availability 11007,seat_availability,en,handwritten
+seat availability 22436,seat_availability,en,handwritten
+is seat available in 82901,seat_availability,en,handwritten
+check vacancy in 12002,seat_availability,en,handwritten
+available berths 12951,seat_availability,en,handwritten
+check availability for next monday,seat_availability,en,handwritten
+ec seat availability 22119,seat_availability,en,handwritten
+check train seat availability,seat_availability,en,handwritten
+how many seats left in 12015,seat_availability,en,handwritten
+seat enquiry 12609,seat_availability,en,handwritten
+availability for 12952,seat_availability,en,handwritten
+1A availability in 12951,seat_availability,en,handwritten
+seats left in 12124,seat_availability,en,handwritten
+check tatkal seats 12627,seat_availability,en,handwritten
+berth vacancy 12953,seat_availability,en,handwritten
+ticket availability 12951,seat_availability,en,handwritten
+Is 12951 cancelled today?,cancellations,en,handwritten
+Was 12627 cancelled?,cancellations,en,handwritten
+is deccan queen running today or cancelled,cancellations,en,handwritten
+check if 12301 is cancelled,cancellations,en,handwritten
+cancelled trains today,cancellations,en,handwritten
+is 22225 cancelled tomorrow,cancellations,en,handwritten
+cancellation status of 12263,cancellations,en,handwritten
+is 11077 cancelled,cancellations,en,handwritten
+was 12009 cancelled today,cancellations,en,handwritten
+check train cancellation 12951,cancellations,en,handwritten
+is 12801 running or cancelled,cancellations,en,handwritten
+any cancellation for 20901,cancellations,en,handwritten
+is 12163 cancelled,cancellations,en,handwritten
+did 12951 get cancelled,cancellations,en,handwritten
+train cancel status 12627,cancellations,en,handwritten
+is 12007 cancelled today,cancellations,en,handwritten
+is 22436 cancelled,cancellations,en,handwritten
+check if 11007 is running today,cancellations,en,handwritten
+12957 cancel status,cancellations,en,handwritten
+was 82901 cancelled,cancellations,en,handwritten
+is 22119 cancelled today,cancellations,en,handwritten
+train cancelled or not 12951,cancellations,en,handwritten
+cancellation check 12267,cancellations,en,handwritten
+is 12002 cancelled,cancellations,en,handwritten
+is 12015 running today,cancellations,en,handwritten
+check cancelled status 12952,cancellations,en,handwritten
+is august kranti cancelled,cancellations,en,handwritten
+is karnataka express cancelled,cancellations,en,handwritten
+has 12301 been cancelled,cancellations,en,handwritten
+check train cancel 12123,cancellations,en,handwritten
+cancelled status for 12951,cancellations,en,handwritten
+is train 12627 running,cancellations,en,handwritten
+will 12951 run today,cancellations,en,handwritten
+is 22225 operating today,cancellations,en,handwritten
+cancel status 12953,cancellations,en,handwritten
+is 12124 cancelled,cancellations,en,handwritten
+cancelled trains list,cancellations,en,handwritten
+check cancellation 12955,cancellations,en,handwritten
+was 12263 cancelled,cancellations,en,handwritten
+is 12609 cancelled today,cancellations,en,handwritten
+train cancellation enquiry 12951,cancellations,en,handwritten
+is 12302 running or cancelled,cancellations,en,handwritten
+has 12951 been cancelled today,cancellations,en,handwritten
+check if 22225 is cancelled,cancellations,en,handwritten
+cancellation info 12009,cancellations,en,handwritten
+help,help,en,handwritten
+what can you do,help,en,handwritten
+how to use this bot,help,en,handwritten
+menu,help,en,handwritten
+options,help,en,handwritten
+show commands,help,en,handwritten
+what can i ask,help,en,handwritten
+help me,help,en,handwritten
+guide me,help,en,handwritten
+instructions,help,en,handwritten
+examples please,help,en,handwritten
+what features do you have,help,en,handwritten
+how does railmitra work,help,en,handwritten
+show help menu,help,en,handwritten
+i need help,help,en,handwritten
+list features,help,en,handwritten
+start,help,en,handwritten
+main menu,help,en,handwritten
+bot capabilities,help,en,handwritten
+give me examples,help,en,handwritten
+how to track a train,help,en,handwritten
+how to check status,help,en,handwritten
+help please,help,en,handwritten
+what info can you give,help,en,handwritten
+railmitra help,help,en,handwritten
+commands list,help,en,handwritten
+show options,help,en,handwritten
+what queries work,help,en,handwritten
+assist me,help,en,handwritten
+support,help,en,handwritten
+can you help me,help,en,handwritten
+tell me what you can do,help,en,handwritten
+usage guide,help,en,handwritten
+sample queries,help,en,handwritten
+help menu,help,en,handwritten
+info,help,en,handwritten
+about railmitra,help,en,handwritten
+how do i ask,help,en,handwritten
+show me how,help,en,handwritten
+user guide,help,en,handwritten
+features list,help,en,handwritten
+what services do you offer,help,en,handwritten
+how to use railmitra,help,en,handwritten
+help desk,help,en,handwritten
+commands,help,en,handwritten
+hi,greeting,en,handwritten
+hello,greeting,en,handwritten
+hey,greeting,en,handwritten
+good morning,greeting,en,handwritten
+good evening,greeting,en,handwritten
+good afternoon,greeting,en,handwritten
+hi railmitra,greeting,en,handwritten
+hello there,greeting,en,handwritten
+hey bot,greeting,en,handwritten
+hii,greeting,en,handwritten
+helo,greeting,en,handwritten
+hiya,greeting,en,handwritten
+hi there,greeting,en,handwritten
+yo,greeting,en,handwritten
+greetings,greeting,en,handwritten
+good morning railmitra,greeting,en,handwritten
+how are you,greeting,en,handwritten
+hi friend,greeting,en,handwritten
+hey there,greeting,en,handwritten
+morning,greeting,en,handwritten
+evening,greeting,en,handwritten
+hello railmitra,greeting,en,handwritten
+hlo,greeting,en,handwritten
+hy,greeting,en,handwritten
+hi!,greeting,en,handwritten
+hello!,greeting,en,handwritten
+good day,greeting,en,handwritten
+whats up,greeting,en,handwritten
+sup,greeting,en,handwritten
+hola,greeting,en,handwritten
+hello sir,greeting,en,handwritten
+hi assistant,greeting,en,handwritten
+hey railmitra,greeting,en,handwritten
+hello friend,greeting,en,handwritten
+hi bot,greeting,en,handwritten
+good night,greeting,en,handwritten
+hey buddy,greeting,en,handwritten
+hello buddy,greeting,en,handwritten
+hi there railmitra,greeting,en,handwritten
+hey friend,greeting,en,handwritten
+good morning bot,greeting,en,handwritten
+hello assistant,greeting,en,handwritten
+hi!,greeting,en,handwritten
+hey!,greeting,en,handwritten
+greetings railmitra,greeting,en,handwritten
+thanks,thanks,en,handwritten
+thank you,thanks,en,handwritten
+thx,thanks,en,handwritten
+ty,thanks,en,handwritten
+thank you so much,thanks,en,handwritten
+thanks a lot,thanks,en,handwritten
+thanks railmitra,thanks,en,handwritten
+appreciate it,thanks,en,handwritten
+helpful thanks,thanks,en,handwritten
+great thanks,thanks,en,handwritten
+ok thanks,thanks,en,handwritten
+okay thank you,thanks,en,handwritten
+got it thanks,thanks,en,handwritten
+nice thank you,thanks,en,handwritten
+awesome thanks,thanks,en,handwritten
+thanks buddy,thanks,en,handwritten
+thank u,thanks,en,handwritten
+thanx,thanks,en,handwritten
+many thanks,thanks,en,handwritten
+cheers thanks,thanks,en,handwritten
+perfect thank you,thanks,en,handwritten
+cool thanks,thanks,en,handwritten
+super helpful thanks,thanks,en,handwritten
+thanks for the info,thanks,en,handwritten
+thank you for helping,thanks,en,handwritten
+thanks for the update,thanks,en,handwritten
+much appreciated,thanks,en,handwritten
+thankyou,thanks,en,handwritten
+thnx,thanks,en,handwritten
+thanks a ton,thanks,en,handwritten
+tysm,thanks,en,handwritten
+thank you very much,thanks,en,handwritten
+grateful thanks,thanks,en,handwritten
+fine thanks,thanks,en,handwritten
+alright thanks,thanks,en,handwritten
+wonderful thank you,thanks,en,handwritten
+thanks mate,thanks,en,handwritten
+thank you!,thanks,en,handwritten
+thanks!,thanks,en,handwritten
+big thanks,thanks,en,handwritten
+helpful thank you,thanks,en,handwritten
+great help thanks,thanks,en,handwritten
+thank you kindly,thanks,en,handwritten
+thanks so much,thanks,en,handwritten
+much thanks,thanks,en,handwritten
+bye,goodbye,en,handwritten
+goodbye,goodbye,en,handwritten
+see you,goodbye,en,handwritten
+bye bye,goodbye,en,handwritten
+good bye,goodbye,en,handwritten
+talk later,goodbye,en,handwritten
+exit,goodbye,en,handwritten
+quit,goodbye,en,handwritten
+close,goodbye,en,handwritten
+cya,goodbye,en,handwritten
+see ya,goodbye,en,handwritten
+take care bye,goodbye,en,handwritten
+ok bye,goodbye,en,handwritten
+okay bye,goodbye,en,handwritten
+bye railmitra,goodbye,en,handwritten
+have a nice day,goodbye,en,handwritten
+tata,goodbye,en,handwritten
+later,goodbye,en,handwritten
+signing off,goodbye,en,handwritten
+done bye,goodbye,en,handwritten
+nothing else bye,goodbye,en,handwritten
+all done goodbye,goodbye,en,handwritten
+catch you later,goodbye,en,handwritten
+bye now,goodbye,en,handwritten
+bye!,goodbye,en,handwritten
+goodbye!,goodbye,en,handwritten
+goodnight bye,goodbye,en,handwritten
+see you soon,goodbye,en,handwritten
+bbye,goodbye,en,handwritten
+byee,goodbye,en,handwritten
+take care,goodbye,en,handwritten
+that's all bye,goodbye,en,handwritten
+no more questions bye,goodbye,en,handwritten
+im done bye,goodbye,en,handwritten
+stop,goodbye,en,handwritten
+end chat,goodbye,en,handwritten
+finish,goodbye,en,handwritten
+good day bye,goodbye,en,handwritten
+safe travels bye,goodbye,en,handwritten
+bye friend,goodbye,en,handwritten
+see you later,goodbye,en,handwritten
+goodbye railmitra,goodbye,en,handwritten
+bye for now,goodbye,en,handwritten
+catching up later,goodbye,en,handwritten
+done for now bye,goodbye,en,handwritten
+What is the weather in Mumbai today?,out_of_scope,en,handwritten
+Who won the India vs Australia cricket match?,out_of_scope,en,handwritten
+Tell me a joke,out_of_scope,en,handwritten
+What is the stock price of Reliance?,out_of_scope,en,handwritten
+Book a flight from Pune to Delhi,out_of_scope,en,handwritten
+Best restaurants near Pune station,out_of_scope,en,handwritten
+What is the capital of France?,out_of_scope,en,handwritten
+Play some Bollywood music,out_of_scope,en,handwritten
+Order pizza for me,out_of_scope,en,handwritten
+Write a python script for sorting,out_of_scope,en,handwritten
+What is the live cricket score?,out_of_scope,en,handwritten
+Will it rain in Delhi tomorrow?,out_of_scope,en,handwritten
+Who is the Prime Minister of India?,out_of_scope,en,handwritten
+Solve 25 * 48,out_of_scope,en,handwritten
+Translate hello to Spanish,out_of_scope,en,handwritten
+Book an Uber to the station,out_of_scope,en,handwritten
+Movie showtimes in Mumbai,out_of_scope,en,handwritten
+What is Bitcoin price today?,out_of_scope,en,handwritten
+Tell me a funny story,out_of_scope,en,handwritten
+How to make masala chai?,out_of_scope,en,handwritten
+Bus from Pune to Mumbai,out_of_scope,en,handwritten
+Flight status Air India 101,out_of_scope,en,handwritten
+Hotel rooms near CSMT,out_of_scope,en,handwritten
+What time is it in London?,out_of_scope,en,handwritten
+News headlines today,out_of_scope,en,handwritten
+Recommend a good movie,out_of_scope,en,handwritten
+Who won the IPL match yesterday?,out_of_scope,en,handwritten
+Set an alarm for 6 AM,out_of_scope,en,handwritten
+Send an email to my boss,out_of_scope,en,handwritten
+What is the meaning of life?,out_of_scope,en,handwritten
+Petrol price in Pune today,out_of_scope,en,handwritten
+Gold rate today,out_of_scope,en,handwritten
+Convert 100 USD to INR,out_of_scope,en,handwritten
+Recipe for paneer butter masala,out_of_scope,en,handwritten
+Who is Virat Kohli?,out_of_scope,en,handwritten
+Latest Bollywood movie,out_of_scope,en,handwritten
+Book a cab to airport,out_of_scope,en,handwritten
+Weather forecast for Bangalore,out_of_scope,en,handwritten
+How tall is Mount Everest?,out_of_scope,en,handwritten
+Sing a song for me,out_of_scope,en,handwritten
+What is 2 + 2?,out_of_scope,en,handwritten
+Metro timings in Delhi,out_of_scope,en,handwritten
+Order groceries online,out_of_scope,en,handwritten
+What is the GDP of India?,out_of_scope,en,handwritten
+Play chess with me,out_of_scope,en,handwritten
+12951 कहाँ है?,live_status,hi,handwritten
+१२६२७ अभी कहा है,live_status,hi,handwritten
+12124 की लाइव लोकेशन बताओ,live_status,hi,handwritten
+ट्रेन 12301 किधर है अभी,live_status,hi,handwritten
+22225 का रनिंग स्टेटस क्या है,live_status,hi,handwritten
+गाड़ी 12263 कहाँ पहुंची है,live_status,hi,handwritten
+१२६२७??,live_status,hi,handwritten
+12801 स्टेटस बताइए,live_status,hi,handwritten
+12951 कहाँ है?,live_status,hi,handwritten
+२२२२५ अभी कहा है,live_status,hi,handwritten
+12124 की लाइव लोकेशन बताओ,live_status,hi,handwritten
+ट्रेन 12301 किधर है अभी,live_status,hi,handwritten
+22225 का रनिंग स्टेटस क्या है,live_status,hi,handwritten
+गाड़ी 12263 कहाँ पहुंची है,live_status,hi,handwritten
+२२२२५??,live_status,hi,handwritten
+12801 स्टेटस बताइए,live_status,hi,handwritten
+12951 कहाँ है?,live_status,hi,handwritten
+१२१२४ अभी कहा है,live_status,hi,handwritten
+12124 की लाइव लोकेशन बताओ,live_status,hi,handwritten
+ट्रेन 12301 किधर है अभी,live_status,hi,handwritten
+22225 का रनिंग स्टेटस क्या है,live_status,hi,handwritten
+गाड़ी 12263 कहाँ पहुंची है,live_status,hi,handwritten
+१२१२४??,live_status,hi,handwritten
+12801 स्टेटस बताइए,live_status,hi,handwritten
+12951 कहाँ है?,live_status,hi,handwritten
+१२९५१ अभी कहा है,live_status,hi,handwritten
+12124 की लाइव लोकेशन बताओ,live_status,hi,handwritten
+ट्रेन 12301 किधर है अभी,live_status,hi,handwritten
+22225 का रनिंग स्टेटस क्या है,live_status,hi,handwritten
+गाड़ी 12263 कहाँ पहुंची है,live_status,hi,handwritten
+१२९५१??,live_status,hi,handwritten
+12801 स्टेटस बताइए,live_status,hi,handwritten
+12951 कहाँ है?,live_status,hi,handwritten
+१२३०१ अभी कहा है,live_status,hi,handwritten
+12124 की लाइव लोकेशन बताओ,live_status,hi,handwritten
+ट्रेन 12301 किधर है अभी,live_status,hi,handwritten
+22225 का रनिंग स्टेटस क्या है,live_status,hi,handwritten
+गाड़ी 12263 कहाँ पहुंची है,live_status,hi,handwritten
+१२३०१??,live_status,hi,handwritten
+12801 स्टेटस बताइए,live_status,hi,handwritten
+12951 कहाँ है?,live_status,hi,handwritten
+१२६२७ अभी कहा है,live_status,hi,handwritten
+12124 की लाइव लोकेशन बताओ,live_status,hi,handwritten
+ट्रेन 12301 किधर है अभी,live_status,hi,handwritten
+12951 पुणे कब पहुँचेगी?,arrival_time,hi,handwritten
+१२६२७ सूरत कितने बजे आएगी,arrival_time,hi,handwritten
+ट्रेन 12124 नई दिल्ली पर कब आएगी,arrival_time,hi,handwritten
+12301 के वडोदरा पहुंचने का टाइम क्या है,arrival_time,hi,handwritten
+भोपाल पर 22225 कब पहुंचेगी,arrival_time,hi,handwritten
+अनुमानित समय 12263 कानपुर,arrival_time,hi,handwritten
+12009 जयपुर कब पहुँचेगी?,arrival_time,hi,handwritten
+१२१२४ नागपुर कितने बजे आएगी,arrival_time,hi,handwritten
+ट्रेन 12951 पुणे पर कब आएगी,arrival_time,hi,handwritten
+12627 के सूरत पहुंचने का टाइम क्या है,arrival_time,hi,handwritten
+नई दिल्ली पर 12124 कब पहुंचेगी,arrival_time,hi,handwritten
+अनुमानित समय 12301 वडोदरा,arrival_time,hi,handwritten
+22225 भोपाल कब पहुँचेगी?,arrival_time,hi,handwritten
+१२३०१ कानपुर कितने बजे आएगी,arrival_time,hi,handwritten
+ट्रेन 12009 जयपुर पर कब आएगी,arrival_time,hi,handwritten
+12801 के नागपुर पहुंचने का टाइम क्या है,arrival_time,hi,handwritten
+पुणे पर 12951 कब पहुंचेगी,arrival_time,hi,handwritten
+अनुमानित समय 12627 सूरत,arrival_time,hi,handwritten
+12124 नई दिल्ली कब पहुँचेगी?,arrival_time,hi,handwritten
+२२२२५ वडोदरा कितने बजे आएगी,arrival_time,hi,handwritten
+ट्रेन 22225 भोपाल पर कब आएगी,arrival_time,hi,handwritten
+12263 के कानपुर पहुंचने का टाइम क्या है,arrival_time,hi,handwritten
+जयपुर पर 12009 कब पहुंचेगी,arrival_time,hi,handwritten
+अनुमानित समय 12801 नागपुर,arrival_time,hi,handwritten
+12951 पुणे कब पहुँचेगी?,arrival_time,hi,handwritten
+१२९५१ सूरत कितने बजे आएगी,arrival_time,hi,handwritten
+ट्रेन 12124 नई दिल्ली पर कब आएगी,arrival_time,hi,handwritten
+12301 के वडोदरा पहुंचने का टाइम क्या है,arrival_time,hi,handwritten
+भोपाल पर 22225 कब पहुंचेगी,arrival_time,hi,handwritten
+अनुमानित समय 12263 कानपुर,arrival_time,hi,handwritten
+12009 जयपुर कब पहुँचेगी?,arrival_time,hi,handwritten
+१२६२७ नागपुर कितने बजे आएगी,arrival_time,hi,handwritten
+ट्रेन 12951 पुणे पर कब आएगी,arrival_time,hi,handwritten
+12627 के सूरत पहुंचने का टाइम क्या है,arrival_time,hi,handwritten
+नई दिल्ली पर 12124 कब पहुंचेगी,arrival_time,hi,handwritten
+अनुमानित समय 12301 वडोदरा,arrival_time,hi,handwritten
+22225 भोपाल कब पहुँचेगी?,arrival_time,hi,handwritten
+१२१२४ कानपुर कितने बजे आएगी,arrival_time,hi,handwritten
+ट्रेन 12009 जयपुर पर कब आएगी,arrival_time,hi,handwritten
+12801 के नागपुर पहुंचने का टाइम क्या है,arrival_time,hi,handwritten
+पुणे पर 12951 कब पहुंचेगी,arrival_time,hi,handwritten
+अनुमानित समय 12627 सूरत,arrival_time,hi,handwritten
+12124 नई दिल्ली कब पहुँचेगी?,arrival_time,hi,handwritten
+१२३०१ वडोदरा कितने बजे आएगी,arrival_time,hi,handwritten
+12951 पुणे से कब छूटेगी?,departure_time,hi,handwritten
+१२६२७ सूरत से कब निकलेगी,departure_time,hi,handwritten
+ट्रेन 12124 का नई दिल्ली से प्रस्थान समय क्या है,departure_time,hi,handwritten
+12301 कितने बजे रवाना होगी वडोदरा से,departure_time,hi,handwritten
+भोपाल से 22225 कब चलेगी,departure_time,hi,handwritten
+डिपार्चर टाइम 12263 कानपुर,departure_time,hi,handwritten
+12009 जयपुर से कब छूटेगी?,departure_time,hi,handwritten
+१२१२४ नागपुर से कब निकलेगी,departure_time,hi,handwritten
+ट्रेन 12951 का पुणे से प्रस्थान समय क्या है,departure_time,hi,handwritten
+12627 कितने बजे रवाना होगी सूरत से,departure_time,hi,handwritten
+नई दिल्ली से 12124 कब चलेगी,departure_time,hi,handwritten
+डिपार्चर टाइम 12301 वडोदरा,departure_time,hi,handwritten
+22225 भोपाल से कब छूटेगी?,departure_time,hi,handwritten
+१२३०१ कानपुर से कब निकलेगी,departure_time,hi,handwritten
+ट्रेन 12009 का जयपुर से प्रस्थान समय क्या है,departure_time,hi,handwritten
+12801 कितने बजे रवाना होगी नागपुर से,departure_time,hi,handwritten
+पुणे से 12951 कब चलेगी,departure_time,hi,handwritten
+डिपार्चर टाइम 12627 सूरत,departure_time,hi,handwritten
+12124 नई दिल्ली से कब छूटेगी?,departure_time,hi,handwritten
+२२२२५ वडोदरा से कब निकलेगी,departure_time,hi,handwritten
+ट्रेन 22225 का भोपाल से प्रस्थान समय क्या है,departure_time,hi,handwritten
+12263 कितने बजे रवाना होगी कानपुर से,departure_time,hi,handwritten
+जयपुर से 12009 कब चलेगी,departure_time,hi,handwritten
+डिपार्चर टाइम 12801 नागपुर,departure_time,hi,handwritten
+12951 पुणे से कब छूटेगी?,departure_time,hi,handwritten
+१२९५१ सूरत से कब निकलेगी,departure_time,hi,handwritten
+ट्रेन 12124 का नई दिल्ली से प्रस्थान समय क्या है,departure_time,hi,handwritten
+12301 कितने बजे रवाना होगी वडोदरा से,departure_time,hi,handwritten
+भोपाल से 22225 कब चलेगी,departure_time,hi,handwritten
+डिपार्चर टाइम 12263 कानपुर,departure_time,hi,handwritten
+12009 जयपुर से कब छूटेगी?,departure_time,hi,handwritten
+१२६२७ नागपुर से कब निकलेगी,departure_time,hi,handwritten
+ट्रेन 12951 का पुणे से प्रस्थान समय क्या है,departure_time,hi,handwritten
+12627 कितने बजे रवाना होगी सूरत से,departure_time,hi,handwritten
+नई दिल्ली से 12124 कब चलेगी,departure_time,hi,handwritten
+डिपार्चर टाइम 12301 वडोदरा,departure_time,hi,handwritten
+22225 भोपाल से कब छूटेगी?,departure_time,hi,handwritten
+१२१२४ कानपुर से कब निकलेगी,departure_time,hi,handwritten
+ट्रेन 12009 का जयपुर से प्रस्थान समय क्या है,departure_time,hi,handwritten
+12801 कितने बजे रवाना होगी नागपुर से,departure_time,hi,handwritten
+पुणे से 12951 कब चलेगी,departure_time,hi,handwritten
+डिपार्चर टाइम 12627 सूरत,departure_time,hi,handwritten
+12124 नई दिल्ली से कब छूटेगी?,departure_time,hi,handwritten
+१२३०१ वडोदरा से कब निकलेगी,departure_time,hi,handwritten
+12951 कितनी लेट है?,delay_info,hi,handwritten
+१२६२७ कितना लेट चल रही है,delay_info,hi,handwritten
+क्या ट्रेन 12124 समय पर है,delay_info,hi,handwritten
+12301 में कितनी देर है,delay_info,hi,handwritten
+मुंबई राजधानी कितनी लेट है,delay_info,hi,handwritten
+गाड़ी 12263 लेट है क्या आज,delay_info,hi,handwritten
+12009 कितनी लेट है?,delay_info,hi,handwritten
+१२१२४ कितना लेट चल रही है,delay_info,hi,handwritten
+क्या ट्रेन 12951 समय पर है,delay_info,hi,handwritten
+12627 में कितनी देर है,delay_info,hi,handwritten
+मुंबई राजधानी कितनी लेट है,delay_info,hi,handwritten
+गाड़ी 12301 लेट है क्या आज,delay_info,hi,handwritten
+22225 कितनी लेट है?,delay_info,hi,handwritten
+१२३०१ कितना लेट चल रही है,delay_info,hi,handwritten
+क्या ट्रेन 12009 समय पर है,delay_info,hi,handwritten
+12801 में कितनी देर है,delay_info,hi,handwritten
+मुंबई राजधानी कितनी लेट है,delay_info,hi,handwritten
+गाड़ी 12627 लेट है क्या आज,delay_info,hi,handwritten
+12124 कितनी लेट है?,delay_info,hi,handwritten
+२२२२५ कितना लेट चल रही है,delay_info,hi,handwritten
+क्या ट्रेन 22225 समय पर है,delay_info,hi,handwritten
+12263 में कितनी देर है,delay_info,hi,handwritten
+मुंबई राजधानी कितनी लेट है,delay_info,hi,handwritten
+गाड़ी 12801 लेट है क्या आज,delay_info,hi,handwritten
+12951 कितनी लेट है?,delay_info,hi,handwritten
+१२९५१ कितना लेट चल रही है,delay_info,hi,handwritten
+क्या ट्रेन 12124 समय पर है,delay_info,hi,handwritten
+12301 में कितनी देर है,delay_info,hi,handwritten
+मुंबई राजधानी कितनी लेट है,delay_info,hi,handwritten
+गाड़ी 12263 लेट है क्या आज,delay_info,hi,handwritten
+12009 कितनी लेट है?,delay_info,hi,handwritten
+१२६२७ कितना लेट चल रही है,delay_info,hi,handwritten
+क्या ट्रेन 12951 समय पर है,delay_info,hi,handwritten
+12627 में कितनी देर है,delay_info,hi,handwritten
+मुंबई राजधानी कितनी लेट है,delay_info,hi,handwritten
+गाड़ी 12301 लेट है क्या आज,delay_info,hi,handwritten
+22225 कितनी लेट है?,delay_info,hi,handwritten
+१२१२४ कितना लेट चल रही है,delay_info,hi,handwritten
+क्या ट्रेन 12009 समय पर है,delay_info,hi,handwritten
+12801 में कितनी देर है,delay_info,hi,handwritten
+मुंबई राजधानी कितनी लेट है,delay_info,hi,handwritten
+गाड़ी 12627 लेट है क्या आज,delay_info,hi,handwritten
+12124 कितनी लेट है?,delay_info,hi,handwritten
+१२३०१ कितना लेट चल रही है,delay_info,hi,handwritten
+12951 पुणे के किस प्लेटफॉर्म पर आएगी?,platform_info,hi,handwritten
+१२६२७ कौन से प्लेटफार्म पर आएगी सूरत में,platform_info,hi,handwritten
+नई दिल्ली पर 12124 का प्लेटफॉर्म नंबर क्या है,platform_info,hi,handwritten
+ट्रेन 12301 किस प्लेटफॉर्म पर लगेगी,platform_info,hi,handwritten
+प्लेटफार्म नंबर बताओ 22225 का,platform_info,hi,handwritten
+12263 कानपुर प्लेटफॉर्म,platform_info,hi,handwritten
+12009 जयपुर के किस प्लेटफॉर्म पर आएगी?,platform_info,hi,handwritten
+१२१२४ कौन से प्लेटफार्म पर आएगी नागपुर में,platform_info,hi,handwritten
+पुणे पर 12951 का प्लेटफॉर्म नंबर क्या है,platform_info,hi,handwritten
+ट्रेन 12627 किस प्लेटफॉर्म पर लगेगी,platform_info,hi,handwritten
+प्लेटफार्म नंबर बताओ 12124 का,platform_info,hi,handwritten
+12301 वडोदरा प्लेटफॉर्म,platform_info,hi,handwritten
+22225 भोपाल के किस प्लेटफॉर्म पर आएगी?,platform_info,hi,handwritten
+१२३०१ कौन से प्लेटफार्म पर आएगी कानपुर में,platform_info,hi,handwritten
+जयपुर पर 12009 का प्लेटफॉर्म नंबर क्या है,platform_info,hi,handwritten
+ट्रेन 12801 किस प्लेटफॉर्म पर लगेगी,platform_info,hi,handwritten
+प्लेटफार्म नंबर बताओ 12951 का,platform_info,hi,handwritten
+12627 सूरत प्लेटफॉर्म,platform_info,hi,handwritten
+12124 नई दिल्ली के किस प्लेटफॉर्म पर आएगी?,platform_info,hi,handwritten
+२२२२५ कौन से प्लेटफार्म पर आएगी वडोदरा में,platform_info,hi,handwritten
+भोपाल पर 22225 का प्लेटफॉर्म नंबर क्या है,platform_info,hi,handwritten
+ट्रेन 12263 किस प्लेटफॉर्म पर लगेगी,platform_info,hi,handwritten
+प्लेटफार्म नंबर बताओ 12009 का,platform_info,hi,handwritten
+12801 नागपुर प्लेटफॉर्म,platform_info,hi,handwritten
+12951 पुणे के किस प्लेटफॉर्म पर आएगी?,platform_info,hi,handwritten
+१२९५१ कौन से प्लेटफार्म पर आएगी सूरत में,platform_info,hi,handwritten
+नई दिल्ली पर 12124 का प्लेटफॉर्म नंबर क्या है,platform_info,hi,handwritten
+ट्रेन 12301 किस प्लेटफॉर्म पर लगेगी,platform_info,hi,handwritten
+प्लेटफार्म नंबर बताओ 22225 का,platform_info,hi,handwritten
+12263 कानपुर प्लेटफॉर्म,platform_info,hi,handwritten
+12009 जयपुर के किस प्लेटफॉर्म पर आएगी?,platform_info,hi,handwritten
+१२६२७ कौन से प्लेटफार्म पर आएगी नागपुर में,platform_info,hi,handwritten
+पुणे पर 12951 का प्लेटफॉर्म नंबर क्या है,platform_info,hi,handwritten
+ट्रेन 12627 किस प्लेटफॉर्म पर लगेगी,platform_info,hi,handwritten
+प्लेटफार्म नंबर बताओ 12124 का,platform_info,hi,handwritten
+12301 वडोदरा प्लेटफॉर्म,platform_info,hi,handwritten
+22225 भोपाल के किस प्लेटफॉर्म पर आएगी?,platform_info,hi,handwritten
+१२१२४ कौन से प्लेटफार्म पर आएगी कानपुर में,platform_info,hi,handwritten
+जयपुर पर 12009 का प्लेटफॉर्म नंबर क्या है,platform_info,hi,handwritten
+ट्रेन 12801 किस प्लेटफॉर्म पर लगेगी,platform_info,hi,handwritten
+प्लेटफार्म नंबर बताओ 12951 का,platform_info,hi,handwritten
+12627 सूरत प्लेटफॉर्म,platform_info,hi,handwritten
+12124 नई दिल्ली के किस प्लेटफॉर्म पर आएगी?,platform_info,hi,handwritten
+१२३०१ कौन से प्लेटफार्म पर आएगी वडोदरा में,platform_info,hi,handwritten
+पुणे से वडोदरा के लिए ट्रेन बताओ,trains_between,hi,handwritten
+सूरत से भोपाल कल कौन सी ट्रेन है,trains_between,hi,handwritten
+नई दिल्ली और कानपुर के बीच की गाड़ियाँ दिखाओ,trains_between,hi,handwritten
+आज वडोदरा से जयपुर जाने वाली ट्रेनें,trains_between,hi,handwritten
+भोपाल से नागपुर ट्रेन टाइम टेबल,trains_between,hi,handwritten
+कानपुर से पुणे तक ट्रेन,trains_between,hi,handwritten
+जयपुर से सूरत के लिए ट्रेन बताओ,trains_between,hi,handwritten
+नागपुर से नई दिल्ली कल कौन सी ट्रेन है,trains_between,hi,handwritten
+पुणे और वडोदरा के बीच की गाड़ियाँ दिखाओ,trains_between,hi,handwritten
+आज सूरत से भोपाल जाने वाली ट्रेनें,trains_between,hi,handwritten
+नई दिल्ली से कानपुर ट्रेन टाइम टेबल,trains_between,hi,handwritten
+वडोदरा से जयपुर तक ट्रेन,trains_between,hi,handwritten
+भोपाल से नागपुर के लिए ट्रेन बताओ,trains_between,hi,handwritten
+कानपुर से पुणे कल कौन सी ट्रेन है,trains_between,hi,handwritten
+जयपुर और सूरत के बीच की गाड़ियाँ दिखाओ,trains_between,hi,handwritten
+आज नागपुर से नई दिल्ली जाने वाली ट्रेनें,trains_between,hi,handwritten
+पुणे से वडोदरा ट्रेन टाइम टेबल,trains_between,hi,handwritten
+सूरत से भोपाल तक ट्रेन,trains_between,hi,handwritten
+नई दिल्ली से कानपुर के लिए ट्रेन बताओ,trains_between,hi,handwritten
+वडोदरा से जयपुर कल कौन सी ट्रेन है,trains_between,hi,handwritten
+भोपाल और नागपुर के बीच की गाड़ियाँ दिखाओ,trains_between,hi,handwritten
+आज कानपुर से पुणे जाने वाली ट्रेनें,trains_between,hi,handwritten
+जयपुर से सूरत ट्रेन टाइम टेबल,trains_between,hi,handwritten
+नागपुर से नई दिल्ली तक ट्रेन,trains_between,hi,handwritten
+पुणे से वडोदरा के लिए ट्रेन बताओ,trains_between,hi,handwritten
+सूरत से भोपाल कल कौन सी ट्रेन है,trains_between,hi,handwritten
+नई दिल्ली और कानपुर के बीच की गाड़ियाँ दिखाओ,trains_between,hi,handwritten
+आज वडोदरा से जयपुर जाने वाली ट्रेनें,trains_between,hi,handwritten
+भोपाल से नागपुर ट्रेन टाइम टेबल,trains_between,hi,handwritten
+कानपुर से पुणे तक ट्रेन,trains_between,hi,handwritten
+जयपुर से सूरत के लिए ट्रेन बताओ,trains_between,hi,handwritten
+नागपुर से नई दिल्ली कल कौन सी ट्रेन है,trains_between,hi,handwritten
+पुणे और वडोदरा के बीच की गाड़ियाँ दिखाओ,trains_between,hi,handwritten
+आज सूरत से भोपाल जाने वाली ट्रेनें,trains_between,hi,handwritten
+नई दिल्ली से कानपुर ट्रेन टाइम टेबल,trains_between,hi,handwritten
+वडोदरा से जयपुर तक ट्रेन,trains_between,hi,handwritten
+भोपाल से नागपुर के लिए ट्रेन बताओ,trains_between,hi,handwritten
+कानपुर से पुणे कल कौन सी ट्रेन है,trains_between,hi,handwritten
+जयपुर और सूरत के बीच की गाड़ियाँ दिखाओ,trains_between,hi,handwritten
+आज नागपुर से नई दिल्ली जाने वाली ट्रेनें,trains_between,hi,handwritten
+पुणे से वडोदरा ट्रेन टाइम टेबल,trains_between,hi,handwritten
+सूरत से भोपाल तक ट्रेन,trains_between,hi,handwritten
+नई दिल्ली से कानपुर के लिए ट्रेन बताओ,trains_between,hi,handwritten
+वडोदरा से जयपुर कल कौन सी ट्रेन है,trains_between,hi,handwritten
+12951 का पूरा टाइम टेबल बताओ,train_schedule,hi,handwritten
+१२६२७ कहाँ कहाँ रुकती है,train_schedule,hi,handwritten
+ट्रेन 12124 का रूट दिखाओ,train_schedule,hi,handwritten
+12301 के सभी स्टॉप्स बताइए,train_schedule,hi,handwritten
+22225 शेड्यूल,train_schedule,hi,handwritten
+गाड़ी 12263 का पूरा रास्ता,train_schedule,hi,handwritten
+12009 का पूरा टाइम टेबल बताओ,train_schedule,hi,handwritten
+१२१२४ कहाँ कहाँ रुकती है,train_schedule,hi,handwritten
+ट्रेन 12951 का रूट दिखाओ,train_schedule,hi,handwritten
+12627 के सभी स्टॉप्स बताइए,train_schedule,hi,handwritten
+12124 शेड्यूल,train_schedule,hi,handwritten
+गाड़ी 12301 का पूरा रास्ता,train_schedule,hi,handwritten
+22225 का पूरा टाइम टेबल बताओ,train_schedule,hi,handwritten
+१२३०१ कहाँ कहाँ रुकती है,train_schedule,hi,handwritten
+ट्रेन 12009 का रूट दिखाओ,train_schedule,hi,handwritten
+12801 के सभी स्टॉप्स बताइए,train_schedule,hi,handwritten
+12951 शेड्यूल,train_schedule,hi,handwritten
+गाड़ी 12627 का पूरा रास्ता,train_schedule,hi,handwritten
+12124 का पूरा टाइम टेबल बताओ,train_schedule,hi,handwritten
+२२२२५ कहाँ कहाँ रुकती है,train_schedule,hi,handwritten
+ट्रेन 22225 का रूट दिखाओ,train_schedule,hi,handwritten
+12263 के सभी स्टॉप्स बताइए,train_schedule,hi,handwritten
+12009 शेड्यूल,train_schedule,hi,handwritten
+गाड़ी 12801 का पूरा रास्ता,train_schedule,hi,handwritten
+12951 का पूरा टाइम टेबल बताओ,train_schedule,hi,handwritten
+१२९५१ कहाँ कहाँ रुकती है,train_schedule,hi,handwritten
+ट्रेन 12124 का रूट दिखाओ,train_schedule,hi,handwritten
+12301 के सभी स्टॉप्स बताइए,train_schedule,hi,handwritten
+22225 शेड्यूल,train_schedule,hi,handwritten
+गाड़ी 12263 का पूरा रास्ता,train_schedule,hi,handwritten
+12009 का पूरा टाइम टेबल बताओ,train_schedule,hi,handwritten
+१२६२७ कहाँ कहाँ रुकती है,train_schedule,hi,handwritten
+ट्रेन 12951 का रूट दिखाओ,train_schedule,hi,handwritten
+12627 के सभी स्टॉप्स बताइए,train_schedule,hi,handwritten
+12124 शेड्यूल,train_schedule,hi,handwritten
+गाड़ी 12301 का पूरा रास्ता,train_schedule,hi,handwritten
+22225 का पूरा टाइम टेबल बताओ,train_schedule,hi,handwritten
+१२१२४ कहाँ कहाँ रुकती है,train_schedule,hi,handwritten
+ट्रेन 12009 का रूट दिखाओ,train_schedule,hi,handwritten
+12801 के सभी स्टॉप्स बताइए,train_schedule,hi,handwritten
+12951 शेड्यूल,train_schedule,hi,handwritten
+गाड़ी 12627 का पूरा रास्ता,train_schedule,hi,handwritten
+12124 का पूरा टाइम टेबल बताओ,train_schedule,hi,handwritten
+१२३०१ कहाँ कहाँ रुकती है,train_schedule,hi,handwritten
+मेरा पीएनआर 1234567890 चेक करो,pnr_status,hi,handwritten
+पीएनआर स्टेटस बताओ,pnr_status,hi,handwritten
+मेरा टिकट कन्फर्म हुआ क्या,pnr_status,hi,handwritten
+पीएनआर नंबर 9876543210 की स्थिति,pnr_status,hi,handwritten
+क्या मेरा वेटिंग टिकट कन्फर्म हो गया,pnr_status,hi,handwritten
+पीएनआर चेक,pnr_status,hi,handwritten
+मेरा पीएनआर 1234567890 चेक करो,pnr_status,hi,handwritten
+पीएनआर स्टेटस बताओ,pnr_status,hi,handwritten
+मेरा टिकट कन्फर्म हुआ क्या,pnr_status,hi,handwritten
+पीएनआर नंबर 9876543210 की स्थिति,pnr_status,hi,handwritten
+क्या मेरा वेटिंग टिकट कन्फर्म हो गया,pnr_status,hi,handwritten
+पीएनआर चेक,pnr_status,hi,handwritten
+मेरा पीएनआर 1234567890 चेक करो,pnr_status,hi,handwritten
+पीएनआर स्टेटस बताओ,pnr_status,hi,handwritten
+मेरा टिकट कन्फर्म हुआ क्या,pnr_status,hi,handwritten
+पीएनआर नंबर 9876543210 की स्थिति,pnr_status,hi,handwritten
+क्या मेरा वेटिंग टिकट कन्फर्म हो गया,pnr_status,hi,handwritten
+पीएनआर चेक,pnr_status,hi,handwritten
+मेरा पीएनआर 1234567890 चेक करो,pnr_status,hi,handwritten
+पीएनआर स्टेटस बताओ,pnr_status,hi,handwritten
+मेरा टिकट कन्फर्म हुआ क्या,pnr_status,hi,handwritten
+पीएनआर नंबर 9876543210 की स्थिति,pnr_status,hi,handwritten
+क्या मेरा वेटिंग टिकट कन्फर्म हो गया,pnr_status,hi,handwritten
+पीएनआर चेक,pnr_status,hi,handwritten
+मेरा पीएनआर 1234567890 चेक करो,pnr_status,hi,handwritten
+पीएनआर स्टेटस बताओ,pnr_status,hi,handwritten
+मेरा टिकट कन्फर्म हुआ क्या,pnr_status,hi,handwritten
+पीएनआर नंबर 9876543210 की स्थिति,pnr_status,hi,handwritten
+क्या मेरा वेटिंग टिकट कन्फर्म हो गया,pnr_status,hi,handwritten
+पीएनआर चेक,pnr_status,hi,handwritten
+मेरा पीएनआर 1234567890 चेक करो,pnr_status,hi,handwritten
+पीएनआर स्टेटस बताओ,pnr_status,hi,handwritten
+मेरा टिकट कन्फर्म हुआ क्या,pnr_status,hi,handwritten
+पीएनआर नंबर 9876543210 की स्थिति,pnr_status,hi,handwritten
+क्या मेरा वेटिंग टिकट कन्फर्म हो गया,pnr_status,hi,handwritten
+पीएनआर चेक,pnr_status,hi,handwritten
+मेरा पीएनआर 1234567890 चेक करो,pnr_status,hi,handwritten
+पीएनआर स्टेटस बताओ,pnr_status,hi,handwritten
+मेरा टिकट कन्फर्म हुआ क्या,pnr_status,hi,handwritten
+पीएनआर नंबर 9876543210 की स्थिति,pnr_status,hi,handwritten
+क्या मेरा वेटिंग टिकट कन्फर्म हो गया,pnr_status,hi,handwritten
+पीएनआर चेक,pnr_status,hi,handwritten
+मेरा पीएनआर 1234567890 चेक करो,pnr_status,hi,handwritten
+पीएनआर स्टेटस बताओ,pnr_status,hi,handwritten
+12951 में सीट खाली है क्या?,seat_availability,hi,handwritten
+कल 12627 में 3A सीट उपलब्ध है क्या,seat_availability,hi,handwritten
+क्या 12124 में टिकट मिल जाएगी,seat_availability,hi,handwritten
+वडोदरा से जयपुर सीट उपलब्धता,seat_availability,hi,handwritten
+स्लीपर में कितनी सीट बची है 22225,seat_availability,hi,handwritten
+12263 में सीट खाली है क्या?,seat_availability,hi,handwritten
+कल 12009 में 3A सीट उपलब्ध है क्या,seat_availability,hi,handwritten
+क्या 12801 में टिकट मिल जाएगी,seat_availability,hi,handwritten
+पुणे से वडोदरा सीट उपलब्धता,seat_availability,hi,handwritten
+स्लीपर में कितनी सीट बची है 12627,seat_availability,hi,handwritten
+12124 में सीट खाली है क्या?,seat_availability,hi,handwritten
+कल 12301 में 3A सीट उपलब्ध है क्या,seat_availability,hi,handwritten
+क्या 22225 में टिकट मिल जाएगी,seat_availability,hi,handwritten
+कानपुर से पुणे सीट उपलब्धता,seat_availability,hi,handwritten
+स्लीपर में कितनी सीट बची है 12009,seat_availability,hi,handwritten
+12801 में सीट खाली है क्या?,seat_availability,hi,handwritten
+कल 12951 में 3A सीट उपलब्ध है क्या,seat_availability,hi,handwritten
+क्या 12627 में टिकट मिल जाएगी,seat_availability,hi,handwritten
+नई दिल्ली से कानपुर सीट उपलब्धता,seat_availability,hi,handwritten
+स्लीपर में कितनी सीट बची है 12301,seat_availability,hi,handwritten
+22225 में सीट खाली है क्या?,seat_availability,hi,handwritten
+कल 12263 में 3A सीट उपलब्ध है क्या,seat_availability,hi,handwritten
+क्या 12009 में टिकट मिल जाएगी,seat_availability,hi,handwritten
+नागपुर से नई दिल्ली सीट उपलब्धता,seat_availability,hi,handwritten
+स्लीपर में कितनी सीट बची है 12951,seat_availability,hi,handwritten
+12627 में सीट खाली है क्या?,seat_availability,hi,handwritten
+कल 12124 में 3A सीट उपलब्ध है क्या,seat_availability,hi,handwritten
+क्या 12301 में टिकट मिल जाएगी,seat_availability,hi,handwritten
+भोपाल से नागपुर सीट उपलब्धता,seat_availability,hi,handwritten
+स्लीपर में कितनी सीट बची है 12263,seat_availability,hi,handwritten
+12009 में सीट खाली है क्या?,seat_availability,hi,handwritten
+कल 12801 में 3A सीट उपलब्ध है क्या,seat_availability,hi,handwritten
+क्या 12951 में टिकट मिल जाएगी,seat_availability,hi,handwritten
+सूरत से भोपाल सीट उपलब्धता,seat_availability,hi,handwritten
+स्लीपर में कितनी सीट बची है 12124,seat_availability,hi,handwritten
+12301 में सीट खाली है क्या?,seat_availability,hi,handwritten
+कल 22225 में 3A सीट उपलब्ध है क्या,seat_availability,hi,handwritten
+क्या 12263 में टिकट मिल जाएगी,seat_availability,hi,handwritten
+जयपुर से सूरत सीट उपलब्धता,seat_availability,hi,handwritten
+स्लीपर में कितनी सीट बची है 12801,seat_availability,hi,handwritten
+12951 में सीट खाली है क्या?,seat_availability,hi,handwritten
+कल 12627 में 3A सीट उपलब्ध है क्या,seat_availability,hi,handwritten
+क्या 12124 में टिकट मिल जाएगी,seat_availability,hi,handwritten
+वडोदरा से जयपुर सीट उपलब्धता,seat_availability,hi,handwritten
+क्या 12951 आज रद्द है?,cancellations,hi,handwritten
+१२६२७ कैंसल हुई है क्या,cancellations,hi,handwritten
+आज कौन सी ट्रेनें रद्द हैं,cancellations,hi,handwritten
+ट्रेन 12301 चल रही है या रद्द है,cancellations,hi,handwritten
+क्या 22225 कल कैंसल रहेगी,cancellations,hi,handwritten
+रद्द स्टेटस 12263,cancellations,hi,handwritten
+क्या 12009 आज रद्द है?,cancellations,hi,handwritten
+१२१२४ कैंसल हुई है क्या,cancellations,hi,handwritten
+आज कौन सी ट्रेनें रद्द हैं,cancellations,hi,handwritten
+ट्रेन 12627 चल रही है या रद्द है,cancellations,hi,handwritten
+क्या 12124 कल कैंसल रहेगी,cancellations,hi,handwritten
+रद्द स्टेटस 12301,cancellations,hi,handwritten
+क्या 22225 आज रद्द है?,cancellations,hi,handwritten
+१२३०१ कैंसल हुई है क्या,cancellations,hi,handwritten
+आज कौन सी ट्रेनें रद्द हैं,cancellations,hi,handwritten
+ट्रेन 12801 चल रही है या रद्द है,cancellations,hi,handwritten
+क्या 12951 कल कैंसल रहेगी,cancellations,hi,handwritten
+रद्द स्टेटस 12627,cancellations,hi,handwritten
+क्या 12124 आज रद्द है?,cancellations,hi,handwritten
+२२२२५ कैंसल हुई है क्या,cancellations,hi,handwritten
+आज कौन सी ट्रेनें रद्द हैं,cancellations,hi,handwritten
+ट्रेन 12263 चल रही है या रद्द है,cancellations,hi,handwritten
+क्या 12009 कल कैंसल रहेगी,cancellations,hi,handwritten
+रद्द स्टेटस 12801,cancellations,hi,handwritten
+क्या 12951 आज रद्द है?,cancellations,hi,handwritten
+१२९५१ कैंसल हुई है क्या,cancellations,hi,handwritten
+आज कौन सी ट्रेनें रद्द हैं,cancellations,hi,handwritten
+ट्रेन 12301 चल रही है या रद्द है,cancellations,hi,handwritten
+क्या 22225 कल कैंसल रहेगी,cancellations,hi,handwritten
+रद्द स्टेटस 12263,cancellations,hi,handwritten
+क्या 12009 आज रद्द है?,cancellations,hi,handwritten
+१२६२७ कैंसल हुई है क्या,cancellations,hi,handwritten
+आज कौन सी ट्रेनें रद्द हैं,cancellations,hi,handwritten
+ट्रेन 12627 चल रही है या रद्द है,cancellations,hi,handwritten
+क्या 12124 कल कैंसल रहेगी,cancellations,hi,handwritten
+रद्द स्टेटस 12301,cancellations,hi,handwritten
+क्या 22225 आज रद्द है?,cancellations,hi,handwritten
+१२१२४ कैंसल हुई है क्या,cancellations,hi,handwritten
+आज कौन सी ट्रेनें रद्द हैं,cancellations,hi,handwritten
+ट्रेन 12801 चल रही है या रद्द है,cancellations,hi,handwritten
+क्या 12951 कल कैंसल रहेगी,cancellations,hi,handwritten
+रद्द स्टेटस 12627,cancellations,hi,handwritten
+क्या 12124 आज रद्द है?,cancellations,hi,handwritten
+१२३०१ कैंसल हुई है क्या,cancellations,hi,handwritten
+मदद करो,help,hi,handwritten
+आप क्या कर सकते हो,help,hi,handwritten
+रेलमित्र कैसे इस्तेमाल करें,help,hi,handwritten
+मेनू दिखाओ,help,hi,handwritten
+सहायता चाहिए,help,hi,handwritten
+उदाहरण बताओ,help,hi,handwritten
+मदद करो,help,hi,handwritten
+आप क्या कर सकते हो,help,hi,handwritten
+रेलमित्र कैसे इस्तेमाल करें,help,hi,handwritten
+मेनू दिखाओ,help,hi,handwritten
+सहायता चाहिए,help,hi,handwritten
+उदाहरण बताओ,help,hi,handwritten
+मदद करो,help,hi,handwritten
+आप क्या कर सकते हो,help,hi,handwritten
+रेलमित्र कैसे इस्तेमाल करें,help,hi,handwritten
+मेनू दिखाओ,help,hi,handwritten
+सहायता चाहिए,help,hi,handwritten
+उदाहरण बताओ,help,hi,handwritten
+मदद करो,help,hi,handwritten
+आप क्या कर सकते हो,help,hi,handwritten
+रेलमित्र कैसे इस्तेमाल करें,help,hi,handwritten
+मेनू दिखाओ,help,hi,handwritten
+सहायता चाहिए,help,hi,handwritten
+उदाहरण बताओ,help,hi,handwritten
+मदद करो,help,hi,handwritten
+आप क्या कर सकते हो,help,hi,handwritten
+रेलमित्र कैसे इस्तेमाल करें,help,hi,handwritten
+मेनू दिखाओ,help,hi,handwritten
+सहायता चाहिए,help,hi,handwritten
+उदाहरण बताओ,help,hi,handwritten
+मदद करो,help,hi,handwritten
+आप क्या कर सकते हो,help,hi,handwritten
+रेलमित्र कैसे इस्तेमाल करें,help,hi,handwritten
+मेनू दिखाओ,help,hi,handwritten
+सहायता चाहिए,help,hi,handwritten
+उदाहरण बताओ,help,hi,handwritten
+मदद करो,help,hi,handwritten
+आप क्या कर सकते हो,help,hi,handwritten
+रेलमित्र कैसे इस्तेमाल करें,help,hi,handwritten
+मेनू दिखाओ,help,hi,handwritten
+सहायता चाहिए,help,hi,handwritten
+उदाहरण बताओ,help,hi,handwritten
+मदद करो,help,hi,handwritten
+आप क्या कर सकते हो,help,hi,handwritten
+नमस्ते,greeting,hi,handwritten
+नमस्कार जी,greeting,hi,handwritten
+सुप्रभात,greeting,hi,handwritten
+हेलो रेलमित्र,greeting,hi,handwritten
+कैसे हो,greeting,hi,handwritten
+नमस्ते भाई,greeting,hi,handwritten
+नमस्ते,greeting,hi,handwritten
+नमस्कार जी,greeting,hi,handwritten
+सुप्रभात,greeting,hi,handwritten
+हेलो रेलमित्र,greeting,hi,handwritten
+कैसे हो,greeting,hi,handwritten
+नमस्ते भाई,greeting,hi,handwritten
+नमस्ते,greeting,hi,handwritten
+नमस्कार जी,greeting,hi,handwritten
+सुप्रभात,greeting,hi,handwritten
+हेलो रेलमित्र,greeting,hi,handwritten
+कैसे हो,greeting,hi,handwritten
+नमस्ते भाई,greeting,hi,handwritten
+नमस्ते,greeting,hi,handwritten
+नमस्कार जी,greeting,hi,handwritten
+सुप्रभात,greeting,hi,handwritten
+हेलो रेलमित्र,greeting,hi,handwritten
+कैसे हो,greeting,hi,handwritten
+नमस्ते भाई,greeting,hi,handwritten
+नमस्ते,greeting,hi,handwritten
+नमस्कार जी,greeting,hi,handwritten
+सुप्रभात,greeting,hi,handwritten
+हेलो रेलमित्र,greeting,hi,handwritten
+कैसे हो,greeting,hi,handwritten
+नमस्ते भाई,greeting,hi,handwritten
+नमस्ते,greeting,hi,handwritten
+नमस्कार जी,greeting,hi,handwritten
+सुप्रभात,greeting,hi,handwritten
+हेलो रेलमित्र,greeting,hi,handwritten
+कैसे हो,greeting,hi,handwritten
+नमस्ते भाई,greeting,hi,handwritten
+नमस्ते,greeting,hi,handwritten
+नमस्कार जी,greeting,hi,handwritten
+सुप्रभात,greeting,hi,handwritten
+हेलो रेलमित्र,greeting,hi,handwritten
+कैसे हो,greeting,hi,handwritten
+नमस्ते भाई,greeting,hi,handwritten
+नमस्ते,greeting,hi,handwritten
+नमस्कार जी,greeting,hi,handwritten
+धन्यवाद,thanks,hi,handwritten
+बहुत शुक्रिया,thanks,hi,handwritten
+शुक्रिया जी,thanks,hi,handwritten
+जानकारी के लिए धन्यवाद,thanks,hi,handwritten
+थैंक्स,thanks,hi,handwritten
+बहुत बहुत धन्यवाद,thanks,hi,handwritten
+धन्यवाद,thanks,hi,handwritten
+बहुत शुक्रिया,thanks,hi,handwritten
+शुक्रिया जी,thanks,hi,handwritten
+जानकारी के लिए धन्यवाद,thanks,hi,handwritten
+थैंक्स,thanks,hi,handwritten
+बहुत बहुत धन्यवाद,thanks,hi,handwritten
+धन्यवाद,thanks,hi,handwritten
+बहुत शुक्रिया,thanks,hi,handwritten
+शुक्रिया जी,thanks,hi,handwritten
+जानकारी के लिए धन्यवाद,thanks,hi,handwritten
+थैंक्स,thanks,hi,handwritten
+बहुत बहुत धन्यवाद,thanks,hi,handwritten
+धन्यवाद,thanks,hi,handwritten
+बहुत शुक्रिया,thanks,hi,handwritten
+शुक्रिया जी,thanks,hi,handwritten
+जानकारी के लिए धन्यवाद,thanks,hi,handwritten
+थैंक्स,thanks,hi,handwritten
+बहुत बहुत धन्यवाद,thanks,hi,handwritten
+धन्यवाद,thanks,hi,handwritten
+बहुत शुक्रिया,thanks,hi,handwritten
+शुक्रिया जी,thanks,hi,handwritten
+जानकारी के लिए धन्यवाद,thanks,hi,handwritten
+थैंक्स,thanks,hi,handwritten
+बहुत बहुत धन्यवाद,thanks,hi,handwritten
+धन्यवाद,thanks,hi,handwritten
+बहुत शुक्रिया,thanks,hi,handwritten
+शुक्रिया जी,thanks,hi,handwritten
+जानकारी के लिए धन्यवाद,thanks,hi,handwritten
+थैंक्स,thanks,hi,handwritten
+बहुत बहुत धन्यवाद,thanks,hi,handwritten
+धन्यवाद,thanks,hi,handwritten
+बहुत शुक्रिया,thanks,hi,handwritten
+शुक्रिया जी,thanks,hi,handwritten
+जानकारी के लिए धन्यवाद,thanks,hi,handwritten
+थैंक्स,thanks,hi,handwritten
+बहुत बहुत धन्यवाद,thanks,hi,handwritten
+धन्यवाद,thanks,hi,handwritten
+बहुत शुक्रिया,thanks,hi,handwritten
+अलविदा,goodbye,hi,handwritten
+बाय,goodbye,hi,handwritten
+फिर मिलेंगे,goodbye,hi,handwritten
+चलो बाय,goodbye,hi,handwritten
+ठीक है बाय,goodbye,hi,handwritten
+धन्यवाद बाय,goodbye,hi,handwritten
+अलविदा,goodbye,hi,handwritten
+बाय,goodbye,hi,handwritten
+फिर मिलेंगे,goodbye,hi,handwritten
+चलो बाय,goodbye,hi,handwritten
+ठीक है बाय,goodbye,hi,handwritten
+धन्यवाद बाय,goodbye,hi,handwritten
+अलविदा,goodbye,hi,handwritten
+बाय,goodbye,hi,handwritten
+फिर मिलेंगे,goodbye,hi,handwritten
+चलो बाय,goodbye,hi,handwritten
+ठीक है बाय,goodbye,hi,handwritten
+धन्यवाद बाय,goodbye,hi,handwritten
+अलविदा,goodbye,hi,handwritten
+बाय,goodbye,hi,handwritten
+फिर मिलेंगे,goodbye,hi,handwritten
+चलो बाय,goodbye,hi,handwritten
+ठीक है बाय,goodbye,hi,handwritten
+धन्यवाद बाय,goodbye,hi,handwritten
+अलविदा,goodbye,hi,handwritten
+बाय,goodbye,hi,handwritten
+फिर मिलेंगे,goodbye,hi,handwritten
+चलो बाय,goodbye,hi,handwritten
+ठीक है बाय,goodbye,hi,handwritten
+धन्यवाद बाय,goodbye,hi,handwritten
+अलविदा,goodbye,hi,handwritten
+बाय,goodbye,hi,handwritten
+फिर मिलेंगे,goodbye,hi,handwritten
+चलो बाय,goodbye,hi,handwritten
+ठीक है बाय,goodbye,hi,handwritten
+धन्यवाद बाय,goodbye,hi,handwritten
+अलविदा,goodbye,hi,handwritten
+बाय,goodbye,hi,handwritten
+फिर मिलेंगे,goodbye,hi,handwritten
+चलो बाय,goodbye,hi,handwritten
+ठीक है बाय,goodbye,hi,handwritten
+धन्यवाद बाय,goodbye,hi,handwritten
+अलविदा,goodbye,hi,handwritten
+बाय,goodbye,hi,handwritten
+आज मौसम कैसा है,out_of_scope,hi,handwritten
+क्रिकेट मैच किसने जीता,out_of_scope,hi,handwritten
+कोई चुटकुला सुनाओ,out_of_scope,hi,handwritten
+पनीर की सब्जी कैसे बनाएं,out_of_scope,hi,handwritten
+आज पेट्रोल का भाव क्या है,out_of_scope,hi,handwritten
+दिल्ली से मुंबई की फ्लाइट,out_of_scope,hi,handwritten
+आज मौसम कैसा है,out_of_scope,hi,handwritten
+क्रिकेट मैच किसने जीता,out_of_scope,hi,handwritten
+कोई चुटकुला सुनाओ,out_of_scope,hi,handwritten
+पनीर की सब्जी कैसे बनाएं,out_of_scope,hi,handwritten
+आज पेट्रोल का भाव क्या है,out_of_scope,hi,handwritten
+दिल्ली से मुंबई की फ्लाइट,out_of_scope,hi,handwritten
+आज मौसम कैसा है,out_of_scope,hi,handwritten
+क्रिकेट मैच किसने जीता,out_of_scope,hi,handwritten
+कोई चुटकुला सुनाओ,out_of_scope,hi,handwritten
+पनीर की सब्जी कैसे बनाएं,out_of_scope,hi,handwritten
+आज पेट्रोल का भाव क्या है,out_of_scope,hi,handwritten
+दिल्ली से मुंबई की फ्लाइट,out_of_scope,hi,handwritten
+आज मौसम कैसा है,out_of_scope,hi,handwritten
+क्रिकेट मैच किसने जीता,out_of_scope,hi,handwritten
+कोई चुटकुला सुनाओ,out_of_scope,hi,handwritten
+पनीर की सब्जी कैसे बनाएं,out_of_scope,hi,handwritten
+आज पेट्रोल का भाव क्या है,out_of_scope,hi,handwritten
+दिल्ली से मुंबई की फ्लाइट,out_of_scope,hi,handwritten
+आज मौसम कैसा है,out_of_scope,hi,handwritten
+क्रिकेट मैच किसने जीता,out_of_scope,hi,handwritten
+कोई चुटकुला सुनाओ,out_of_scope,hi,handwritten
+पनीर की सब्जी कैसे बनाएं,out_of_scope,hi,handwritten
+आज पेट्रोल का भाव क्या है,out_of_scope,hi,handwritten
+दिल्ली से मुंबई की फ्लाइट,out_of_scope,hi,handwritten
+आज मौसम कैसा है,out_of_scope,hi,handwritten
+क्रिकेट मैच किसने जीता,out_of_scope,hi,handwritten
+कोई चुटकुला सुनाओ,out_of_scope,hi,handwritten
+पनीर की सब्जी कैसे बनाएं,out_of_scope,hi,handwritten
+आज पेट्रोल का भाव क्या है,out_of_scope,hi,handwritten
+दिल्ली से मुंबई की फ्लाइट,out_of_scope,hi,handwritten
+आज मौसम कैसा है,out_of_scope,hi,handwritten
+क्रिकेट मैच किसने जीता,out_of_scope,hi,handwritten
+कोई चुटकुला सुनाओ,out_of_scope,hi,handwritten
+पनीर की सब्जी कैसे बनाएं,out_of_scope,hi,handwritten
+आज पेट्रोल का भाव क्या है,out_of_scope,hi,handwritten
+दिल्ली से मुंबई की फ्लाइट,out_of_scope,hi,handwritten
+आज मौसम कैसा है,out_of_scope,hi,handwritten
+क्रिकेट मैच किसने जीता,out_of_scope,hi,handwritten
+12951 kahan hai abhi,live_status,hi-Latn,handwritten
+12627 kidhar hai,live_status,hi-Latn,handwritten
+train 12124 kaha pahunchi,live_status,hi-Latn,handwritten
+12301 live status batao,live_status,hi-Latn,handwritten
+gaadi 22225 kahaan h,live_status,hi-Latn,handwritten
+12263 abhi kahan par hai,live_status,hi-Latn,handwritten
+mumbai rajdhani kahan hai,live_status,hi-Latn,handwritten
+12801 status?,live_status,hi-Latn,handwritten
+12951 kahan hai abhi,live_status,hi-Latn,handwritten
+12627 kidhar hai,live_status,hi-Latn,handwritten
+train 12124 kaha pahunchi,live_status,hi-Latn,handwritten
+12301 live status batao,live_status,hi-Latn,handwritten
+gaadi 22225 kahaan h,live_status,hi-Latn,handwritten
+12263 abhi kahan par hai,live_status,hi-Latn,handwritten
+mumbai rajdhani kahan hai,live_status,hi-Latn,handwritten
+12801 status?,live_status,hi-Latn,handwritten
+12951 kahan hai abhi,live_status,hi-Latn,handwritten
+12627 kidhar hai,live_status,hi-Latn,handwritten
+train 12124 kaha pahunchi,live_status,hi-Latn,handwritten
+12301 live status batao,live_status,hi-Latn,handwritten
+gaadi 22225 kahaan h,live_status,hi-Latn,handwritten
+12263 abhi kahan par hai,live_status,hi-Latn,handwritten
+mumbai rajdhani kahan hai,live_status,hi-Latn,handwritten
+12801 status?,live_status,hi-Latn,handwritten
+12951 kahan hai abhi,live_status,hi-Latn,handwritten
+12627 kidhar hai,live_status,hi-Latn,handwritten
+train 12124 kaha pahunchi,live_status,hi-Latn,handwritten
+12301 live status batao,live_status,hi-Latn,handwritten
+gaadi 22225 kahaan h,live_status,hi-Latn,handwritten
+12263 abhi kahan par hai,live_status,hi-Latn,handwritten
+mumbai rajdhani kahan hai,live_status,hi-Latn,handwritten
+12801 status?,live_status,hi-Latn,handwritten
+12951 kahan hai abhi,live_status,hi-Latn,handwritten
+12627 kidhar hai,live_status,hi-Latn,handwritten
+train 12124 kaha pahunchi,live_status,hi-Latn,handwritten
+12301 live status batao,live_status,hi-Latn,handwritten
+gaadi 22225 kahaan h,live_status,hi-Latn,handwritten
+12263 abhi kahan par hai,live_status,hi-Latn,handwritten
+mumbai rajdhani kahan hai,live_status,hi-Latn,handwritten
+12801 status?,live_status,hi-Latn,handwritten
+12951 kahan hai abhi,live_status,hi-Latn,handwritten
+12627 kidhar hai,live_status,hi-Latn,handwritten
+train 12124 kaha pahunchi,live_status,hi-Latn,handwritten
+12301 live status batao,live_status,hi-Latn,handwritten
+12951 pune kab pahunchegi,arrival_time,hi-Latn,handwritten
+12627 delhi kitne baje aayegi,arrival_time,hi-Latn,handwritten
+train 12124 mumbai kb pahuchegi,arrival_time,hi-Latn,handwritten
+surat par 12301 kab pohonchegi,arrival_time,hi-Latn,handwritten
+22225 ka arrival time bhopal,arrival_time,hi-Latn,handwritten
+kab tak aayegi 12263 jaipur,arrival_time,hi-Latn,handwritten
+12009 nagpur kab pahunchegi,arrival_time,hi-Latn,handwritten
+12801 kanpur kitne baje aayegi,arrival_time,hi-Latn,handwritten
+train 12951 pune kb pahuchegi,arrival_time,hi-Latn,handwritten
+delhi par 12627 kab pohonchegi,arrival_time,hi-Latn,handwritten
+12124 ka arrival time mumbai,arrival_time,hi-Latn,handwritten
+kab tak aayegi 12301 surat,arrival_time,hi-Latn,handwritten
+22225 bhopal kab pahunchegi,arrival_time,hi-Latn,handwritten
+12263 jaipur kitne baje aayegi,arrival_time,hi-Latn,handwritten
+train 12009 nagpur kb pahuchegi,arrival_time,hi-Latn,handwritten
+kanpur par 12801 kab pohonchegi,arrival_time,hi-Latn,handwritten
+12951 ka arrival time pune,arrival_time,hi-Latn,handwritten
+kab tak aayegi 12627 delhi,arrival_time,hi-Latn,handwritten
+12124 mumbai kab pahunchegi,arrival_time,hi-Latn,handwritten
+12301 surat kitne baje aayegi,arrival_time,hi-Latn,handwritten
+train 22225 bhopal kb pahuchegi,arrival_time,hi-Latn,handwritten
+jaipur par 12263 kab pohonchegi,arrival_time,hi-Latn,handwritten
+12009 ka arrival time nagpur,arrival_time,hi-Latn,handwritten
+kab tak aayegi 12801 kanpur,arrival_time,hi-Latn,handwritten
+12951 pune kab pahunchegi,arrival_time,hi-Latn,handwritten
+12627 delhi kitne baje aayegi,arrival_time,hi-Latn,handwritten
+train 12124 mumbai kb pahuchegi,arrival_time,hi-Latn,handwritten
+surat par 12301 kab pohonchegi,arrival_time,hi-Latn,handwritten
+22225 ka arrival time bhopal,arrival_time,hi-Latn,handwritten
+kab tak aayegi 12263 jaipur,arrival_time,hi-Latn,handwritten
+12009 nagpur kab pahunchegi,arrival_time,hi-Latn,handwritten
+12801 kanpur kitne baje aayegi,arrival_time,hi-Latn,handwritten
+train 12951 pune kb pahuchegi,arrival_time,hi-Latn,handwritten
+delhi par 12627 kab pohonchegi,arrival_time,hi-Latn,handwritten
+12124 ka arrival time mumbai,arrival_time,hi-Latn,handwritten
+kab tak aayegi 12301 surat,arrival_time,hi-Latn,handwritten
+22225 bhopal kab pahunchegi,arrival_time,hi-Latn,handwritten
+12263 jaipur kitne baje aayegi,arrival_time,hi-Latn,handwritten
+train 12009 nagpur kb pahuchegi,arrival_time,hi-Latn,handwritten
+kanpur par 12801 kab pohonchegi,arrival_time,hi-Latn,handwritten
+12951 ka arrival time pune,arrival_time,hi-Latn,handwritten
+kab tak aayegi 12627 delhi,arrival_time,hi-Latn,handwritten
+12124 mumbai kab pahunchegi,arrival_time,hi-Latn,handwritten
+12301 surat kitne baje aayegi,arrival_time,hi-Latn,handwritten
+12951 pune se kab niklegi,departure_time,hi-Latn,handwritten
+12627 delhi se kab chhutegi,departure_time,hi-Latn,handwritten
+train 12124 kab ravana hogi mumbai se,departure_time,hi-Latn,handwritten
+nikalne ka time kya hai 12301 ka surat se,departure_time,hi-Latn,handwritten
+22225 bhopal se kb chalegi,departure_time,hi-Latn,handwritten
+departure 12263 jaipur,departure_time,hi-Latn,handwritten
+12009 nagpur se kab niklegi,departure_time,hi-Latn,handwritten
+12801 kanpur se kab chhutegi,departure_time,hi-Latn,handwritten
+train 12951 kab ravana hogi pune se,departure_time,hi-Latn,handwritten
+nikalne ka time kya hai 12627 ka delhi se,departure_time,hi-Latn,handwritten
+12124 mumbai se kb chalegi,departure_time,hi-Latn,handwritten
+departure 12301 surat,departure_time,hi-Latn,handwritten
+22225 bhopal se kab niklegi,departure_time,hi-Latn,handwritten
+12263 jaipur se kab chhutegi,departure_time,hi-Latn,handwritten
+train 12009 kab ravana hogi nagpur se,departure_time,hi-Latn,handwritten
+nikalne ka time kya hai 12801 ka kanpur se,departure_time,hi-Latn,handwritten
+12951 pune se kb chalegi,departure_time,hi-Latn,handwritten
+departure 12627 delhi,departure_time,hi-Latn,handwritten
+12124 mumbai se kab niklegi,departure_time,hi-Latn,handwritten
+12301 surat se kab chhutegi,departure_time,hi-Latn,handwritten
+train 22225 kab ravana hogi bhopal se,departure_time,hi-Latn,handwritten
+nikalne ka time kya hai 12263 ka jaipur se,departure_time,hi-Latn,handwritten
+12009 nagpur se kb chalegi,departure_time,hi-Latn,handwritten
+departure 12801 kanpur,departure_time,hi-Latn,handwritten
+12951 pune se kab niklegi,departure_time,hi-Latn,handwritten
+12627 delhi se kab chhutegi,departure_time,hi-Latn,handwritten
+train 12124 kab ravana hogi mumbai se,departure_time,hi-Latn,handwritten
+nikalne ka time kya hai 12301 ka surat se,departure_time,hi-Latn,handwritten
+22225 bhopal se kb chalegi,departure_time,hi-Latn,handwritten
+departure 12263 jaipur,departure_time,hi-Latn,handwritten
+12009 nagpur se kab niklegi,departure_time,hi-Latn,handwritten
+12801 kanpur se kab chhutegi,departure_time,hi-Latn,handwritten
+train 12951 kab ravana hogi pune se,departure_time,hi-Latn,handwritten
+nikalne ka time kya hai 12627 ka delhi se,departure_time,hi-Latn,handwritten
+12124 mumbai se kb chalegi,departure_time,hi-Latn,handwritten
+departure 12301 surat,departure_time,hi-Latn,handwritten
+22225 bhopal se kab niklegi,departure_time,hi-Latn,handwritten
+12263 jaipur se kab chhutegi,departure_time,hi-Latn,handwritten
+train 12009 kab ravana hogi nagpur se,departure_time,hi-Latn,handwritten
+nikalne ka time kya hai 12801 ka kanpur se,departure_time,hi-Latn,handwritten
+12951 pune se kb chalegi,departure_time,hi-Latn,handwritten
+departure 12627 delhi,departure_time,hi-Latn,handwritten
+12124 mumbai se kab niklegi,departure_time,hi-Latn,handwritten
+12301 surat se kab chhutegi,departure_time,hi-Latn,handwritten
+12951 kitni late hai,delay_info,hi-Latn,handwritten
+12627 kitna late chal rahi hai,delay_info,hi-Latn,handwritten
+kya 12124 time par hai,delay_info,hi-Latn,handwritten
+kitni der se chal rahi h 12301,delay_info,hi-Latn,handwritten
+mumbai rajdhani kitni late h,delay_info,hi-Latn,handwritten
+12263 late hai kya aaj,delay_info,hi-Latn,handwritten
+12009 kitni late hai,delay_info,hi-Latn,handwritten
+12801 kitna late chal rahi hai,delay_info,hi-Latn,handwritten
+kya 12951 time par hai,delay_info,hi-Latn,handwritten
+kitni der se chal rahi h 12627,delay_info,hi-Latn,handwritten
+mumbai rajdhani kitni late h,delay_info,hi-Latn,handwritten
+12301 late hai kya aaj,delay_info,hi-Latn,handwritten
+22225 kitni late hai,delay_info,hi-Latn,handwritten
+12263 kitna late chal rahi hai,delay_info,hi-Latn,handwritten
+kya 12009 time par hai,delay_info,hi-Latn,handwritten
+kitni der se chal rahi h 12801,delay_info,hi-Latn,handwritten
+mumbai rajdhani kitni late h,delay_info,hi-Latn,handwritten
+12627 late hai kya aaj,delay_info,hi-Latn,handwritten
+12124 kitni late hai,delay_info,hi-Latn,handwritten
+12301 kitna late chal rahi hai,delay_info,hi-Latn,handwritten
+kya 22225 time par hai,delay_info,hi-Latn,handwritten
+kitni der se chal rahi h 12263,delay_info,hi-Latn,handwritten
+mumbai rajdhani kitni late h,delay_info,hi-Latn,handwritten
+12801 late hai kya aaj,delay_info,hi-Latn,handwritten
+12951 kitni late hai,delay_info,hi-Latn,handwritten
+12627 kitna late chal rahi hai,delay_info,hi-Latn,handwritten
+kya 12124 time par hai,delay_info,hi-Latn,handwritten
+kitni der se chal rahi h 12301,delay_info,hi-Latn,handwritten
+mumbai rajdhani kitni late h,delay_info,hi-Latn,handwritten
+12263 late hai kya aaj,delay_info,hi-Latn,handwritten
+12009 kitni late hai,delay_info,hi-Latn,handwritten
+12801 kitna late chal rahi hai,delay_info,hi-Latn,handwritten
+kya 12951 time par hai,delay_info,hi-Latn,handwritten
+kitni der se chal rahi h 12627,delay_info,hi-Latn,handwritten
+mumbai rajdhani kitni late h,delay_info,hi-Latn,handwritten
+12301 late hai kya aaj,delay_info,hi-Latn,handwritten
+22225 kitni late hai,delay_info,hi-Latn,handwritten
+12263 kitna late chal rahi hai,delay_info,hi-Latn,handwritten
+kya 12009 time par hai,delay_info,hi-Latn,handwritten
+kitni der se chal rahi h 12801,delay_info,hi-Latn,handwritten
+mumbai rajdhani kitni late h,delay_info,hi-Latn,handwritten
+12627 late hai kya aaj,delay_info,hi-Latn,handwritten
+12124 kitni late hai,delay_info,hi-Latn,handwritten
+12301 kitna late chal rahi hai,delay_info,hi-Latn,handwritten
+12951 pune par kaun se platform par aayegi,platform_info,hi-Latn,handwritten
+12627 kis platform pe aayegi delhi,platform_info,hi-Latn,handwritten
+mumbai pe 12124 ka platform number kya hai,platform_info,hi-Latn,handwritten
+kaunsi pf par lagegi 12301,platform_info,hi-Latn,handwritten
+platform batao 22225 bhopal,platform_info,hi-Latn,handwritten
+12263 jaipur par kaun se platform par aayegi,platform_info,hi-Latn,handwritten
+12009 kis platform pe aayegi nagpur,platform_info,hi-Latn,handwritten
+kanpur pe 12801 ka platform number kya hai,platform_info,hi-Latn,handwritten
+kaunsi pf par lagegi 12951,platform_info,hi-Latn,handwritten
+platform batao 12627 delhi,platform_info,hi-Latn,handwritten
+12124 mumbai par kaun se platform par aayegi,platform_info,hi-Latn,handwritten
+12301 kis platform pe aayegi surat,platform_info,hi-Latn,handwritten
+bhopal pe 22225 ka platform number kya hai,platform_info,hi-Latn,handwritten
+kaunsi pf par lagegi 12263,platform_info,hi-Latn,handwritten
+platform batao 12009 nagpur,platform_info,hi-Latn,handwritten
+12801 kanpur par kaun se platform par aayegi,platform_info,hi-Latn,handwritten
+12951 kis platform pe aayegi pune,platform_info,hi-Latn,handwritten
+delhi pe 12627 ka platform number kya hai,platform_info,hi-Latn,handwritten
+kaunsi pf par lagegi 12124,platform_info,hi-Latn,handwritten
+platform batao 12301 surat,platform_info,hi-Latn,handwritten
+22225 bhopal par kaun se platform par aayegi,platform_info,hi-Latn,handwritten
+12263 kis platform pe aayegi jaipur,platform_info,hi-Latn,handwritten
+nagpur pe 12009 ka platform number kya hai,platform_info,hi-Latn,handwritten
+kaunsi pf par lagegi 12801,platform_info,hi-Latn,handwritten
+platform batao 12951 pune,platform_info,hi-Latn,handwritten
+12627 delhi par kaun se platform par aayegi,platform_info,hi-Latn,handwritten
+12124 kis platform pe aayegi mumbai,platform_info,hi-Latn,handwritten
+surat pe 12301 ka platform number kya hai,platform_info,hi-Latn,handwritten
+kaunsi pf par lagegi 22225,platform_info,hi-Latn,handwritten
+platform batao 12263 jaipur,platform_info,hi-Latn,handwritten
+12009 nagpur par kaun se platform par aayegi,platform_info,hi-Latn,handwritten
+12801 kis platform pe aayegi kanpur,platform_info,hi-Latn,handwritten
+pune pe 12951 ka platform number kya hai,platform_info,hi-Latn,handwritten
+kaunsi pf par lagegi 12627,platform_info,hi-Latn,handwritten
+platform batao 12124 mumbai,platform_info,hi-Latn,handwritten
+12301 surat par kaun se platform par aayegi,platform_info,hi-Latn,handwritten
+22225 kis platform pe aayegi bhopal,platform_info,hi-Latn,handwritten
+jaipur pe 12263 ka platform number kya hai,platform_info,hi-Latn,handwritten
+kaunsi pf par lagegi 12009,platform_info,hi-Latn,handwritten
+platform batao 12801 kanpur,platform_info,hi-Latn,handwritten
+12951 pune par kaun se platform par aayegi,platform_info,hi-Latn,handwritten
+12627 kis platform pe aayegi delhi,platform_info,hi-Latn,handwritten
+mumbai pe 12124 ka platform number kya hai,platform_info,hi-Latn,handwritten
+kaunsi pf par lagegi 12301,platform_info,hi-Latn,handwritten
+pune se surat ke liye trains batao,trains_between,hi-Latn,handwritten
+delhi se bhopal kal kaun si train hai,trains_between,hi-Latn,handwritten
+mumbai aur jaipur ke beech trains,trains_between,hi-Latn,handwritten
+aaj surat se nagpur jaane wali gaadi,trains_between,hi-Latn,handwritten
+bhopal to kanpur train kal,trains_between,hi-Latn,handwritten
+jaipur se pune ke liye trains batao,trains_between,hi-Latn,handwritten
+nagpur se delhi kal kaun si train hai,trains_between,hi-Latn,handwritten
+kanpur aur mumbai ke beech trains,trains_between,hi-Latn,handwritten
+aaj pune se surat jaane wali gaadi,trains_between,hi-Latn,handwritten
+delhi to bhopal train kal,trains_between,hi-Latn,handwritten
+mumbai se jaipur ke liye trains batao,trains_between,hi-Latn,handwritten
+surat se nagpur kal kaun si train hai,trains_between,hi-Latn,handwritten
+bhopal aur kanpur ke beech trains,trains_between,hi-Latn,handwritten
+aaj jaipur se pune jaane wali gaadi,trains_between,hi-Latn,handwritten
+nagpur to delhi train kal,trains_between,hi-Latn,handwritten
+kanpur se mumbai ke liye trains batao,trains_between,hi-Latn,handwritten
+pune se surat kal kaun si train hai,trains_between,hi-Latn,handwritten
+delhi aur bhopal ke beech trains,trains_between,hi-Latn,handwritten
+aaj mumbai se jaipur jaane wali gaadi,trains_between,hi-Latn,handwritten
+surat to nagpur train kal,trains_between,hi-Latn,handwritten
+bhopal se kanpur ke liye trains batao,trains_between,hi-Latn,handwritten
+jaipur se pune kal kaun si train hai,trains_between,hi-Latn,handwritten
+nagpur aur delhi ke beech trains,trains_between,hi-Latn,handwritten
+aaj kanpur se mumbai jaane wali gaadi,trains_between,hi-Latn,handwritten
+pune to surat train kal,trains_between,hi-Latn,handwritten
+delhi se bhopal ke liye trains batao,trains_between,hi-Latn,handwritten
+mumbai se jaipur kal kaun si train hai,trains_between,hi-Latn,handwritten
+surat aur nagpur ke beech trains,trains_between,hi-Latn,handwritten
+aaj bhopal se kanpur jaane wali gaadi,trains_between,hi-Latn,handwritten
+jaipur to pune train kal,trains_between,hi-Latn,handwritten
+nagpur se delhi ke liye trains batao,trains_between,hi-Latn,handwritten
+kanpur se mumbai kal kaun si train hai,trains_between,hi-Latn,handwritten
+pune aur surat ke beech trains,trains_between,hi-Latn,handwritten
+aaj delhi se bhopal jaane wali gaadi,trains_between,hi-Latn,handwritten
+mumbai to jaipur train kal,trains_between,hi-Latn,handwritten
+surat se nagpur ke liye trains batao,trains_between,hi-Latn,handwritten
+bhopal se kanpur kal kaun si train hai,trains_between,hi-Latn,handwritten
+jaipur aur pune ke beech trains,trains_between,hi-Latn,handwritten
+aaj nagpur se delhi jaane wali gaadi,trains_between,hi-Latn,handwritten
+kanpur to mumbai train kal,trains_between,hi-Latn,handwritten
+pune se surat ke liye trains batao,trains_between,hi-Latn,handwritten
+delhi se bhopal kal kaun si train hai,trains_between,hi-Latn,handwritten
+mumbai aur jaipur ke beech trains,trains_between,hi-Latn,handwritten
+aaj surat se nagpur jaane wali gaadi,trains_between,hi-Latn,handwritten
+12951 ka pura timetable batao,train_schedule,hi-Latn,handwritten
+12627 kahan kahan rukti hai,train_schedule,hi-Latn,handwritten
+train 12124 ke stops batao,train_schedule,hi-Latn,handwritten
+12301 ka route kya hai,train_schedule,hi-Latn,handwritten
+gaadi 22225 ka schedule dikhao,train_schedule,hi-Latn,handwritten
+12263 ke halts,train_schedule,hi-Latn,handwritten
+12009 ka pura timetable batao,train_schedule,hi-Latn,handwritten
+12801 kahan kahan rukti hai,train_schedule,hi-Latn,handwritten
+train 12951 ke stops batao,train_schedule,hi-Latn,handwritten
+12627 ka route kya hai,train_schedule,hi-Latn,handwritten
+gaadi 12124 ka schedule dikhao,train_schedule,hi-Latn,handwritten
+12301 ke halts,train_schedule,hi-Latn,handwritten
+22225 ka pura timetable batao,train_schedule,hi-Latn,handwritten
+12263 kahan kahan rukti hai,train_schedule,hi-Latn,handwritten
+train 12009 ke stops batao,train_schedule,hi-Latn,handwritten
+12801 ka route kya hai,train_schedule,hi-Latn,handwritten
+gaadi 12951 ka schedule dikhao,train_schedule,hi-Latn,handwritten
+12627 ke halts,train_schedule,hi-Latn,handwritten
+12124 ka pura timetable batao,train_schedule,hi-Latn,handwritten
+12301 kahan kahan rukti hai,train_schedule,hi-Latn,handwritten
+train 22225 ke stops batao,train_schedule,hi-Latn,handwritten
+12263 ka route kya hai,train_schedule,hi-Latn,handwritten
+gaadi 12009 ka schedule dikhao,train_schedule,hi-Latn,handwritten
+12801 ke halts,train_schedule,hi-Latn,handwritten
+12951 ka pura timetable batao,train_schedule,hi-Latn,handwritten
+12627 kahan kahan rukti hai,train_schedule,hi-Latn,handwritten
+train 12124 ke stops batao,train_schedule,hi-Latn,handwritten
+12301 ka route kya hai,train_schedule,hi-Latn,handwritten
+gaadi 22225 ka schedule dikhao,train_schedule,hi-Latn,handwritten
+12263 ke halts,train_schedule,hi-Latn,handwritten
+12009 ka pura timetable batao,train_schedule,hi-Latn,handwritten
+12801 kahan kahan rukti hai,train_schedule,hi-Latn,handwritten
+train 12951 ke stops batao,train_schedule,hi-Latn,handwritten
+12627 ka route kya hai,train_schedule,hi-Latn,handwritten
+gaadi 12124 ka schedule dikhao,train_schedule,hi-Latn,handwritten
+12301 ke halts,train_schedule,hi-Latn,handwritten
+22225 ka pura timetable batao,train_schedule,hi-Latn,handwritten
+12263 kahan kahan rukti hai,train_schedule,hi-Latn,handwritten
+train 12009 ke stops batao,train_schedule,hi-Latn,handwritten
+12801 ka route kya hai,train_schedule,hi-Latn,handwritten
+gaadi 12951 ka schedule dikhao,train_schedule,hi-Latn,handwritten
+12627 ke halts,train_schedule,hi-Latn,handwritten
+12124 ka pura timetable batao,train_schedule,hi-Latn,handwritten
+12301 kahan kahan rukti hai,train_schedule,hi-Latn,handwritten
+mera pnr 1234567890 check karo,pnr_status,hi-Latn,handwritten
+pnr status batao,pnr_status,hi-Latn,handwritten
+mera ticket confirm hua kya,pnr_status,hi-Latn,handwritten
+pnr 9876543210 status,pnr_status,hi-Latn,handwritten
+waiting ticket confirm hua kya pnr,pnr_status,hi-Latn,handwritten
+pnr check karo,pnr_status,hi-Latn,handwritten
+mera pnr 1234567890 check karo,pnr_status,hi-Latn,handwritten
+pnr status batao,pnr_status,hi-Latn,handwritten
+mera ticket confirm hua kya,pnr_status,hi-Latn,handwritten
+pnr 9876543210 status,pnr_status,hi-Latn,handwritten
+waiting ticket confirm hua kya pnr,pnr_status,hi-Latn,handwritten
+pnr check karo,pnr_status,hi-Latn,handwritten
+mera pnr 1234567890 check karo,pnr_status,hi-Latn,handwritten
+pnr status batao,pnr_status,hi-Latn,handwritten
+mera ticket confirm hua kya,pnr_status,hi-Latn,handwritten
+pnr 9876543210 status,pnr_status,hi-Latn,handwritten
+waiting ticket confirm hua kya pnr,pnr_status,hi-Latn,handwritten
+pnr check karo,pnr_status,hi-Latn,handwritten
+mera pnr 1234567890 check karo,pnr_status,hi-Latn,handwritten
+pnr status batao,pnr_status,hi-Latn,handwritten
+mera ticket confirm hua kya,pnr_status,hi-Latn,handwritten
+pnr 9876543210 status,pnr_status,hi-Latn,handwritten
+waiting ticket confirm hua kya pnr,pnr_status,hi-Latn,handwritten
+pnr check karo,pnr_status,hi-Latn,handwritten
+mera pnr 1234567890 check karo,pnr_status,hi-Latn,handwritten
+pnr status batao,pnr_status,hi-Latn,handwritten
+mera ticket confirm hua kya,pnr_status,hi-Latn,handwritten
+pnr 9876543210 status,pnr_status,hi-Latn,handwritten
+waiting ticket confirm hua kya pnr,pnr_status,hi-Latn,handwritten
+pnr check karo,pnr_status,hi-Latn,handwritten
+mera pnr 1234567890 check karo,pnr_status,hi-Latn,handwritten
+pnr status batao,pnr_status,hi-Latn,handwritten
+mera ticket confirm hua kya,pnr_status,hi-Latn,handwritten
+pnr 9876543210 status,pnr_status,hi-Latn,handwritten
+waiting ticket confirm hua kya pnr,pnr_status,hi-Latn,handwritten
+pnr check karo,pnr_status,hi-Latn,handwritten
+mera pnr 1234567890 check karo,pnr_status,hi-Latn,handwritten
+pnr status batao,pnr_status,hi-Latn,handwritten
+mera ticket confirm hua kya,pnr_status,hi-Latn,handwritten
+pnr 9876543210 status,pnr_status,hi-Latn,handwritten
+waiting ticket confirm hua kya pnr,pnr_status,hi-Latn,handwritten
+pnr check karo,pnr_status,hi-Latn,handwritten
+mera pnr 1234567890 check karo,pnr_status,hi-Latn,handwritten
+pnr status batao,pnr_status,hi-Latn,handwritten
+12951 mein seat khali hai kya,seat_availability,hi-Latn,handwritten
+kal 12627 mein 3A seat hai kya,seat_availability,hi-Latn,handwritten
+ticket mil jayegi kya 12124 mein,seat_availability,hi-Latn,handwritten
+surat se nagpur seat availability,seat_availability,hi-Latn,handwritten
+sleeper seat 22225,seat_availability,hi-Latn,handwritten
+12263 mein seat khali hai kya,seat_availability,hi-Latn,handwritten
+kal 12009 mein 3A seat hai kya,seat_availability,hi-Latn,handwritten
+ticket mil jayegi kya 12801 mein,seat_availability,hi-Latn,handwritten
+pune se surat seat availability,seat_availability,hi-Latn,handwritten
+sleeper seat 12627,seat_availability,hi-Latn,handwritten
+12124 mein seat khali hai kya,seat_availability,hi-Latn,handwritten
+kal 12301 mein 3A seat hai kya,seat_availability,hi-Latn,handwritten
+ticket mil jayegi kya 22225 mein,seat_availability,hi-Latn,handwritten
+jaipur se pune seat availability,seat_availability,hi-Latn,handwritten
+sleeper seat 12009,seat_availability,hi-Latn,handwritten
+12801 mein seat khali hai kya,seat_availability,hi-Latn,handwritten
+kal 12951 mein 3A seat hai kya,seat_availability,hi-Latn,handwritten
+ticket mil jayegi kya 12627 mein,seat_availability,hi-Latn,handwritten
+mumbai se jaipur seat availability,seat_availability,hi-Latn,handwritten
+sleeper seat 12301,seat_availability,hi-Latn,handwritten
+22225 mein seat khali hai kya,seat_availability,hi-Latn,handwritten
+kal 12263 mein 3A seat hai kya,seat_availability,hi-Latn,handwritten
+ticket mil jayegi kya 12009 mein,seat_availability,hi-Latn,handwritten
+kanpur se mumbai seat availability,seat_availability,hi-Latn,handwritten
+sleeper seat 12951,seat_availability,hi-Latn,handwritten
+12627 mein seat khali hai kya,seat_availability,hi-Latn,handwritten
+kal 12124 mein 3A seat hai kya,seat_availability,hi-Latn,handwritten
+ticket mil jayegi kya 12301 mein,seat_availability,hi-Latn,handwritten
+bhopal se kanpur seat availability,seat_availability,hi-Latn,handwritten
+sleeper seat 12263,seat_availability,hi-Latn,handwritten
+12009 mein seat khali hai kya,seat_availability,hi-Latn,handwritten
+kal 12801 mein 3A seat hai kya,seat_availability,hi-Latn,handwritten
+ticket mil jayegi kya 12951 mein,seat_availability,hi-Latn,handwritten
+delhi se bhopal seat availability,seat_availability,hi-Latn,handwritten
+sleeper seat 12124,seat_availability,hi-Latn,handwritten
+12301 mein seat khali hai kya,seat_availability,hi-Latn,handwritten
+kal 22225 mein 3A seat hai kya,seat_availability,hi-Latn,handwritten
+ticket mil jayegi kya 12263 mein,seat_availability,hi-Latn,handwritten
+nagpur se delhi seat availability,seat_availability,hi-Latn,handwritten
+sleeper seat 12801,seat_availability,hi-Latn,handwritten
+12951 mein seat khali hai kya,seat_availability,hi-Latn,handwritten
+kal 12627 mein 3A seat hai kya,seat_availability,hi-Latn,handwritten
+ticket mil jayegi kya 12124 mein,seat_availability,hi-Latn,handwritten
+surat se nagpur seat availability,seat_availability,hi-Latn,handwritten
+kya 12951 aaj cancel hai,cancellations,hi-Latn,handwritten
+12627 cancel hui hai kya,cancellations,hi-Latn,handwritten
+12124 radd toh nahi hui,cancellations,hi-Latn,handwritten
+aaj 12301 chal rahi hai ya cancel,cancellations,hi-Latn,handwritten
+cancel status 22225,cancellations,hi-Latn,handwritten
+kya 12263 kal radd hai,cancellations,hi-Latn,handwritten
+kya 12009 aaj cancel hai,cancellations,hi-Latn,handwritten
+12801 cancel hui hai kya,cancellations,hi-Latn,handwritten
+12951 radd toh nahi hui,cancellations,hi-Latn,handwritten
+aaj 12627 chal rahi hai ya cancel,cancellations,hi-Latn,handwritten
+cancel status 12124,cancellations,hi-Latn,handwritten
+kya 12301 kal radd hai,cancellations,hi-Latn,handwritten
+kya 22225 aaj cancel hai,cancellations,hi-Latn,handwritten
+12263 cancel hui hai kya,cancellations,hi-Latn,handwritten
+12009 radd toh nahi hui,cancellations,hi-Latn,handwritten
+aaj 12801 chal rahi hai ya cancel,cancellations,hi-Latn,handwritten
+cancel status 12951,cancellations,hi-Latn,handwritten
+kya 12627 kal radd hai,cancellations,hi-Latn,handwritten
+kya 12124 aaj cancel hai,cancellations,hi-Latn,handwritten
+12301 cancel hui hai kya,cancellations,hi-Latn,handwritten
+22225 radd toh nahi hui,cancellations,hi-Latn,handwritten
+aaj 12263 chal rahi hai ya cancel,cancellations,hi-Latn,handwritten
+cancel status 12009,cancellations,hi-Latn,handwritten
+kya 12801 kal radd hai,cancellations,hi-Latn,handwritten
+kya 12951 aaj cancel hai,cancellations,hi-Latn,handwritten
+12627 cancel hui hai kya,cancellations,hi-Latn,handwritten
+12124 radd toh nahi hui,cancellations,hi-Latn,handwritten
+aaj 12301 chal rahi hai ya cancel,cancellations,hi-Latn,handwritten
+cancel status 22225,cancellations,hi-Latn,handwritten
+kya 12263 kal radd hai,cancellations,hi-Latn,handwritten
+kya 12009 aaj cancel hai,cancellations,hi-Latn,handwritten
+12801 cancel hui hai kya,cancellations,hi-Latn,handwritten
+12951 radd toh nahi hui,cancellations,hi-Latn,handwritten
+aaj 12627 chal rahi hai ya cancel,cancellations,hi-Latn,handwritten
+cancel status 12124,cancellations,hi-Latn,handwritten
+kya 12301 kal radd hai,cancellations,hi-Latn,handwritten
+kya 22225 aaj cancel hai,cancellations,hi-Latn,handwritten
+12263 cancel hui hai kya,cancellations,hi-Latn,handwritten
+12009 radd toh nahi hui,cancellations,hi-Latn,handwritten
+aaj 12801 chal rahi hai ya cancel,cancellations,hi-Latn,handwritten
+cancel status 12951,cancellations,hi-Latn,handwritten
+kya 12627 kal radd hai,cancellations,hi-Latn,handwritten
+kya 12124 aaj cancel hai,cancellations,hi-Latn,handwritten
+12301 cancel hui hai kya,cancellations,hi-Latn,handwritten
+madad karo,help,hi-Latn,handwritten
+kya kar sakte ho,help,hi-Latn,handwritten
+kaise use kare railmitra,help,hi-Latn,handwritten
+menu dikhao,help,hi-Latn,handwritten
+kya puch sakta hoon,help,hi-Latn,handwritten
+madad karo,help,hi-Latn,handwritten
+kya kar sakte ho,help,hi-Latn,handwritten
+kaise use kare railmitra,help,hi-Latn,handwritten
+menu dikhao,help,hi-Latn,handwritten
+kya puch sakta hoon,help,hi-Latn,handwritten
+madad karo,help,hi-Latn,handwritten
+kya kar sakte ho,help,hi-Latn,handwritten
+kaise use kare railmitra,help,hi-Latn,handwritten
+menu dikhao,help,hi-Latn,handwritten
+kya puch sakta hoon,help,hi-Latn,handwritten
+madad karo,help,hi-Latn,handwritten
+kya kar sakte ho,help,hi-Latn,handwritten
+kaise use kare railmitra,help,hi-Latn,handwritten
+menu dikhao,help,hi-Latn,handwritten
+kya puch sakta hoon,help,hi-Latn,handwritten
+madad karo,help,hi-Latn,handwritten
+kya kar sakte ho,help,hi-Latn,handwritten
+kaise use kare railmitra,help,hi-Latn,handwritten
+menu dikhao,help,hi-Latn,handwritten
+kya puch sakta hoon,help,hi-Latn,handwritten
+madad karo,help,hi-Latn,handwritten
+kya kar sakte ho,help,hi-Latn,handwritten
+kaise use kare railmitra,help,hi-Latn,handwritten
+menu dikhao,help,hi-Latn,handwritten
+kya puch sakta hoon,help,hi-Latn,handwritten
+madad karo,help,hi-Latn,handwritten
+kya kar sakte ho,help,hi-Latn,handwritten
+kaise use kare railmitra,help,hi-Latn,handwritten
+menu dikhao,help,hi-Latn,handwritten
+kya puch sakta hoon,help,hi-Latn,handwritten
+madad karo,help,hi-Latn,handwritten
+kya kar sakte ho,help,hi-Latn,handwritten
+kaise use kare railmitra,help,hi-Latn,handwritten
+menu dikhao,help,hi-Latn,handwritten
+kya puch sakta hoon,help,hi-Latn,handwritten
+madad karo,help,hi-Latn,handwritten
+kya kar sakte ho,help,hi-Latn,handwritten
+kaise use kare railmitra,help,hi-Latn,handwritten
+menu dikhao,help,hi-Latn,handwritten
+namaste,greeting,hi-Latn,handwritten
+hello ji,greeting,hi-Latn,handwritten
+namaskar,greeting,hi-Latn,handwritten
+kaise ho,greeting,hi-Latn,handwritten
+hi bhai,greeting,hi-Latn,handwritten
+namaste railmitra,greeting,hi-Latn,handwritten
+namaste,greeting,hi-Latn,handwritten
+hello ji,greeting,hi-Latn,handwritten
+namaskar,greeting,hi-Latn,handwritten
+kaise ho,greeting,hi-Latn,handwritten
+hi bhai,greeting,hi-Latn,handwritten
+namaste railmitra,greeting,hi-Latn,handwritten
+namaste,greeting,hi-Latn,handwritten
+hello ji,greeting,hi-Latn,handwritten
+namaskar,greeting,hi-Latn,handwritten
+kaise ho,greeting,hi-Latn,handwritten
+hi bhai,greeting,hi-Latn,handwritten
+namaste railmitra,greeting,hi-Latn,handwritten
+namaste,greeting,hi-Latn,handwritten
+hello ji,greeting,hi-Latn,handwritten
+namaskar,greeting,hi-Latn,handwritten
+kaise ho,greeting,hi-Latn,handwritten
+hi bhai,greeting,hi-Latn,handwritten
+namaste railmitra,greeting,hi-Latn,handwritten
+namaste,greeting,hi-Latn,handwritten
+hello ji,greeting,hi-Latn,handwritten
+namaskar,greeting,hi-Latn,handwritten
+kaise ho,greeting,hi-Latn,handwritten
+hi bhai,greeting,hi-Latn,handwritten
+namaste railmitra,greeting,hi-Latn,handwritten
+namaste,greeting,hi-Latn,handwritten
+hello ji,greeting,hi-Latn,handwritten
+namaskar,greeting,hi-Latn,handwritten
+kaise ho,greeting,hi-Latn,handwritten
+hi bhai,greeting,hi-Latn,handwritten
+namaste railmitra,greeting,hi-Latn,handwritten
+namaste,greeting,hi-Latn,handwritten
+hello ji,greeting,hi-Latn,handwritten
+namaskar,greeting,hi-Latn,handwritten
+kaise ho,greeting,hi-Latn,handwritten
+hi bhai,greeting,hi-Latn,handwritten
+namaste railmitra,greeting,hi-Latn,handwritten
+namaste,greeting,hi-Latn,handwritten
+hello ji,greeting,hi-Latn,handwritten
+shukriya,thanks,hi-Latn,handwritten
+dhanyawad,thanks,hi-Latn,handwritten
+bahut shukriya,thanks,hi-Latn,handwritten
+ok thanks ji,thanks,hi-Latn,handwritten
+bohot dhanyavaad,thanks,hi-Latn,handwritten
+shukriya,thanks,hi-Latn,handwritten
+dhanyawad,thanks,hi-Latn,handwritten
+bahut shukriya,thanks,hi-Latn,handwritten
+ok thanks ji,thanks,hi-Latn,handwritten
+bohot dhanyavaad,thanks,hi-Latn,handwritten
+shukriya,thanks,hi-Latn,handwritten
+dhanyawad,thanks,hi-Latn,handwritten
+bahut shukriya,thanks,hi-Latn,handwritten
+ok thanks ji,thanks,hi-Latn,handwritten
+bohot dhanyavaad,thanks,hi-Latn,handwritten
+shukriya,thanks,hi-Latn,handwritten
+dhanyawad,thanks,hi-Latn,handwritten
+bahut shukriya,thanks,hi-Latn,handwritten
+ok thanks ji,thanks,hi-Latn,handwritten
+bohot dhanyavaad,thanks,hi-Latn,handwritten
+shukriya,thanks,hi-Latn,handwritten
+dhanyawad,thanks,hi-Latn,handwritten
+bahut shukriya,thanks,hi-Latn,handwritten
+ok thanks ji,thanks,hi-Latn,handwritten
+bohot dhanyavaad,thanks,hi-Latn,handwritten
+shukriya,thanks,hi-Latn,handwritten
+dhanyawad,thanks,hi-Latn,handwritten
+bahut shukriya,thanks,hi-Latn,handwritten
+ok thanks ji,thanks,hi-Latn,handwritten
+bohot dhanyavaad,thanks,hi-Latn,handwritten
+shukriya,thanks,hi-Latn,handwritten
+dhanyawad,thanks,hi-Latn,handwritten
+bahut shukriya,thanks,hi-Latn,handwritten
+ok thanks ji,thanks,hi-Latn,handwritten
+bohot dhanyavaad,thanks,hi-Latn,handwritten
+shukriya,thanks,hi-Latn,handwritten
+dhanyawad,thanks,hi-Latn,handwritten
+bahut shukriya,thanks,hi-Latn,handwritten
+ok thanks ji,thanks,hi-Latn,handwritten
+bohot dhanyavaad,thanks,hi-Latn,handwritten
+shukriya,thanks,hi-Latn,handwritten
+dhanyawad,thanks,hi-Latn,handwritten
+bahut shukriya,thanks,hi-Latn,handwritten
+ok thanks ji,thanks,hi-Latn,handwritten
+alvida,goodbye,hi-Latn,handwritten
+chalta hoon bye,goodbye,hi-Latn,handwritten
+phir milenge,goodbye,hi-Latn,handwritten
+ok tata bye,goodbye,hi-Latn,handwritten
+bye dost,goodbye,hi-Latn,handwritten
+alvida,goodbye,hi-Latn,handwritten
+chalta hoon bye,goodbye,hi-Latn,handwritten
+phir milenge,goodbye,hi-Latn,handwritten
+ok tata bye,goodbye,hi-Latn,handwritten
+bye dost,goodbye,hi-Latn,handwritten
+alvida,goodbye,hi-Latn,handwritten
+chalta hoon bye,goodbye,hi-Latn,handwritten
+phir milenge,goodbye,hi-Latn,handwritten
+ok tata bye,goodbye,hi-Latn,handwritten
+bye dost,goodbye,hi-Latn,handwritten
+alvida,goodbye,hi-Latn,handwritten
+chalta hoon bye,goodbye,hi-Latn,handwritten
+phir milenge,goodbye,hi-Latn,handwritten
+ok tata bye,goodbye,hi-Latn,handwritten
+bye dost,goodbye,hi-Latn,handwritten
+alvida,goodbye,hi-Latn,handwritten
+chalta hoon bye,goodbye,hi-Latn,handwritten
+phir milenge,goodbye,hi-Latn,handwritten
+ok tata bye,goodbye,hi-Latn,handwritten
+bye dost,goodbye,hi-Latn,handwritten
+alvida,goodbye,hi-Latn,handwritten
+chalta hoon bye,goodbye,hi-Latn,handwritten
+phir milenge,goodbye,hi-Latn,handwritten
+ok tata bye,goodbye,hi-Latn,handwritten
+bye dost,goodbye,hi-Latn,handwritten
+alvida,goodbye,hi-Latn,handwritten
+chalta hoon bye,goodbye,hi-Latn,handwritten
+phir milenge,goodbye,hi-Latn,handwritten
+ok tata bye,goodbye,hi-Latn,handwritten
+bye dost,goodbye,hi-Latn,handwritten
+alvida,goodbye,hi-Latn,handwritten
+chalta hoon bye,goodbye,hi-Latn,handwritten
+phir milenge,goodbye,hi-Latn,handwritten
+ok tata bye,goodbye,hi-Latn,handwritten
+bye dost,goodbye,hi-Latn,handwritten
+alvida,goodbye,hi-Latn,handwritten
+chalta hoon bye,goodbye,hi-Latn,handwritten
+phir milenge,goodbye,hi-Latn,handwritten
+ok tata bye,goodbye,hi-Latn,handwritten
+aaj mausam kaisa hai,out_of_scope,hi-Latn,handwritten
+cricket match kab hai,out_of_scope,hi-Latn,handwritten
+koi joke sunao,out_of_scope,hi-Latn,handwritten
+chai kaise banaye,out_of_scope,hi-Latn,handwritten
+aaj gold rate kya hai,out_of_scope,hi-Latn,handwritten
+uber book karo,out_of_scope,hi-Latn,handwritten
+aaj mausam kaisa hai,out_of_scope,hi-Latn,handwritten
+cricket match kab hai,out_of_scope,hi-Latn,handwritten
+koi joke sunao,out_of_scope,hi-Latn,handwritten
+chai kaise banaye,out_of_scope,hi-Latn,handwritten
+aaj gold rate kya hai,out_of_scope,hi-Latn,handwritten
+uber book karo,out_of_scope,hi-Latn,handwritten
+aaj mausam kaisa hai,out_of_scope,hi-Latn,handwritten
+cricket match kab hai,out_of_scope,hi-Latn,handwritten
+koi joke sunao,out_of_scope,hi-Latn,handwritten
+chai kaise banaye,out_of_scope,hi-Latn,handwritten
+aaj gold rate kya hai,out_of_scope,hi-Latn,handwritten
+uber book karo,out_of_scope,hi-Latn,handwritten
+aaj mausam kaisa hai,out_of_scope,hi-Latn,handwritten
+cricket match kab hai,out_of_scope,hi-Latn,handwritten
+koi joke sunao,out_of_scope,hi-Latn,handwritten
+chai kaise banaye,out_of_scope,hi-Latn,handwritten
+aaj gold rate kya hai,out_of_scope,hi-Latn,handwritten
+uber book karo,out_of_scope,hi-Latn,handwritten
+aaj mausam kaisa hai,out_of_scope,hi-Latn,handwritten
+cricket match kab hai,out_of_scope,hi-Latn,handwritten
+koi joke sunao,out_of_scope,hi-Latn,handwritten
+chai kaise banaye,out_of_scope,hi-Latn,handwritten
+aaj gold rate kya hai,out_of_scope,hi-Latn,handwritten
+uber book karo,out_of_scope,hi-Latn,handwritten
+aaj mausam kaisa hai,out_of_scope,hi-Latn,handwritten
+cricket match kab hai,out_of_scope,hi-Latn,handwritten
+koi joke sunao,out_of_scope,hi-Latn,handwritten
+chai kaise banaye,out_of_scope,hi-Latn,handwritten
+aaj gold rate kya hai,out_of_scope,hi-Latn,handwritten
+uber book karo,out_of_scope,hi-Latn,handwritten
+aaj mausam kaisa hai,out_of_scope,hi-Latn,handwritten
+cricket match kab hai,out_of_scope,hi-Latn,handwritten
+koi joke sunao,out_of_scope,hi-Latn,handwritten
+chai kaise banaye,out_of_scope,hi-Latn,handwritten
+aaj gold rate kya hai,out_of_scope,hi-Latn,handwritten
+uber book karo,out_of_scope,hi-Latn,handwritten
+aaj mausam kaisa hai,out_of_scope,hi-Latn,handwritten
+cricket match kab hai,out_of_scope,hi-Latn,handwritten
+12951 आता कुठे आहे?,live_status,mr,handwritten
+१२६२७ सध्या कोठे आहे,live_status,mr,handwritten
+गाडी 12124 कुठे पोहोचली आहे,live_status,mr,handwritten
+12301 चे लाईव्ह लोकेशन सांगा,live_status,mr,handwritten
+२२२२५??,live_status,mr,handwritten
+ट्रेन 12263 चा स्टेटस काय आहे,live_status,mr,handwritten
+12009 आता कुठे आहे?,live_status,mr,handwritten
+१२१२४ सध्या कोठे आहे,live_status,mr,handwritten
+गाडी 12951 कुठे पोहोचली आहे,live_status,mr,handwritten
+12627 चे लाईव्ह लोकेशन सांगा,live_status,mr,handwritten
+१२९५१??,live_status,mr,handwritten
+ट्रेन 12301 चा स्टेटस काय आहे,live_status,mr,handwritten
+22225 आता कुठे आहे?,live_status,mr,handwritten
+१२३०१ सध्या कोठे आहे,live_status,mr,handwritten
+गाडी 12009 कुठे पोहोचली आहे,live_status,mr,handwritten
+12801 चे लाईव्ह लोकेशन सांगा,live_status,mr,handwritten
+१२६२७??,live_status,mr,handwritten
+ट्रेन 12627 चा स्टेटस काय आहे,live_status,mr,handwritten
+12124 आता कुठे आहे?,live_status,mr,handwritten
+२२२२५ सध्या कोठे आहे,live_status,mr,handwritten
+गाडी 22225 कुठे पोहोचली आहे,live_status,mr,handwritten
+12263 चे लाईव्ह लोकेशन सांगा,live_status,mr,handwritten
+१२१२४??,live_status,mr,handwritten
+ट्रेन 12801 चा स्टेटस काय आहे,live_status,mr,handwritten
+12951 आता कुठे आहे?,live_status,mr,handwritten
+१२९५१ सध्या कोठे आहे,live_status,mr,handwritten
+गाडी 12124 कुठे पोहोचली आहे,live_status,mr,handwritten
+12301 चे लाईव्ह लोकेशन सांगा,live_status,mr,handwritten
+१२३०१??,live_status,mr,handwritten
+ट्रेन 12263 चा स्टेटस काय आहे,live_status,mr,handwritten
+12009 आता कुठे आहे?,live_status,mr,handwritten
+१२६२७ सध्या कोठे आहे,live_status,mr,handwritten
+गाडी 12951 कुठे पोहोचली आहे,live_status,mr,handwritten
+12627 चे लाईव्ह लोकेशन सांगा,live_status,mr,handwritten
+२२२२५??,live_status,mr,handwritten
+ट्रेन 12301 चा स्टेटस काय आहे,live_status,mr,handwritten
+22225 आता कुठे आहे?,live_status,mr,handwritten
+१२१२४ सध्या कोठे आहे,live_status,mr,handwritten
+गाडी 12009 कुठे पोहोचली आहे,live_status,mr,handwritten
+12801 चे लाईव्ह लोकेशन सांगा,live_status,mr,handwritten
+१२९५१??,live_status,mr,handwritten
+ट्रेन 12627 चा स्टेटस काय आहे,live_status,mr,handwritten
+12124 आता कुठे आहे?,live_status,mr,handwritten
+१२३०१ सध्या कोठे आहे,live_status,mr,handwritten
+12951 पुणे ला कधी पोहोचेल?,arrival_time,mr,handwritten
+१२६२७ मुंबई ला किती वाजता येईल,arrival_time,mr,handwritten
+गाडी 12124 नवी दिल्ली वर कधी पोचेल,arrival_time,mr,handwritten
+12301 चे सोलापूर येथे येण्याची वेळ काय,arrival_time,mr,handwritten
+नागपूर ला 22225 कधी पोहोचणार,arrival_time,mr,handwritten
+12263 कोल्हापूर ला कधी पोहोचेल?,arrival_time,mr,handwritten
+१२६२७ ठाणे ला किती वाजता येईल,arrival_time,mr,handwritten
+गाडी 12801 कल्याण वर कधी पोचेल,arrival_time,mr,handwritten
+12951 चे पुणे येथे येण्याची वेळ काय,arrival_time,mr,handwritten
+मुंबई ला 12627 कधी पोहोचणार,arrival_time,mr,handwritten
+12124 नवी दिल्ली ला कधी पोहोचेल?,arrival_time,mr,handwritten
+१२६२७ सोलापूर ला किती वाजता येईल,arrival_time,mr,handwritten
+गाडी 22225 नागपूर वर कधी पोचेल,arrival_time,mr,handwritten
+12263 चे कोल्हापूर येथे येण्याची वेळ काय,arrival_time,mr,handwritten
+ठाणे ला 12009 कधी पोहोचणार,arrival_time,mr,handwritten
+12801 कल्याण ला कधी पोहोचेल?,arrival_time,mr,handwritten
+१२६२७ पुणे ला किती वाजता येईल,arrival_time,mr,handwritten
+गाडी 12627 मुंबई वर कधी पोचेल,arrival_time,mr,handwritten
+12124 चे नवी दिल्ली येथे येण्याची वेळ काय,arrival_time,mr,handwritten
+सोलापूर ला 12301 कधी पोहोचणार,arrival_time,mr,handwritten
+22225 नागपूर ला कधी पोहोचेल?,arrival_time,mr,handwritten
+१२६२७ कोल्हापूर ला किती वाजता येईल,arrival_time,mr,handwritten
+गाडी 12009 ठाणे वर कधी पोचेल,arrival_time,mr,handwritten
+12801 चे कल्याण येथे येण्याची वेळ काय,arrival_time,mr,handwritten
+पुणे ला 12951 कधी पोहोचणार,arrival_time,mr,handwritten
+12627 मुंबई ला कधी पोहोचेल?,arrival_time,mr,handwritten
+१२६२७ नवी दिल्ली ला किती वाजता येईल,arrival_time,mr,handwritten
+गाडी 12301 सोलापूर वर कधी पोचेल,arrival_time,mr,handwritten
+22225 चे नागपूर येथे येण्याची वेळ काय,arrival_time,mr,handwritten
+कोल्हापूर ला 12263 कधी पोहोचणार,arrival_time,mr,handwritten
+12009 ठाणे ला कधी पोहोचेल?,arrival_time,mr,handwritten
+१२६२७ कल्याण ला किती वाजता येईल,arrival_time,mr,handwritten
+गाडी 12951 पुणे वर कधी पोचेल,arrival_time,mr,handwritten
+12627 चे मुंबई येथे येण्याची वेळ काय,arrival_time,mr,handwritten
+नवी दिल्ली ला 12124 कधी पोहोचणार,arrival_time,mr,handwritten
+12301 सोलापूर ला कधी पोहोचेल?,arrival_time,mr,handwritten
+१२६२७ नागपूर ला किती वाजता येईल,arrival_time,mr,handwritten
+गाडी 12263 कोल्हापूर वर कधी पोचेल,arrival_time,mr,handwritten
+12009 चे ठाणे येथे येण्याची वेळ काय,arrival_time,mr,handwritten
+कल्याण ला 12801 कधी पोहोचणार,arrival_time,mr,handwritten
+12951 पुणे ला कधी पोहोचेल?,arrival_time,mr,handwritten
+१२६२७ मुंबई ला किती वाजता येईल,arrival_time,mr,handwritten
+गाडी 12124 नवी दिल्ली वर कधी पोचेल,arrival_time,mr,handwritten
+12301 चे सोलापूर येथे येण्याची वेळ काय,arrival_time,mr,handwritten
+12951 पुणे पासून कधी सुटेल?,departure_time,mr,handwritten
+१२६२७ मुंबई वरून कधी निघेल,departure_time,mr,handwritten
+गाडी 12124 नवी दिल्ली ला किती वाजता सुटते,departure_time,mr,handwritten
+सोलापूर पासून 12301 निघण्याची वेळ सांगा,departure_time,mr,handwritten
+डिपार्चर वेळ 22225 नागपूर,departure_time,mr,handwritten
+12263 कोल्हापूर पासून कधी सुटेल?,departure_time,mr,handwritten
+१२६२७ ठाणे वरून कधी निघेल,departure_time,mr,handwritten
+गाडी 12801 कल्याण ला किती वाजता सुटते,departure_time,mr,handwritten
+पुणे पासून 12951 निघण्याची वेळ सांगा,departure_time,mr,handwritten
+डिपार्चर वेळ 12627 मुंबई,departure_time,mr,handwritten
+12124 नवी दिल्ली पासून कधी सुटेल?,departure_time,mr,handwritten
+१२६२७ सोलापूर वरून कधी निघेल,departure_time,mr,handwritten
+गाडी 22225 नागपूर ला किती वाजता सुटते,departure_time,mr,handwritten
+कोल्हापूर पासून 12263 निघण्याची वेळ सांगा,departure_time,mr,handwritten
+डिपार्चर वेळ 12009 ठाणे,departure_time,mr,handwritten
+12801 कल्याण पासून कधी सुटेल?,departure_time,mr,handwritten
+१२६२७ पुणे वरून कधी निघेल,departure_time,mr,handwritten
+गाडी 12627 मुंबई ला किती वाजता सुटते,departure_time,mr,handwritten
+नवी दिल्ली पासून 12124 निघण्याची वेळ सांगा,departure_time,mr,handwritten
+डिपार्चर वेळ 12301 सोलापूर,departure_time,mr,handwritten
+22225 नागपूर पासून कधी सुटेल?,departure_time,mr,handwritten
+१२६२७ कोल्हापूर वरून कधी निघेल,departure_time,mr,handwritten
+गाडी 12009 ठाणे ला किती वाजता सुटते,departure_time,mr,handwritten
+कल्याण पासून 12801 निघण्याची वेळ सांगा,departure_time,mr,handwritten
+डिपार्चर वेळ 12951 पुणे,departure_time,mr,handwritten
+12627 मुंबई पासून कधी सुटेल?,departure_time,mr,handwritten
+१२६२७ नवी दिल्ली वरून कधी निघेल,departure_time,mr,handwritten
+गाडी 12301 सोलापूर ला किती वाजता सुटते,departure_time,mr,handwritten
+नागपूर पासून 22225 निघण्याची वेळ सांगा,departure_time,mr,handwritten
+डिपार्चर वेळ 12263 कोल्हापूर,departure_time,mr,handwritten
+12009 ठाणे पासून कधी सुटेल?,departure_time,mr,handwritten
+१२६२७ कल्याण वरून कधी निघेल,departure_time,mr,handwritten
+गाडी 12951 पुणे ला किती वाजता सुटते,departure_time,mr,handwritten
+मुंबई पासून 12627 निघण्याची वेळ सांगा,departure_time,mr,handwritten
+डिपार्चर वेळ 12124 नवी दिल्ली,departure_time,mr,handwritten
+12301 सोलापूर पासून कधी सुटेल?,departure_time,mr,handwritten
+१२६२७ नागपूर वरून कधी निघेल,departure_time,mr,handwritten
+गाडी 12263 कोल्हापूर ला किती वाजता सुटते,departure_time,mr,handwritten
+ठाणे पासून 12009 निघण्याची वेळ सांगा,departure_time,mr,handwritten
+डिपार्चर वेळ 12801 कल्याण,departure_time,mr,handwritten
+12951 पुणे पासून कधी सुटेल?,departure_time,mr,handwritten
+१२६२७ मुंबई वरून कधी निघेल,departure_time,mr,handwritten
+गाडी 12124 नवी दिल्ली ला किती वाजता सुटते,departure_time,mr,handwritten
+सोलापूर पासून 12301 निघण्याची वेळ सांगा,departure_time,mr,handwritten
+12951 किती उशिराने धावत आहे?,delay_info,mr,handwritten
+१२६२७ किती लेट आहे,delay_info,mr,handwritten
+गाडी 12124 वेळेवर आहे का,delay_info,mr,handwritten
+12301 ला किती उशीर झाला आहे,delay_info,mr,handwritten
+डेक्कन क्वीन किती उशिरा आहे,delay_info,mr,handwritten
+12263 किती उशिराने धावत आहे?,delay_info,mr,handwritten
+१२६२७ किती लेट आहे,delay_info,mr,handwritten
+गाडी 12801 वेळेवर आहे का,delay_info,mr,handwritten
+12951 ला किती उशीर झाला आहे,delay_info,mr,handwritten
+डेक्कन क्वीन किती उशिरा आहे,delay_info,mr,handwritten
+12124 किती उशिराने धावत आहे?,delay_info,mr,handwritten
+१२६२७ किती लेट आहे,delay_info,mr,handwritten
+गाडी 22225 वेळेवर आहे का,delay_info,mr,handwritten
+12263 ला किती उशीर झाला आहे,delay_info,mr,handwritten
+डेक्कन क्वीन किती उशिरा आहे,delay_info,mr,handwritten
+12801 किती उशिराने धावत आहे?,delay_info,mr,handwritten
+१२६२७ किती लेट आहे,delay_info,mr,handwritten
+गाडी 12627 वेळेवर आहे का,delay_info,mr,handwritten
+12124 ला किती उशीर झाला आहे,delay_info,mr,handwritten
+डेक्कन क्वीन किती उशिरा आहे,delay_info,mr,handwritten
+22225 किती उशिराने धावत आहे?,delay_info,mr,handwritten
+१२६२७ किती लेट आहे,delay_info,mr,handwritten
+गाडी 12009 वेळेवर आहे का,delay_info,mr,handwritten
+12801 ला किती उशीर झाला आहे,delay_info,mr,handwritten
+डेक्कन क्वीन किती उशिरा आहे,delay_info,mr,handwritten
+12627 किती उशिराने धावत आहे?,delay_info,mr,handwritten
+१२६२७ किती लेट आहे,delay_info,mr,handwritten
+गाडी 12301 वेळेवर आहे का,delay_info,mr,handwritten
+22225 ला किती उशीर झाला आहे,delay_info,mr,handwritten
+डेक्कन क्वीन किती उशिरा आहे,delay_info,mr,handwritten
+12009 किती उशिराने धावत आहे?,delay_info,mr,handwritten
+१२६२७ किती लेट आहे,delay_info,mr,handwritten
+गाडी 12951 वेळेवर आहे का,delay_info,mr,handwritten
+12627 ला किती उशीर झाला आहे,delay_info,mr,handwritten
+डेक्कन क्वीन किती उशिरा आहे,delay_info,mr,handwritten
+12301 किती उशिराने धावत आहे?,delay_info,mr,handwritten
+१२६२७ किती लेट आहे,delay_info,mr,handwritten
+गाडी 12263 वेळेवर आहे का,delay_info,mr,handwritten
+12009 ला किती उशीर झाला आहे,delay_info,mr,handwritten
+डेक्कन क्वीन किती उशिरा आहे,delay_info,mr,handwritten
+12951 किती उशिराने धावत आहे?,delay_info,mr,handwritten
+१२६२७ किती लेट आहे,delay_info,mr,handwritten
+गाडी 12124 वेळेवर आहे का,delay_info,mr,handwritten
+12301 ला किती उशीर झाला आहे,delay_info,mr,handwritten
+12951 पुणे मध्ये कोणत्या प्लॅटफॉर्मवर येईल?,platform_info,mr,handwritten
+१२६२७ फलाट क्रमांक किती आहे मुंबई ला,platform_info,mr,handwritten
+नवी दिल्ली येथे 12124 कोणत्या फलाटावर येईल,platform_info,mr,handwritten
+प्लॅटफॉर्म नंबर सांगा 12301 सोलापूर,platform_info,mr,handwritten
+22225 नागपूर मध्ये कोणत्या प्लॅटफॉर्मवर येईल?,platform_info,mr,handwritten
+१२९५१ फलाट क्रमांक किती आहे कोल्हापूर ला,platform_info,mr,handwritten
+ठाणे येथे 12009 कोणत्या फलाटावर येईल,platform_info,mr,handwritten
+प्लॅटफॉर्म नंबर सांगा 12801 कल्याण,platform_info,mr,handwritten
+12951 पुणे मध्ये कोणत्या प्लॅटफॉर्मवर येईल?,platform_info,mr,handwritten
+२२२२५ फलाट क्रमांक किती आहे मुंबई ला,platform_info,mr,handwritten
+नवी दिल्ली येथे 12124 कोणत्या फलाटावर येईल,platform_info,mr,handwritten
+प्लॅटफॉर्म नंबर सांगा 12301 सोलापूर,platform_info,mr,handwritten
+22225 नागपूर मध्ये कोणत्या प्लॅटफॉर्मवर येईल?,platform_info,mr,handwritten
+१२३०१ फलाट क्रमांक किती आहे कोल्हापूर ला,platform_info,mr,handwritten
+ठाणे येथे 12009 कोणत्या फलाटावर येईल,platform_info,mr,handwritten
+प्लॅटफॉर्म नंबर सांगा 12801 कल्याण,platform_info,mr,handwritten
+12951 पुणे मध्ये कोणत्या प्लॅटफॉर्मवर येईल?,platform_info,mr,handwritten
+१२१२४ फलाट क्रमांक किती आहे मुंबई ला,platform_info,mr,handwritten
+नवी दिल्ली येथे 12124 कोणत्या फलाटावर येईल,platform_info,mr,handwritten
+प्लॅटफॉर्म नंबर सांगा 12301 सोलापूर,platform_info,mr,handwritten
+22225 नागपूर मध्ये कोणत्या प्लॅटफॉर्मवर येईल?,platform_info,mr,handwritten
+१२६२७ फलाट क्रमांक किती आहे कोल्हापूर ला,platform_info,mr,handwritten
+ठाणे येथे 12009 कोणत्या फलाटावर येईल,platform_info,mr,handwritten
+प्लॅटफॉर्म नंबर सांगा 12801 कल्याण,platform_info,mr,handwritten
+12951 पुणे मध्ये कोणत्या प्लॅटफॉर्मवर येईल?,platform_info,mr,handwritten
+१२९५१ फलाट क्रमांक किती आहे मुंबई ला,platform_info,mr,handwritten
+नवी दिल्ली येथे 12124 कोणत्या फलाटावर येईल,platform_info,mr,handwritten
+प्लॅटफॉर्म नंबर सांगा 12301 सोलापूर,platform_info,mr,handwritten
+22225 नागपूर मध्ये कोणत्या प्लॅटफॉर्मवर येईल?,platform_info,mr,handwritten
+२२२२५ फलाट क्रमांक किती आहे कोल्हापूर ला,platform_info,mr,handwritten
+ठाणे येथे 12009 कोणत्या फलाटावर येईल,platform_info,mr,handwritten
+प्लॅटफॉर्म नंबर सांगा 12801 कल्याण,platform_info,mr,handwritten
+12951 पुणे मध्ये कोणत्या प्लॅटफॉर्मवर येईल?,platform_info,mr,handwritten
+१२३०१ फलाट क्रमांक किती आहे मुंबई ला,platform_info,mr,handwritten
+नवी दिल्ली येथे 12124 कोणत्या फलाटावर येईल,platform_info,mr,handwritten
+प्लॅटफॉर्म नंबर सांगा 12301 सोलापूर,platform_info,mr,handwritten
+22225 नागपूर मध्ये कोणत्या प्लॅटफॉर्मवर येईल?,platform_info,mr,handwritten
+१२१२४ फलाट क्रमांक किती आहे कोल्हापूर ला,platform_info,mr,handwritten
+ठाणे येथे 12009 कोणत्या फलाटावर येईल,platform_info,mr,handwritten
+प्लॅटफॉर्म नंबर सांगा 12801 कल्याण,platform_info,mr,handwritten
+12951 पुणे मध्ये कोणत्या प्लॅटफॉर्मवर येईल?,platform_info,mr,handwritten
+१२६२७ फलाट क्रमांक किती आहे मुंबई ला,platform_info,mr,handwritten
+नवी दिल्ली येथे 12124 कोणत्या फलाटावर येईल,platform_info,mr,handwritten
+प्लॅटफॉर्म नंबर सांगा 12301 सोलापूर,platform_info,mr,handwritten
+पुणे ते सोलापूर गाड्या दाखवा,trains_between,mr,handwritten
+मुंबई पासून नागपूर पर्यंत उद्या कोणती गाडी आहे,trains_between,mr,handwritten
+नवी दिल्ली आणि कोल्हापूर दरम्यानच्या गाड्या सांगा,trains_between,mr,handwritten
+आज सोलापूर ते ठाणे ट्रेन,trains_between,mr,handwritten
+नागपूर ते कल्याण गाड्या दाखवा,trains_between,mr,handwritten
+कोल्हापूर पासून पुणे पर्यंत उद्या कोणती गाडी आहे,trains_between,mr,handwritten
+ठाणे आणि मुंबई दरम्यानच्या गाड्या सांगा,trains_between,mr,handwritten
+आज कल्याण ते नवी दिल्ली ट्रेन,trains_between,mr,handwritten
+पुणे ते सोलापूर गाड्या दाखवा,trains_between,mr,handwritten
+मुंबई पासून नागपूर पर्यंत उद्या कोणती गाडी आहे,trains_between,mr,handwritten
+नवी दिल्ली आणि कोल्हापूर दरम्यानच्या गाड्या सांगा,trains_between,mr,handwritten
+आज सोलापूर ते ठाणे ट्रेन,trains_between,mr,handwritten
+नागपूर ते कल्याण गाड्या दाखवा,trains_between,mr,handwritten
+कोल्हापूर पासून पुणे पर्यंत उद्या कोणती गाडी आहे,trains_between,mr,handwritten
+ठाणे आणि मुंबई दरम्यानच्या गाड्या सांगा,trains_between,mr,handwritten
+आज कल्याण ते नवी दिल्ली ट्रेन,trains_between,mr,handwritten
+पुणे ते सोलापूर गाड्या दाखवा,trains_between,mr,handwritten
+मुंबई पासून नागपूर पर्यंत उद्या कोणती गाडी आहे,trains_between,mr,handwritten
+नवी दिल्ली आणि कोल्हापूर दरम्यानच्या गाड्या सांगा,trains_between,mr,handwritten
+आज सोलापूर ते ठाणे ट्रेन,trains_between,mr,handwritten
+नागपूर ते कल्याण गाड्या दाखवा,trains_between,mr,handwritten
+कोल्हापूर पासून पुणे पर्यंत उद्या कोणती गाडी आहे,trains_between,mr,handwritten
+ठाणे आणि मुंबई दरम्यानच्या गाड्या सांगा,trains_between,mr,handwritten
+आज कल्याण ते नवी दिल्ली ट्रेन,trains_between,mr,handwritten
+पुणे ते सोलापूर गाड्या दाखवा,trains_between,mr,handwritten
+मुंबई पासून नागपूर पर्यंत उद्या कोणती गाडी आहे,trains_between,mr,handwritten
+नवी दिल्ली आणि कोल्हापूर दरम्यानच्या गाड्या सांगा,trains_between,mr,handwritten
+आज सोलापूर ते ठाणे ट्रेन,trains_between,mr,handwritten
+नागपूर ते कल्याण गाड्या दाखवा,trains_between,mr,handwritten
+कोल्हापूर पासून पुणे पर्यंत उद्या कोणती गाडी आहे,trains_between,mr,handwritten
+ठाणे आणि मुंबई दरम्यानच्या गाड्या सांगा,trains_between,mr,handwritten
+आज कल्याण ते नवी दिल्ली ट्रेन,trains_between,mr,handwritten
+पुणे ते सोलापूर गाड्या दाखवा,trains_between,mr,handwritten
+मुंबई पासून नागपूर पर्यंत उद्या कोणती गाडी आहे,trains_between,mr,handwritten
+नवी दिल्ली आणि कोल्हापूर दरम्यानच्या गाड्या सांगा,trains_between,mr,handwritten
+आज सोलापूर ते ठाणे ट्रेन,trains_between,mr,handwritten
+नागपूर ते कल्याण गाड्या दाखवा,trains_between,mr,handwritten
+कोल्हापूर पासून पुणे पर्यंत उद्या कोणती गाडी आहे,trains_between,mr,handwritten
+ठाणे आणि मुंबई दरम्यानच्या गाड्या सांगा,trains_between,mr,handwritten
+आज कल्याण ते नवी दिल्ली ट्रेन,trains_between,mr,handwritten
+पुणे ते सोलापूर गाड्या दाखवा,trains_between,mr,handwritten
+मुंबई पासून नागपूर पर्यंत उद्या कोणती गाडी आहे,trains_between,mr,handwritten
+नवी दिल्ली आणि कोल्हापूर दरम्यानच्या गाड्या सांगा,trains_between,mr,handwritten
+आज सोलापूर ते ठाणे ट्रेन,trains_between,mr,handwritten
+12951 चे वेळापत्रक सांगा,train_schedule,mr,handwritten
+१२६२७ कुठे कुठे थांबते,train_schedule,mr,handwritten
+गाडी 12124 चा पूर्ण मार्ग दाखवा,train_schedule,mr,handwritten
+12301 चे सर्व थांबे सांगा,train_schedule,mr,handwritten
+22225 टाइमटेबल,train_schedule,mr,handwritten
+12263 चे वेळापत्रक सांगा,train_schedule,mr,handwritten
+१२६२७ कुठे कुठे थांबते,train_schedule,mr,handwritten
+गाडी 12801 चा पूर्ण मार्ग दाखवा,train_schedule,mr,handwritten
+12951 चे सर्व थांबे सांगा,train_schedule,mr,handwritten
+12627 टाइमटेबल,train_schedule,mr,handwritten
+12124 चे वेळापत्रक सांगा,train_schedule,mr,handwritten
+१२६२७ कुठे कुठे थांबते,train_schedule,mr,handwritten
+गाडी 22225 चा पूर्ण मार्ग दाखवा,train_schedule,mr,handwritten
+12263 चे सर्व थांबे सांगा,train_schedule,mr,handwritten
+12009 टाइमटेबल,train_schedule,mr,handwritten
+12801 चे वेळापत्रक सांगा,train_schedule,mr,handwritten
+१२६२७ कुठे कुठे थांबते,train_schedule,mr,handwritten
+गाडी 12627 चा पूर्ण मार्ग दाखवा,train_schedule,mr,handwritten
+12124 चे सर्व थांबे सांगा,train_schedule,mr,handwritten
+12301 टाइमटेबल,train_schedule,mr,handwritten
+22225 चे वेळापत्रक सांगा,train_schedule,mr,handwritten
+१२६२७ कुठे कुठे थांबते,train_schedule,mr,handwritten
+गाडी 12009 चा पूर्ण मार्ग दाखवा,train_schedule,mr,handwritten
+12801 चे सर्व थांबे सांगा,train_schedule,mr,handwritten
+12951 टाइमटेबल,train_schedule,mr,handwritten
+12627 चे वेळापत्रक सांगा,train_schedule,mr,handwritten
+१२६२७ कुठे कुठे थांबते,train_schedule,mr,handwritten
+गाडी 12301 चा पूर्ण मार्ग दाखवा,train_schedule,mr,handwritten
+22225 चे सर्व थांबे सांगा,train_schedule,mr,handwritten
+12263 टाइमटेबल,train_schedule,mr,handwritten
+12009 चे वेळापत्रक सांगा,train_schedule,mr,handwritten
+१२६२७ कुठे कुठे थांबते,train_schedule,mr,handwritten
+गाडी 12951 चा पूर्ण मार्ग दाखवा,train_schedule,mr,handwritten
+12627 चे सर्व थांबे सांगा,train_schedule,mr,handwritten
+12124 टाइमटेबल,train_schedule,mr,handwritten
+12301 चे वेळापत्रक सांगा,train_schedule,mr,handwritten
+१२६२७ कुठे कुठे थांबते,train_schedule,mr,handwritten
+गाडी 12263 चा पूर्ण मार्ग दाखवा,train_schedule,mr,handwritten
+12009 चे सर्व थांबे सांगा,train_schedule,mr,handwritten
+12801 टाइमटेबल,train_schedule,mr,handwritten
+12951 चे वेळापत्रक सांगा,train_schedule,mr,handwritten
+१२६२७ कुठे कुठे थांबते,train_schedule,mr,handwritten
+गाडी 12124 चा पूर्ण मार्ग दाखवा,train_schedule,mr,handwritten
+12301 चे सर्व थांबे सांगा,train_schedule,mr,handwritten
+माझा पीएनआर 1234567890 तपासा,pnr_status,mr,handwritten
+पीएनआर स्टेटस सांगा,pnr_status,mr,handwritten
+माझे तिकीट कन्फर्म झाले का,pnr_status,mr,handwritten
+पीएनआर 9876543210 स्थिती,pnr_status,mr,handwritten
+वेटिंग तिकीट कन्फर्म होईल का,pnr_status,mr,handwritten
+माझा पीएनआर 1234567890 तपासा,pnr_status,mr,handwritten
+पीएनआर स्टेटस सांगा,pnr_status,mr,handwritten
+माझे तिकीट कन्फर्म झाले का,pnr_status,mr,handwritten
+पीएनआर 9876543210 स्थिती,pnr_status,mr,handwritten
+वेटिंग तिकीट कन्फर्म होईल का,pnr_status,mr,handwritten
+माझा पीएनआर 1234567890 तपासा,pnr_status,mr,handwritten
+पीएनआर स्टेटस सांगा,pnr_status,mr,handwritten
+माझे तिकीट कन्फर्म झाले का,pnr_status,mr,handwritten
+पीएनआर 9876543210 स्थिती,pnr_status,mr,handwritten
+वेटिंग तिकीट कन्फर्म होईल का,pnr_status,mr,handwritten
+माझा पीएनआर 1234567890 तपासा,pnr_status,mr,handwritten
+पीएनआर स्टेटस सांगा,pnr_status,mr,handwritten
+माझे तिकीट कन्फर्म झाले का,pnr_status,mr,handwritten
+पीएनआर 9876543210 स्थिती,pnr_status,mr,handwritten
+वेटिंग तिकीट कन्फर्म होईल का,pnr_status,mr,handwritten
+माझा पीएनआर 1234567890 तपासा,pnr_status,mr,handwritten
+पीएनआर स्टेटस सांगा,pnr_status,mr,handwritten
+माझे तिकीट कन्फर्म झाले का,pnr_status,mr,handwritten
+पीएनआर 9876543210 स्थिती,pnr_status,mr,handwritten
+वेटिंग तिकीट कन्फर्म होईल का,pnr_status,mr,handwritten
+माझा पीएनआर 1234567890 तपासा,pnr_status,mr,handwritten
+पीएनआर स्टेटस सांगा,pnr_status,mr,handwritten
+माझे तिकीट कन्फर्म झाले का,pnr_status,mr,handwritten
+पीएनआर 9876543210 स्थिती,pnr_status,mr,handwritten
+वेटिंग तिकीट कन्फर्म होईल का,pnr_status,mr,handwritten
+माझा पीएनआर 1234567890 तपासा,pnr_status,mr,handwritten
+पीएनआर स्टेटस सांगा,pnr_status,mr,handwritten
+माझे तिकीट कन्फर्म झाले का,pnr_status,mr,handwritten
+पीएनआर 9876543210 स्थिती,pnr_status,mr,handwritten
+वेटिंग तिकीट कन्फर्म होईल का,pnr_status,mr,handwritten
+माझा पीएनआर 1234567890 तपासा,pnr_status,mr,handwritten
+पीएनआर स्टेटस सांगा,pnr_status,mr,handwritten
+माझे तिकीट कन्फर्म झाले का,pnr_status,mr,handwritten
+पीएनआर 9876543210 स्थिती,pnr_status,mr,handwritten
+वेटिंग तिकीट कन्फर्म होईल का,pnr_status,mr,handwritten
+माझा पीएनआर 1234567890 तपासा,pnr_status,mr,handwritten
+पीएनआर स्टेटस सांगा,pnr_status,mr,handwritten
+माझे तिकीट कन्फर्म झाले का,pnr_status,mr,handwritten
+पीएनआर 9876543210 स्थिती,pnr_status,mr,handwritten
+12951 मध्ये जागा उपलब्ध आहे का?,seat_availability,mr,handwritten
+उद्या 12627 मध्ये सीट आहे का,seat_availability,mr,handwritten
+12124 मध्ये तिकीट मिळेल का,seat_availability,mr,handwritten
+सोलापूर ते ठाणे सीट उपलब्धता,seat_availability,mr,handwritten
+22225 मध्ये जागा उपलब्ध आहे का?,seat_availability,mr,handwritten
+उद्या 12263 मध्ये सीट आहे का,seat_availability,mr,handwritten
+12009 मध्ये तिकीट मिळेल का,seat_availability,mr,handwritten
+कल्याण ते नवी दिल्ली सीट उपलब्धता,seat_availability,mr,handwritten
+12951 मध्ये जागा उपलब्ध आहे का?,seat_availability,mr,handwritten
+उद्या 12627 मध्ये सीट आहे का,seat_availability,mr,handwritten
+12124 मध्ये तिकीट मिळेल का,seat_availability,mr,handwritten
+सोलापूर ते ठाणे सीट उपलब्धता,seat_availability,mr,handwritten
+22225 मध्ये जागा उपलब्ध आहे का?,seat_availability,mr,handwritten
+उद्या 12263 मध्ये सीट आहे का,seat_availability,mr,handwritten
+12009 मध्ये तिकीट मिळेल का,seat_availability,mr,handwritten
+कल्याण ते नवी दिल्ली सीट उपलब्धता,seat_availability,mr,handwritten
+12951 मध्ये जागा उपलब्ध आहे का?,seat_availability,mr,handwritten
+उद्या 12627 मध्ये सीट आहे का,seat_availability,mr,handwritten
+12124 मध्ये तिकीट मिळेल का,seat_availability,mr,handwritten
+सोलापूर ते ठाणे सीट उपलब्धता,seat_availability,mr,handwritten
+22225 मध्ये जागा उपलब्ध आहे का?,seat_availability,mr,handwritten
+उद्या 12263 मध्ये सीट आहे का,seat_availability,mr,handwritten
+12009 मध्ये तिकीट मिळेल का,seat_availability,mr,handwritten
+कल्याण ते नवी दिल्ली सीट उपलब्धता,seat_availability,mr,handwritten
+12951 मध्ये जागा उपलब्ध आहे का?,seat_availability,mr,handwritten
+उद्या 12627 मध्ये सीट आहे का,seat_availability,mr,handwritten
+12124 मध्ये तिकीट मिळेल का,seat_availability,mr,handwritten
+सोलापूर ते ठाणे सीट उपलब्धता,seat_availability,mr,handwritten
+22225 मध्ये जागा उपलब्ध आहे का?,seat_availability,mr,handwritten
+उद्या 12263 मध्ये सीट आहे का,seat_availability,mr,handwritten
+12009 मध्ये तिकीट मिळेल का,seat_availability,mr,handwritten
+कल्याण ते नवी दिल्ली सीट उपलब्धता,seat_availability,mr,handwritten
+12951 मध्ये जागा उपलब्ध आहे का?,seat_availability,mr,handwritten
+उद्या 12627 मध्ये सीट आहे का,seat_availability,mr,handwritten
+12124 मध्ये तिकीट मिळेल का,seat_availability,mr,handwritten
+सोलापूर ते ठाणे सीट उपलब्धता,seat_availability,mr,handwritten
+22225 मध्ये जागा उपलब्ध आहे का?,seat_availability,mr,handwritten
+उद्या 12263 मध्ये सीट आहे का,seat_availability,mr,handwritten
+12009 मध्ये तिकीट मिळेल का,seat_availability,mr,handwritten
+कल्याण ते नवी दिल्ली सीट उपलब्धता,seat_availability,mr,handwritten
+12951 मध्ये जागा उपलब्ध आहे का?,seat_availability,mr,handwritten
+उद्या 12627 मध्ये सीट आहे का,seat_availability,mr,handwritten
+12124 मध्ये तिकीट मिळेल का,seat_availability,mr,handwritten
+सोलापूर ते ठाणे सीट उपलब्धता,seat_availability,mr,handwritten
+आज 12951 रद्द आहे का?,cancellations,mr,handwritten
+१२६२७ कॅन्सल झाली आहे का,cancellations,mr,handwritten
+गाडी 12124 आज धावणार आहे का,cancellations,mr,handwritten
+रद्द झालेल्या गाड्या सांगा,cancellations,mr,handwritten
+22225 रद्द स्थिती,cancellations,mr,handwritten
+आज 12263 रद्द आहे का?,cancellations,mr,handwritten
+१२६२७ कॅन्सल झाली आहे का,cancellations,mr,handwritten
+गाडी 12801 आज धावणार आहे का,cancellations,mr,handwritten
+रद्द झालेल्या गाड्या सांगा,cancellations,mr,handwritten
+12627 रद्द स्थिती,cancellations,mr,handwritten
+आज 12124 रद्द आहे का?,cancellations,mr,handwritten
+१२६२७ कॅन्सल झाली आहे का,cancellations,mr,handwritten
+गाडी 22225 आज धावणार आहे का,cancellations,mr,handwritten
+रद्द झालेल्या गाड्या सांगा,cancellations,mr,handwritten
+12009 रद्द स्थिती,cancellations,mr,handwritten
+आज 12801 रद्द आहे का?,cancellations,mr,handwritten
+१२६२७ कॅन्सल झाली आहे का,cancellations,mr,handwritten
+गाडी 12627 आज धावणार आहे का,cancellations,mr,handwritten
+रद्द झालेल्या गाड्या सांगा,cancellations,mr,handwritten
+12301 रद्द स्थिती,cancellations,mr,handwritten
+आज 22225 रद्द आहे का?,cancellations,mr,handwritten
+१२६२७ कॅन्सल झाली आहे का,cancellations,mr,handwritten
+गाडी 12009 आज धावणार आहे का,cancellations,mr,handwritten
+रद्द झालेल्या गाड्या सांगा,cancellations,mr,handwritten
+12951 रद्द स्थिती,cancellations,mr,handwritten
+आज 12627 रद्द आहे का?,cancellations,mr,handwritten
+१२६२७ कॅन्सल झाली आहे का,cancellations,mr,handwritten
+गाडी 12301 आज धावणार आहे का,cancellations,mr,handwritten
+रद्द झालेल्या गाड्या सांगा,cancellations,mr,handwritten
+12263 रद्द स्थिती,cancellations,mr,handwritten
+आज 12009 रद्द आहे का?,cancellations,mr,handwritten
+१२६२७ कॅन्सल झाली आहे का,cancellations,mr,handwritten
+गाडी 12951 आज धावणार आहे का,cancellations,mr,handwritten
+रद्द झालेल्या गाड्या सांगा,cancellations,mr,handwritten
+12124 रद्द स्थिती,cancellations,mr,handwritten
+आज 12301 रद्द आहे का?,cancellations,mr,handwritten
+१२६२७ कॅन्सल झाली आहे का,cancellations,mr,handwritten
+गाडी 12263 आज धावणार आहे का,cancellations,mr,handwritten
+रद्द झालेल्या गाड्या सांगा,cancellations,mr,handwritten
+12801 रद्द स्थिती,cancellations,mr,handwritten
+आज 12951 रद्द आहे का?,cancellations,mr,handwritten
+१२६२७ कॅन्सल झाली आहे का,cancellations,mr,handwritten
+गाडी 12124 आज धावणार आहे का,cancellations,mr,handwritten
+रद्द झालेल्या गाड्या सांगा,cancellations,mr,handwritten
+मदत करा,help,mr,handwritten
+तुम्ही काय करू शकता,help,mr,handwritten
+रेलमित्र कसे वापरावे,help,mr,handwritten
+मेनू दाखवा,help,mr,handwritten
+माहिती द्या,help,mr,handwritten
+मदत करा,help,mr,handwritten
+तुम्ही काय करू शकता,help,mr,handwritten
+रेलमित्र कसे वापरावे,help,mr,handwritten
+मेनू दाखवा,help,mr,handwritten
+माहिती द्या,help,mr,handwritten
+मदत करा,help,mr,handwritten
+तुम्ही काय करू शकता,help,mr,handwritten
+रेलमित्र कसे वापरावे,help,mr,handwritten
+मेनू दाखवा,help,mr,handwritten
+माहिती द्या,help,mr,handwritten
+मदत करा,help,mr,handwritten
+तुम्ही काय करू शकता,help,mr,handwritten
+रेलमित्र कसे वापरावे,help,mr,handwritten
+मेनू दाखवा,help,mr,handwritten
+माहिती द्या,help,mr,handwritten
+मदत करा,help,mr,handwritten
+तुम्ही काय करू शकता,help,mr,handwritten
+रेलमित्र कसे वापरावे,help,mr,handwritten
+मेनू दाखवा,help,mr,handwritten
+माहिती द्या,help,mr,handwritten
+मदत करा,help,mr,handwritten
+तुम्ही काय करू शकता,help,mr,handwritten
+रेलमित्र कसे वापरावे,help,mr,handwritten
+मेनू दाखवा,help,mr,handwritten
+माहिती द्या,help,mr,handwritten
+मदत करा,help,mr,handwritten
+तुम्ही काय करू शकता,help,mr,handwritten
+रेलमित्र कसे वापरावे,help,mr,handwritten
+मेनू दाखवा,help,mr,handwritten
+माहिती द्या,help,mr,handwritten
+मदत करा,help,mr,handwritten
+तुम्ही काय करू शकता,help,mr,handwritten
+रेलमित्र कसे वापरावे,help,mr,handwritten
+मेनू दाखवा,help,mr,handwritten
+माहिती द्या,help,mr,handwritten
+मदत करा,help,mr,handwritten
+तुम्ही काय करू शकता,help,mr,handwritten
+रेलमित्र कसे वापरावे,help,mr,handwritten
+मेनू दाखवा,help,mr,handwritten
+नमस्कार,greeting,mr,handwritten
+शुभ सकाळ,greeting,mr,handwritten
+हॅलो रेलमित्र,greeting,mr,handwritten
+नमस्ते,greeting,mr,handwritten
+कसे आहात,greeting,mr,handwritten
+नमस्कार,greeting,mr,handwritten
+शुभ सकाळ,greeting,mr,handwritten
+हॅलो रेलमित्र,greeting,mr,handwritten
+नमस्ते,greeting,mr,handwritten
+कसे आहात,greeting,mr,handwritten
+नमस्कार,greeting,mr,handwritten
+शुभ सकाळ,greeting,mr,handwritten
+हॅलो रेलमित्र,greeting,mr,handwritten
+नमस्ते,greeting,mr,handwritten
+कसे आहात,greeting,mr,handwritten
+नमस्कार,greeting,mr,handwritten
+शुभ सकाळ,greeting,mr,handwritten
+हॅलो रेलमित्र,greeting,mr,handwritten
+नमस्ते,greeting,mr,handwritten
+कसे आहात,greeting,mr,handwritten
+नमस्कार,greeting,mr,handwritten
+शुभ सकाळ,greeting,mr,handwritten
+हॅलो रेलमित्र,greeting,mr,handwritten
+नमस्ते,greeting,mr,handwritten
+कसे आहात,greeting,mr,handwritten
+नमस्कार,greeting,mr,handwritten
+शुभ सकाळ,greeting,mr,handwritten
+हॅलो रेलमित्र,greeting,mr,handwritten
+नमस्ते,greeting,mr,handwritten
+कसे आहात,greeting,mr,handwritten
+नमस्कार,greeting,mr,handwritten
+शुभ सकाळ,greeting,mr,handwritten
+हॅलो रेलमित्र,greeting,mr,handwritten
+नमस्ते,greeting,mr,handwritten
+कसे आहात,greeting,mr,handwritten
+नमस्कार,greeting,mr,handwritten
+शुभ सकाळ,greeting,mr,handwritten
+हॅलो रेलमित्र,greeting,mr,handwritten
+नमस्ते,greeting,mr,handwritten
+कसे आहात,greeting,mr,handwritten
+नमस्कार,greeting,mr,handwritten
+शुभ सकाळ,greeting,mr,handwritten
+हॅलो रेलमित्र,greeting,mr,handwritten
+नमस्ते,greeting,mr,handwritten
+धन्यवाद,thanks,mr,handwritten
+खूप आभार,thanks,mr,handwritten
+माहितीबद्दल धन्यवाद,thanks,mr,handwritten
+आभारी आहे,thanks,mr,handwritten
+थँक्स,thanks,mr,handwritten
+धन्यवाद,thanks,mr,handwritten
+खूप आभार,thanks,mr,handwritten
+माहितीबद्दल धन्यवाद,thanks,mr,handwritten
+आभारी आहे,thanks,mr,handwritten
+थँक्स,thanks,mr,handwritten
+धन्यवाद,thanks,mr,handwritten
+खूप आभार,thanks,mr,handwritten
+माहितीबद्दल धन्यवाद,thanks,mr,handwritten
+आभारी आहे,thanks,mr,handwritten
+थँक्स,thanks,mr,handwritten
+धन्यवाद,thanks,mr,handwritten
+खूप आभार,thanks,mr,handwritten
+माहितीबद्दल धन्यवाद,thanks,mr,handwritten
+आभारी आहे,thanks,mr,handwritten
+थँक्स,thanks,mr,handwritten
+धन्यवाद,thanks,mr,handwritten
+खूप आभार,thanks,mr,handwritten
+माहितीबद्दल धन्यवाद,thanks,mr,handwritten
+आभारी आहे,thanks,mr,handwritten
+थँक्स,thanks,mr,handwritten
+धन्यवाद,thanks,mr,handwritten
+खूप आभार,thanks,mr,handwritten
+माहितीबद्दल धन्यवाद,thanks,mr,handwritten
+आभारी आहे,thanks,mr,handwritten
+थँक्स,thanks,mr,handwritten
+धन्यवाद,thanks,mr,handwritten
+खूप आभार,thanks,mr,handwritten
+माहितीबद्दल धन्यवाद,thanks,mr,handwritten
+आभारी आहे,thanks,mr,handwritten
+थँक्स,thanks,mr,handwritten
+धन्यवाद,thanks,mr,handwritten
+खूप आभार,thanks,mr,handwritten
+माहितीबद्दल धन्यवाद,thanks,mr,handwritten
+आभारी आहे,thanks,mr,handwritten
+थँक्स,thanks,mr,handwritten
+धन्यवाद,thanks,mr,handwritten
+खूप आभार,thanks,mr,handwritten
+माहितीबद्दल धन्यवाद,thanks,mr,handwritten
+आभारी आहे,thanks,mr,handwritten
+निरोप,goodbye,mr,handwritten
+बाय,goodbye,mr,handwritten
+पुन्हा भेटू,goodbye,mr,handwritten
+चला बाय,goodbye,mr,handwritten
+धन्यवाद बाय,goodbye,mr,handwritten
+निरोप,goodbye,mr,handwritten
+बाय,goodbye,mr,handwritten
+पुन्हा भेटू,goodbye,mr,handwritten
+चला बाय,goodbye,mr,handwritten
+धन्यवाद बाय,goodbye,mr,handwritten
+निरोप,goodbye,mr,handwritten
+बाय,goodbye,mr,handwritten
+पुन्हा भेटू,goodbye,mr,handwritten
+चला बाय,goodbye,mr,handwritten
+धन्यवाद बाय,goodbye,mr,handwritten
+निरोप,goodbye,mr,handwritten
+बाय,goodbye,mr,handwritten
+पुन्हा भेटू,goodbye,mr,handwritten
+चला बाय,goodbye,mr,handwritten
+धन्यवाद बाय,goodbye,mr,handwritten
+निरोप,goodbye,mr,handwritten
+बाय,goodbye,mr,handwritten
+पुन्हा भेटू,goodbye,mr,handwritten
+चला बाय,goodbye,mr,handwritten
+धन्यवाद बाय,goodbye,mr,handwritten
+निरोप,goodbye,mr,handwritten
+बाय,goodbye,mr,handwritten
+पुन्हा भेटू,goodbye,mr,handwritten
+चला बाय,goodbye,mr,handwritten
+धन्यवाद बाय,goodbye,mr,handwritten
+निरोप,goodbye,mr,handwritten
+बाय,goodbye,mr,handwritten
+पुन्हा भेटू,goodbye,mr,handwritten
+चला बाय,goodbye,mr,handwritten
+धन्यवाद बाय,goodbye,mr,handwritten
+निरोप,goodbye,mr,handwritten
+बाय,goodbye,mr,handwritten
+पुन्हा भेटू,goodbye,mr,handwritten
+चला बाय,goodbye,mr,handwritten
+धन्यवाद बाय,goodbye,mr,handwritten
+निरोप,goodbye,mr,handwritten
+बाय,goodbye,mr,handwritten
+पुन्हा भेटू,goodbye,mr,handwritten
+चला बाय,goodbye,mr,handwritten
+आज हवामान कसे आहे,out_of_scope,mr,handwritten
+क्रिकेट सामना कोणी जिंकला,out_of_scope,mr,handwritten
+एक विनोद सांगा,out_of_scope,mr,handwritten
+आज सोन्याचा भाव काय आहे,out_of_scope,mr,handwritten
+पुणे ते मुंबई बस,out_of_scope,mr,handwritten
+आज हवामान कसे आहे,out_of_scope,mr,handwritten
+क्रिकेट सामना कोणी जिंकला,out_of_scope,mr,handwritten
+एक विनोद सांगा,out_of_scope,mr,handwritten
+आज सोन्याचा भाव काय आहे,out_of_scope,mr,handwritten
+पुणे ते मुंबई बस,out_of_scope,mr,handwritten
+आज हवामान कसे आहे,out_of_scope,mr,handwritten
+क्रिकेट सामना कोणी जिंकला,out_of_scope,mr,handwritten
+एक विनोद सांगा,out_of_scope,mr,handwritten
+आज सोन्याचा भाव काय आहे,out_of_scope,mr,handwritten
+पुणे ते मुंबई बस,out_of_scope,mr,handwritten
+आज हवामान कसे आहे,out_of_scope,mr,handwritten
+क्रिकेट सामना कोणी जिंकला,out_of_scope,mr,handwritten
+एक विनोद सांगा,out_of_scope,mr,handwritten
+आज सोन्याचा भाव काय आहे,out_of_scope,mr,handwritten
+पुणे ते मुंबई बस,out_of_scope,mr,handwritten
+आज हवामान कसे आहे,out_of_scope,mr,handwritten
+क्रिकेट सामना कोणी जिंकला,out_of_scope,mr,handwritten
+एक विनोद सांगा,out_of_scope,mr,handwritten
+आज सोन्याचा भाव काय आहे,out_of_scope,mr,handwritten
+पुणे ते मुंबई बस,out_of_scope,mr,handwritten
+आज हवामान कसे आहे,out_of_scope,mr,handwritten
+क्रिकेट सामना कोणी जिंकला,out_of_scope,mr,handwritten
+एक विनोद सांगा,out_of_scope,mr,handwritten
+आज सोन्याचा भाव काय आहे,out_of_scope,mr,handwritten
+पुणे ते मुंबई बस,out_of_scope,mr,handwritten
+आज हवामान कसे आहे,out_of_scope,mr,handwritten
+क्रिकेट सामना कोणी जिंकला,out_of_scope,mr,handwritten
+एक विनोद सांगा,out_of_scope,mr,handwritten
+आज सोन्याचा भाव काय आहे,out_of_scope,mr,handwritten
+पुणे ते मुंबई बस,out_of_scope,mr,handwritten
+आज हवामान कसे आहे,out_of_scope,mr,handwritten
+क्रिकेट सामना कोणी जिंकला,out_of_scope,mr,handwritten
+एक विनोद सांगा,out_of_scope,mr,handwritten
+आज सोन्याचा भाव काय आहे,out_of_scope,mr,handwritten
+पुणे ते मुंबई बस,out_of_scope,mr,handwritten
+आज हवामान कसे आहे,out_of_scope,mr,handwritten
+क्रिकेट सामना कोणी जिंकला,out_of_scope,mr,handwritten
+एक विनोद सांगा,out_of_scope,mr,handwritten
+आज सोन्याचा भाव काय आहे,out_of_scope,mr,handwritten
+12951 kuthe ahe ata,live_status,mr-Latn,handwritten
+12627 kothe aahe,live_status,mr-Latn,handwritten
+gadi 12124 kuthe pohochli ahe,live_status,mr-Latn,handwritten
+12301 live status sanga,live_status,mr-Latn,handwritten
+train 22225 kuthe ahe,live_status,mr-Latn,handwritten
+12263 kiti lavkar yete,live_status,mr-Latn,handwritten
+12009 kuthe ahe ata,live_status,mr-Latn,handwritten
+12801 kothe aahe,live_status,mr-Latn,handwritten
+gadi 12951 kuthe pohochli ahe,live_status,mr-Latn,handwritten
+12627 live status sanga,live_status,mr-Latn,handwritten
+train 12124 kuthe ahe,live_status,mr-Latn,handwritten
+12301 kiti lavkar yete,live_status,mr-Latn,handwritten
+22225 kuthe ahe ata,live_status,mr-Latn,handwritten
+12263 kothe aahe,live_status,mr-Latn,handwritten
+gadi 12009 kuthe pohochli ahe,live_status,mr-Latn,handwritten
+12801 live status sanga,live_status,mr-Latn,handwritten
+train 12951 kuthe ahe,live_status,mr-Latn,handwritten
+12627 kiti lavkar yete,live_status,mr-Latn,handwritten
+12124 kuthe ahe ata,live_status,mr-Latn,handwritten
+12301 kothe aahe,live_status,mr-Latn,handwritten
+gadi 22225 kuthe pohochli ahe,live_status,mr-Latn,handwritten
+12263 live status sanga,live_status,mr-Latn,handwritten
+train 12009 kuthe ahe,live_status,mr-Latn,handwritten
+12801 kiti lavkar yete,live_status,mr-Latn,handwritten
+12951 kuthe ahe ata,live_status,mr-Latn,handwritten
+12627 kothe aahe,live_status,mr-Latn,handwritten
+gadi 12124 kuthe pohochli ahe,live_status,mr-Latn,handwritten
+12301 live status sanga,live_status,mr-Latn,handwritten
+train 22225 kuthe ahe,live_status,mr-Latn,handwritten
+12263 kiti lavkar yete,live_status,mr-Latn,handwritten
+12009 kuthe ahe ata,live_status,mr-Latn,handwritten
+12801 kothe aahe,live_status,mr-Latn,handwritten
+gadi 12951 kuthe pohochli ahe,live_status,mr-Latn,handwritten
+12627 live status sanga,live_status,mr-Latn,handwritten
+train 12124 kuthe ahe,live_status,mr-Latn,handwritten
+12301 kiti lavkar yete,live_status,mr-Latn,handwritten
+22225 kuthe ahe ata,live_status,mr-Latn,handwritten
+12263 kothe aahe,live_status,mr-Latn,handwritten
+gadi 12009 kuthe pohochli ahe,live_status,mr-Latn,handwritten
+12801 live status sanga,live_status,mr-Latn,handwritten
+train 12951 kuthe ahe,live_status,mr-Latn,handwritten
+12627 kiti lavkar yete,live_status,mr-Latn,handwritten
+12124 kuthe ahe ata,live_status,mr-Latn,handwritten
+12301 kothe aahe,live_status,mr-Latn,handwritten
+12951 pune la kadhi pohochel,arrival_time,mr-Latn,handwritten
+12627 delhi la kiti vajta yeil,arrival_time,mr-Latn,handwritten
+gadi 12124 mumbai kadhi pochel,arrival_time,mr-Latn,handwritten
+surat var 12301 kadhi pohochlnar,arrival_time,mr-Latn,handwritten
+arrival time 22225 bhopal,arrival_time,mr-Latn,handwritten
+12263 jaipur la kadhi pohochel,arrival_time,mr-Latn,handwritten
+12009 nagpur la kiti vajta yeil,arrival_time,mr-Latn,handwritten
+gadi 12801 kanpur kadhi pochel,arrival_time,mr-Latn,handwritten
+pune var 12951 kadhi pohochlnar,arrival_time,mr-Latn,handwritten
+arrival time 12627 delhi,arrival_time,mr-Latn,handwritten
+12124 mumbai la kadhi pohochel,arrival_time,mr-Latn,handwritten
+12301 surat la kiti vajta yeil,arrival_time,mr-Latn,handwritten
+gadi 22225 bhopal kadhi pochel,arrival_time,mr-Latn,handwritten
+jaipur var 12263 kadhi pohochlnar,arrival_time,mr-Latn,handwritten
+arrival time 12009 nagpur,arrival_time,mr-Latn,handwritten
+12801 kanpur la kadhi pohochel,arrival_time,mr-Latn,handwritten
+12951 pune la kiti vajta yeil,arrival_time,mr-Latn,handwritten
+gadi 12627 delhi kadhi pochel,arrival_time,mr-Latn,handwritten
+mumbai var 12124 kadhi pohochlnar,arrival_time,mr-Latn,handwritten
+arrival time 12301 surat,arrival_time,mr-Latn,handwritten
+22225 bhopal la kadhi pohochel,arrival_time,mr-Latn,handwritten
+12263 jaipur la kiti vajta yeil,arrival_time,mr-Latn,handwritten
+gadi 12009 nagpur kadhi pochel,arrival_time,mr-Latn,handwritten
+kanpur var 12801 kadhi pohochlnar,arrival_time,mr-Latn,handwritten
+arrival time 12951 pune,arrival_time,mr-Latn,handwritten
+12627 delhi la kadhi pohochel,arrival_time,mr-Latn,handwritten
+12124 mumbai la kiti vajta yeil,arrival_time,mr-Latn,handwritten
+gadi 12301 surat kadhi pochel,arrival_time,mr-Latn,handwritten
+bhopal var 22225 kadhi pohochlnar,arrival_time,mr-Latn,handwritten
+arrival time 12263 jaipur,arrival_time,mr-Latn,handwritten
+12009 nagpur la kadhi pohochel,arrival_time,mr-Latn,handwritten
+12801 kanpur la kiti vajta yeil,arrival_time,mr-Latn,handwritten
+gadi 12951 pune kadhi pochel,arrival_time,mr-Latn,handwritten
+delhi var 12627 kadhi pohochlnar,arrival_time,mr-Latn,handwritten
+arrival time 12124 mumbai,arrival_time,mr-Latn,handwritten
+12301 surat la kadhi pohochel,arrival_time,mr-Latn,handwritten
+22225 bhopal la kiti vajta yeil,arrival_time,mr-Latn,handwritten
+gadi 12263 jaipur kadhi pochel,arrival_time,mr-Latn,handwritten
+nagpur var 12009 kadhi pohochlnar,arrival_time,mr-Latn,handwritten
+arrival time 12801 kanpur,arrival_time,mr-Latn,handwritten
+12951 pune la kadhi pohochel,arrival_time,mr-Latn,handwritten
+12627 delhi la kiti vajta yeil,arrival_time,mr-Latn,handwritten
+gadi 12124 mumbai kadhi pochel,arrival_time,mr-Latn,handwritten
+surat var 12301 kadhi pohochlnar,arrival_time,mr-Latn,handwritten
+12951 pune pasun kadhi sutel,departure_time,mr-Latn,handwritten
+12627 delhi varun kadhi nighel,departure_time,mr-Latn,handwritten
+gadi 12124 mumbai kadhi sutte,departure_time,mr-Latn,handwritten
+surat pasun 12301 nighnyachi vel,departure_time,mr-Latn,handwritten
+departure 22225 bhopal,departure_time,mr-Latn,handwritten
+12263 jaipur pasun kadhi sutel,departure_time,mr-Latn,handwritten
+12009 nagpur varun kadhi nighel,departure_time,mr-Latn,handwritten
+gadi 12801 kanpur kadhi sutte,departure_time,mr-Latn,handwritten
+pune pasun 12951 nighnyachi vel,departure_time,mr-Latn,handwritten
+departure 12627 delhi,departure_time,mr-Latn,handwritten
+12124 mumbai pasun kadhi sutel,departure_time,mr-Latn,handwritten
+12301 surat varun kadhi nighel,departure_time,mr-Latn,handwritten
+gadi 22225 bhopal kadhi sutte,departure_time,mr-Latn,handwritten
+jaipur pasun 12263 nighnyachi vel,departure_time,mr-Latn,handwritten
+departure 12009 nagpur,departure_time,mr-Latn,handwritten
+12801 kanpur pasun kadhi sutel,departure_time,mr-Latn,handwritten
+12951 pune varun kadhi nighel,departure_time,mr-Latn,handwritten
+gadi 12627 delhi kadhi sutte,departure_time,mr-Latn,handwritten
+mumbai pasun 12124 nighnyachi vel,departure_time,mr-Latn,handwritten
+departure 12301 surat,departure_time,mr-Latn,handwritten
+22225 bhopal pasun kadhi sutel,departure_time,mr-Latn,handwritten
+12263 jaipur varun kadhi nighel,departure_time,mr-Latn,handwritten
+gadi 12009 nagpur kadhi sutte,departure_time,mr-Latn,handwritten
+kanpur pasun 12801 nighnyachi vel,departure_time,mr-Latn,handwritten
+departure 12951 pune,departure_time,mr-Latn,handwritten
+12627 delhi pasun kadhi sutel,departure_time,mr-Latn,handwritten
+12124 mumbai varun kadhi nighel,departure_time,mr-Latn,handwritten
+gadi 12301 surat kadhi sutte,departure_time,mr-Latn,handwritten
+bhopal pasun 22225 nighnyachi vel,departure_time,mr-Latn,handwritten
+departure 12263 jaipur,departure_time,mr-Latn,handwritten
+12009 nagpur pasun kadhi sutel,departure_time,mr-Latn,handwritten
+12801 kanpur varun kadhi nighel,departure_time,mr-Latn,handwritten
+gadi 12951 pune kadhi sutte,departure_time,mr-Latn,handwritten
+delhi pasun 12627 nighnyachi vel,departure_time,mr-Latn,handwritten
+departure 12124 mumbai,departure_time,mr-Latn,handwritten
+12301 surat pasun kadhi sutel,departure_time,mr-Latn,handwritten
+22225 bhopal varun kadhi nighel,departure_time,mr-Latn,handwritten
+gadi 12263 jaipur kadhi sutte,departure_time,mr-Latn,handwritten
+nagpur pasun 12009 nighnyachi vel,departure_time,mr-Latn,handwritten
+departure 12801 kanpur,departure_time,mr-Latn,handwritten
+12951 pune pasun kadhi sutel,departure_time,mr-Latn,handwritten
+12627 delhi varun kadhi nighel,departure_time,mr-Latn,handwritten
+gadi 12124 mumbai kadhi sutte,departure_time,mr-Latn,handwritten
+surat pasun 12301 nighnyachi vel,departure_time,mr-Latn,handwritten
+12951 kiti ushir ahe,delay_info,mr-Latn,handwritten
+12627 kiti ushira aahe,delay_info,mr-Latn,handwritten
+gadi 12124 velevar ahe ka,delay_info,mr-Latn,handwritten
+deccan queen kiti ushir ahe,delay_info,mr-Latn,handwritten
+22225 late ahe ka,delay_info,mr-Latn,handwritten
+12263 kiti ushir ahe,delay_info,mr-Latn,handwritten
+12009 kiti ushira aahe,delay_info,mr-Latn,handwritten
+gadi 12801 velevar ahe ka,delay_info,mr-Latn,handwritten
+deccan queen kiti ushir ahe,delay_info,mr-Latn,handwritten
+12627 late ahe ka,delay_info,mr-Latn,handwritten
+12124 kiti ushir ahe,delay_info,mr-Latn,handwritten
+12301 kiti ushira aahe,delay_info,mr-Latn,handwritten
+gadi 22225 velevar ahe ka,delay_info,mr-Latn,handwritten
+deccan queen kiti ushir ahe,delay_info,mr-Latn,handwritten
+12009 late ahe ka,delay_info,mr-Latn,handwritten
+12801 kiti ushir ahe,delay_info,mr-Latn,handwritten
+12951 kiti ushira aahe,delay_info,mr-Latn,handwritten
+gadi 12627 velevar ahe ka,delay_info,mr-Latn,handwritten
+deccan queen kiti ushir ahe,delay_info,mr-Latn,handwritten
+12301 late ahe ka,delay_info,mr-Latn,handwritten
+22225 kiti ushir ahe,delay_info,mr-Latn,handwritten
+12263 kiti ushira aahe,delay_info,mr-Latn,handwritten
+gadi 12009 velevar ahe ka,delay_info,mr-Latn,handwritten
+deccan queen kiti ushir ahe,delay_info,mr-Latn,handwritten
+12951 late ahe ka,delay_info,mr-Latn,handwritten
+12627 kiti ushir ahe,delay_info,mr-Latn,handwritten
+12124 kiti ushira aahe,delay_info,mr-Latn,handwritten
+gadi 12301 velevar ahe ka,delay_info,mr-Latn,handwritten
+deccan queen kiti ushir ahe,delay_info,mr-Latn,handwritten
+12263 late ahe ka,delay_info,mr-Latn,handwritten
+12009 kiti ushir ahe,delay_info,mr-Latn,handwritten
+12801 kiti ushira aahe,delay_info,mr-Latn,handwritten
+gadi 12951 velevar ahe ka,delay_info,mr-Latn,handwritten
+deccan queen kiti ushir ahe,delay_info,mr-Latn,handwritten
+12124 late ahe ka,delay_info,mr-Latn,handwritten
+12301 kiti ushir ahe,delay_info,mr-Latn,handwritten
+22225 kiti ushira aahe,delay_info,mr-Latn,handwritten
+gadi 12263 velevar ahe ka,delay_info,mr-Latn,handwritten
+deccan queen kiti ushir ahe,delay_info,mr-Latn,handwritten
+12801 late ahe ka,delay_info,mr-Latn,handwritten
+12951 kiti ushir ahe,delay_info,mr-Latn,handwritten
+12627 kiti ushira aahe,delay_info,mr-Latn,handwritten
+gadi 12124 velevar ahe ka,delay_info,mr-Latn,handwritten
+deccan queen kiti ushir ahe,delay_info,mr-Latn,handwritten
+12951 pune la kontya platform var yeil,platform_info,mr-Latn,handwritten
+12627 kuthlya falat var yeil delhi,platform_info,mr-Latn,handwritten
+mumbai la 12124 platform number sanga,platform_info,mr-Latn,handwritten
+konta platform ahe 12301 sathi,platform_info,mr-Latn,handwritten
+22225 bhopal la kontya platform var yeil,platform_info,mr-Latn,handwritten
+12263 kuthlya falat var yeil jaipur,platform_info,mr-Latn,handwritten
+nagpur la 12009 platform number sanga,platform_info,mr-Latn,handwritten
+konta platform ahe 12801 sathi,platform_info,mr-Latn,handwritten
+12951 pune la kontya platform var yeil,platform_info,mr-Latn,handwritten
+12627 kuthlya falat var yeil delhi,platform_info,mr-Latn,handwritten
+mumbai la 12124 platform number sanga,platform_info,mr-Latn,handwritten
+konta platform ahe 12301 sathi,platform_info,mr-Latn,handwritten
+22225 bhopal la kontya platform var yeil,platform_info,mr-Latn,handwritten
+12263 kuthlya falat var yeil jaipur,platform_info,mr-Latn,handwritten
+nagpur la 12009 platform number sanga,platform_info,mr-Latn,handwritten
+konta platform ahe 12801 sathi,platform_info,mr-Latn,handwritten
+12951 pune la kontya platform var yeil,platform_info,mr-Latn,handwritten
+12627 kuthlya falat var yeil delhi,platform_info,mr-Latn,handwritten
+mumbai la 12124 platform number sanga,platform_info,mr-Latn,handwritten
+konta platform ahe 12301 sathi,platform_info,mr-Latn,handwritten
+22225 bhopal la kontya platform var yeil,platform_info,mr-Latn,handwritten
+12263 kuthlya falat var yeil jaipur,platform_info,mr-Latn,handwritten
+nagpur la 12009 platform number sanga,platform_info,mr-Latn,handwritten
+konta platform ahe 12801 sathi,platform_info,mr-Latn,handwritten
+12951 pune la kontya platform var yeil,platform_info,mr-Latn,handwritten
+12627 kuthlya falat var yeil delhi,platform_info,mr-Latn,handwritten
+mumbai la 12124 platform number sanga,platform_info,mr-Latn,handwritten
+konta platform ahe 12301 sathi,platform_info,mr-Latn,handwritten
+22225 bhopal la kontya platform var yeil,platform_info,mr-Latn,handwritten
+12263 kuthlya falat var yeil jaipur,platform_info,mr-Latn,handwritten
+nagpur la 12009 platform number sanga,platform_info,mr-Latn,handwritten
+konta platform ahe 12801 sathi,platform_info,mr-Latn,handwritten
+12951 pune la kontya platform var yeil,platform_info,mr-Latn,handwritten
+12627 kuthlya falat var yeil delhi,platform_info,mr-Latn,handwritten
+mumbai la 12124 platform number sanga,platform_info,mr-Latn,handwritten
+konta platform ahe 12301 sathi,platform_info,mr-Latn,handwritten
+22225 bhopal la kontya platform var yeil,platform_info,mr-Latn,handwritten
+12263 kuthlya falat var yeil jaipur,platform_info,mr-Latn,handwritten
+nagpur la 12009 platform number sanga,platform_info,mr-Latn,handwritten
+konta platform ahe 12801 sathi,platform_info,mr-Latn,handwritten
+12951 pune la kontya platform var yeil,platform_info,mr-Latn,handwritten
+12627 kuthlya falat var yeil delhi,platform_info,mr-Latn,handwritten
+mumbai la 12124 platform number sanga,platform_info,mr-Latn,handwritten
+konta platform ahe 12301 sathi,platform_info,mr-Latn,handwritten
+pune pasun surat paryant trains sanga,trains_between,mr-Latn,handwritten
+delhi te bhopal udya konti gadi ahe,trains_between,mr-Latn,handwritten
+mumbai ani jaipur madhlya gadya dakhva,trains_between,mr-Latn,handwritten
+aaj surat te nagpur train,trains_between,mr-Latn,handwritten
+bhopal pasun kanpur paryant trains sanga,trains_between,mr-Latn,handwritten
+jaipur te pune udya konti gadi ahe,trains_between,mr-Latn,handwritten
+nagpur ani delhi madhlya gadya dakhva,trains_between,mr-Latn,handwritten
+aaj kanpur te mumbai train,trains_between,mr-Latn,handwritten
+pune pasun surat paryant trains sanga,trains_between,mr-Latn,handwritten
+delhi te bhopal udya konti gadi ahe,trains_between,mr-Latn,handwritten
+mumbai ani jaipur madhlya gadya dakhva,trains_between,mr-Latn,handwritten
+aaj surat te nagpur train,trains_between,mr-Latn,handwritten
+bhopal pasun kanpur paryant trains sanga,trains_between,mr-Latn,handwritten
+jaipur te pune udya konti gadi ahe,trains_between,mr-Latn,handwritten
+nagpur ani delhi madhlya gadya dakhva,trains_between,mr-Latn,handwritten
+aaj kanpur te mumbai train,trains_between,mr-Latn,handwritten
+pune pasun surat paryant trains sanga,trains_between,mr-Latn,handwritten
+delhi te bhopal udya konti gadi ahe,trains_between,mr-Latn,handwritten
+mumbai ani jaipur madhlya gadya dakhva,trains_between,mr-Latn,handwritten
+aaj surat te nagpur train,trains_between,mr-Latn,handwritten
+bhopal pasun kanpur paryant trains sanga,trains_between,mr-Latn,handwritten
+jaipur te pune udya konti gadi ahe,trains_between,mr-Latn,handwritten
+nagpur ani delhi madhlya gadya dakhva,trains_between,mr-Latn,handwritten
+aaj kanpur te mumbai train,trains_between,mr-Latn,handwritten
+pune pasun surat paryant trains sanga,trains_between,mr-Latn,handwritten
+delhi te bhopal udya konti gadi ahe,trains_between,mr-Latn,handwritten
+mumbai ani jaipur madhlya gadya dakhva,trains_between,mr-Latn,handwritten
+aaj surat te nagpur train,trains_between,mr-Latn,handwritten
+bhopal pasun kanpur paryant trains sanga,trains_between,mr-Latn,handwritten
+jaipur te pune udya konti gadi ahe,trains_between,mr-Latn,handwritten
+nagpur ani delhi madhlya gadya dakhva,trains_between,mr-Latn,handwritten
+aaj kanpur te mumbai train,trains_between,mr-Latn,handwritten
+pune pasun surat paryant trains sanga,trains_between,mr-Latn,handwritten
+delhi te bhopal udya konti gadi ahe,trains_between,mr-Latn,handwritten
+mumbai ani jaipur madhlya gadya dakhva,trains_between,mr-Latn,handwritten
+aaj surat te nagpur train,trains_between,mr-Latn,handwritten
+bhopal pasun kanpur paryant trains sanga,trains_between,mr-Latn,handwritten
+jaipur te pune udya konti gadi ahe,trains_between,mr-Latn,handwritten
+nagpur ani delhi madhlya gadya dakhva,trains_between,mr-Latn,handwritten
+aaj kanpur te mumbai train,trains_between,mr-Latn,handwritten
+pune pasun surat paryant trains sanga,trains_between,mr-Latn,handwritten
+delhi te bhopal udya konti gadi ahe,trains_between,mr-Latn,handwritten
+mumbai ani jaipur madhlya gadya dakhva,trains_between,mr-Latn,handwritten
+aaj surat te nagpur train,trains_between,mr-Latn,handwritten
+12951 che velapatrak sanga,train_schedule,mr-Latn,handwritten
+12627 kuthe kuthe thambte,train_schedule,mr-Latn,handwritten
+gadi 12124 cha route sanga,train_schedule,mr-Latn,handwritten
+12301 che thambanyache thikan,train_schedule,mr-Latn,handwritten
+schedule 22225,train_schedule,mr-Latn,handwritten
+12263 che velapatrak sanga,train_schedule,mr-Latn,handwritten
+12009 kuthe kuthe thambte,train_schedule,mr-Latn,handwritten
+gadi 12801 cha route sanga,train_schedule,mr-Latn,handwritten
+12951 che thambanyache thikan,train_schedule,mr-Latn,handwritten
+schedule 12627,train_schedule,mr-Latn,handwritten
+12124 che velapatrak sanga,train_schedule,mr-Latn,handwritten
+12301 kuthe kuthe thambte,train_schedule,mr-Latn,handwritten
+gadi 22225 cha route sanga,train_schedule,mr-Latn,handwritten
+12263 che thambanyache thikan,train_schedule,mr-Latn,handwritten
+schedule 12009,train_schedule,mr-Latn,handwritten
+12801 che velapatrak sanga,train_schedule,mr-Latn,handwritten
+12951 kuthe kuthe thambte,train_schedule,mr-Latn,handwritten
+gadi 12627 cha route sanga,train_schedule,mr-Latn,handwritten
+12124 che thambanyache thikan,train_schedule,mr-Latn,handwritten
+schedule 12301,train_schedule,mr-Latn,handwritten
+22225 che velapatrak sanga,train_schedule,mr-Latn,handwritten
+12263 kuthe kuthe thambte,train_schedule,mr-Latn,handwritten
+gadi 12009 cha route sanga,train_schedule,mr-Latn,handwritten
+12801 che thambanyache thikan,train_schedule,mr-Latn,handwritten
+schedule 12951,train_schedule,mr-Latn,handwritten
+12627 che velapatrak sanga,train_schedule,mr-Latn,handwritten
+12124 kuthe kuthe thambte,train_schedule,mr-Latn,handwritten
+gadi 12301 cha route sanga,train_schedule,mr-Latn,handwritten
+22225 che thambanyache thikan,train_schedule,mr-Latn,handwritten
+schedule 12263,train_schedule,mr-Latn,handwritten
+12009 che velapatrak sanga,train_schedule,mr-Latn,handwritten
+12801 kuthe kuthe thambte,train_schedule,mr-Latn,handwritten
+gadi 12951 cha route sanga,train_schedule,mr-Latn,handwritten
+12627 che thambanyache thikan,train_schedule,mr-Latn,handwritten
+schedule 12124,train_schedule,mr-Latn,handwritten
+12301 che velapatrak sanga,train_schedule,mr-Latn,handwritten
+22225 kuthe kuthe thambte,train_schedule,mr-Latn,handwritten
+gadi 12263 cha route sanga,train_schedule,mr-Latn,handwritten
+12009 che thambanyache thikan,train_schedule,mr-Latn,handwritten
+schedule 12801,train_schedule,mr-Latn,handwritten
+12951 che velapatrak sanga,train_schedule,mr-Latn,handwritten
+12627 kuthe kuthe thambte,train_schedule,mr-Latn,handwritten
+gadi 12124 cha route sanga,train_schedule,mr-Latn,handwritten
+12301 che thambanyache thikan,train_schedule,mr-Latn,handwritten
+maza pnr 1234567890 check kara,pnr_status,mr-Latn,handwritten
+pnr status sanga,pnr_status,mr-Latn,handwritten
+maza ticket confirm jhala ka,pnr_status,mr-Latn,handwritten
+pnr 9876543210 sthiti,pnr_status,mr-Latn,handwritten
+waiting ticket confirm hoil ka,pnr_status,mr-Latn,handwritten
+maza pnr 1234567890 check kara,pnr_status,mr-Latn,handwritten
+pnr status sanga,pnr_status,mr-Latn,handwritten
+maza ticket confirm jhala ka,pnr_status,mr-Latn,handwritten
+pnr 9876543210 sthiti,pnr_status,mr-Latn,handwritten
+waiting ticket confirm hoil ka,pnr_status,mr-Latn,handwritten
+maza pnr 1234567890 check kara,pnr_status,mr-Latn,handwritten
+pnr status sanga,pnr_status,mr-Latn,handwritten
+maza ticket confirm jhala ka,pnr_status,mr-Latn,handwritten
+pnr 9876543210 sthiti,pnr_status,mr-Latn,handwritten
+waiting ticket confirm hoil ka,pnr_status,mr-Latn,handwritten
+maza pnr 1234567890 check kara,pnr_status,mr-Latn,handwritten
+pnr status sanga,pnr_status,mr-Latn,handwritten
+maza ticket confirm jhala ka,pnr_status,mr-Latn,handwritten
+pnr 9876543210 sthiti,pnr_status,mr-Latn,handwritten
+waiting ticket confirm hoil ka,pnr_status,mr-Latn,handwritten
+maza pnr 1234567890 check kara,pnr_status,mr-Latn,handwritten
+pnr status sanga,pnr_status,mr-Latn,handwritten
+maza ticket confirm jhala ka,pnr_status,mr-Latn,handwritten
+pnr 9876543210 sthiti,pnr_status,mr-Latn,handwritten
+waiting ticket confirm hoil ka,pnr_status,mr-Latn,handwritten
+maza pnr 1234567890 check kara,pnr_status,mr-Latn,handwritten
+pnr status sanga,pnr_status,mr-Latn,handwritten
+maza ticket confirm jhala ka,pnr_status,mr-Latn,handwritten
+pnr 9876543210 sthiti,pnr_status,mr-Latn,handwritten
+waiting ticket confirm hoil ka,pnr_status,mr-Latn,handwritten
+maza pnr 1234567890 check kara,pnr_status,mr-Latn,handwritten
+pnr status sanga,pnr_status,mr-Latn,handwritten
+maza ticket confirm jhala ka,pnr_status,mr-Latn,handwritten
+pnr 9876543210 sthiti,pnr_status,mr-Latn,handwritten
+waiting ticket confirm hoil ka,pnr_status,mr-Latn,handwritten
+maza pnr 1234567890 check kara,pnr_status,mr-Latn,handwritten
+pnr status sanga,pnr_status,mr-Latn,handwritten
+maza ticket confirm jhala ka,pnr_status,mr-Latn,handwritten
+pnr 9876543210 sthiti,pnr_status,mr-Latn,handwritten
+waiting ticket confirm hoil ka,pnr_status,mr-Latn,handwritten
+maza pnr 1234567890 check kara,pnr_status,mr-Latn,handwritten
+pnr status sanga,pnr_status,mr-Latn,handwritten
+maza ticket confirm jhala ka,pnr_status,mr-Latn,handwritten
+pnr 9876543210 sthiti,pnr_status,mr-Latn,handwritten
+12951 madhe jaga ahe ka,seat_availability,mr-Latn,handwritten
+udya 12627 madhe seat uplabdha ahe ka,seat_availability,mr-Latn,handwritten
+12124 madhe ticket milel ka,seat_availability,mr-Latn,handwritten
+surat te nagpur seat availability,seat_availability,mr-Latn,handwritten
+22225 madhe jaga ahe ka,seat_availability,mr-Latn,handwritten
+udya 12263 madhe seat uplabdha ahe ka,seat_availability,mr-Latn,handwritten
+12009 madhe ticket milel ka,seat_availability,mr-Latn,handwritten
+kanpur te mumbai seat availability,seat_availability,mr-Latn,handwritten
+12951 madhe jaga ahe ka,seat_availability,mr-Latn,handwritten
+udya 12627 madhe seat uplabdha ahe ka,seat_availability,mr-Latn,handwritten
+12124 madhe ticket milel ka,seat_availability,mr-Latn,handwritten
+surat te nagpur seat availability,seat_availability,mr-Latn,handwritten
+22225 madhe jaga ahe ka,seat_availability,mr-Latn,handwritten
+udya 12263 madhe seat uplabdha ahe ka,seat_availability,mr-Latn,handwritten
+12009 madhe ticket milel ka,seat_availability,mr-Latn,handwritten
+kanpur te mumbai seat availability,seat_availability,mr-Latn,handwritten
+12951 madhe jaga ahe ka,seat_availability,mr-Latn,handwritten
+udya 12627 madhe seat uplabdha ahe ka,seat_availability,mr-Latn,handwritten
+12124 madhe ticket milel ka,seat_availability,mr-Latn,handwritten
+surat te nagpur seat availability,seat_availability,mr-Latn,handwritten
+22225 madhe jaga ahe ka,seat_availability,mr-Latn,handwritten
+udya 12263 madhe seat uplabdha ahe ka,seat_availability,mr-Latn,handwritten
+12009 madhe ticket milel ka,seat_availability,mr-Latn,handwritten
+kanpur te mumbai seat availability,seat_availability,mr-Latn,handwritten
+12951 madhe jaga ahe ka,seat_availability,mr-Latn,handwritten
+udya 12627 madhe seat uplabdha ahe ka,seat_availability,mr-Latn,handwritten
+12124 madhe ticket milel ka,seat_availability,mr-Latn,handwritten
+surat te nagpur seat availability,seat_availability,mr-Latn,handwritten
+22225 madhe jaga ahe ka,seat_availability,mr-Latn,handwritten
+udya 12263 madhe seat uplabdha ahe ka,seat_availability,mr-Latn,handwritten
+12009 madhe ticket milel ka,seat_availability,mr-Latn,handwritten
+kanpur te mumbai seat availability,seat_availability,mr-Latn,handwritten
+12951 madhe jaga ahe ka,seat_availability,mr-Latn,handwritten
+udya 12627 madhe seat uplabdha ahe ka,seat_availability,mr-Latn,handwritten
+12124 madhe ticket milel ka,seat_availability,mr-Latn,handwritten
+surat te nagpur seat availability,seat_availability,mr-Latn,handwritten
+22225 madhe jaga ahe ka,seat_availability,mr-Latn,handwritten
+udya 12263 madhe seat uplabdha ahe ka,seat_availability,mr-Latn,handwritten
+12009 madhe ticket milel ka,seat_availability,mr-Latn,handwritten
+kanpur te mumbai seat availability,seat_availability,mr-Latn,handwritten
+12951 madhe jaga ahe ka,seat_availability,mr-Latn,handwritten
+udya 12627 madhe seat uplabdha ahe ka,seat_availability,mr-Latn,handwritten
+12124 madhe ticket milel ka,seat_availability,mr-Latn,handwritten
+surat te nagpur seat availability,seat_availability,mr-Latn,handwritten
+aaj 12951 radd ahe ka,cancellations,mr-Latn,handwritten
+12627 cancel jhali ahe ka,cancellations,mr-Latn,handwritten
+gadi 12124 aaj chalnar ahe ka,cancellations,mr-Latn,handwritten
+radd gadi status 12301,cancellations,mr-Latn,handwritten
+22225 cancel ahe ka,cancellations,mr-Latn,handwritten
+aaj 12263 radd ahe ka,cancellations,mr-Latn,handwritten
+12009 cancel jhali ahe ka,cancellations,mr-Latn,handwritten
+gadi 12801 aaj chalnar ahe ka,cancellations,mr-Latn,handwritten
+radd gadi status 12951,cancellations,mr-Latn,handwritten
+12627 cancel ahe ka,cancellations,mr-Latn,handwritten
+aaj 12124 radd ahe ka,cancellations,mr-Latn,handwritten
+12301 cancel jhali ahe ka,cancellations,mr-Latn,handwritten
+gadi 22225 aaj chalnar ahe ka,cancellations,mr-Latn,handwritten
+radd gadi status 12263,cancellations,mr-Latn,handwritten
+12009 cancel ahe ka,cancellations,mr-Latn,handwritten
+aaj 12801 radd ahe ka,cancellations,mr-Latn,handwritten
+12951 cancel jhali ahe ka,cancellations,mr-Latn,handwritten
+gadi 12627 aaj chalnar ahe ka,cancellations,mr-Latn,handwritten
+radd gadi status 12124,cancellations,mr-Latn,handwritten
+12301 cancel ahe ka,cancellations,mr-Latn,handwritten
+aaj 22225 radd ahe ka,cancellations,mr-Latn,handwritten
+12263 cancel jhali ahe ka,cancellations,mr-Latn,handwritten
+gadi 12009 aaj chalnar ahe ka,cancellations,mr-Latn,handwritten
+radd gadi status 12801,cancellations,mr-Latn,handwritten
+12951 cancel ahe ka,cancellations,mr-Latn,handwritten
+aaj 12627 radd ahe ka,cancellations,mr-Latn,handwritten
+12124 cancel jhali ahe ka,cancellations,mr-Latn,handwritten
+gadi 12301 aaj chalnar ahe ka,cancellations,mr-Latn,handwritten
+radd gadi status 22225,cancellations,mr-Latn,handwritten
+12263 cancel ahe ka,cancellations,mr-Latn,handwritten
+aaj 12009 radd ahe ka,cancellations,mr-Latn,handwritten
+12801 cancel jhali ahe ka,cancellations,mr-Latn,handwritten
+gadi 12951 aaj chalnar ahe ka,cancellations,mr-Latn,handwritten
+radd gadi status 12627,cancellations,mr-Latn,handwritten
+12124 cancel ahe ka,cancellations,mr-Latn,handwritten
+aaj 12301 radd ahe ka,cancellations,mr-Latn,handwritten
+22225 cancel jhali ahe ka,cancellations,mr-Latn,handwritten
+gadi 12263 aaj chalnar ahe ka,cancellations,mr-Latn,handwritten
+radd gadi status 12009,cancellations,mr-Latn,handwritten
+12801 cancel ahe ka,cancellations,mr-Latn,handwritten
+aaj 12951 radd ahe ka,cancellations,mr-Latn,handwritten
+12627 cancel jhali ahe ka,cancellations,mr-Latn,handwritten
+gadi 12124 aaj chalnar ahe ka,cancellations,mr-Latn,handwritten
+radd gadi status 12301,cancellations,mr-Latn,handwritten
+madat kara,help,mr-Latn,handwritten
+tumhi kay karu shakta,help,mr-Latn,handwritten
+kase vaprave railmitra,help,mr-Latn,handwritten
+menu dakhva,help,mr-Latn,handwritten
+madat kara,help,mr-Latn,handwritten
+tumhi kay karu shakta,help,mr-Latn,handwritten
+kase vaprave railmitra,help,mr-Latn,handwritten
+menu dakhva,help,mr-Latn,handwritten
+madat kara,help,mr-Latn,handwritten
+tumhi kay karu shakta,help,mr-Latn,handwritten
+kase vaprave railmitra,help,mr-Latn,handwritten
+menu dakhva,help,mr-Latn,handwritten
+madat kara,help,mr-Latn,handwritten
+tumhi kay karu shakta,help,mr-Latn,handwritten
+kase vaprave railmitra,help,mr-Latn,handwritten
+menu dakhva,help,mr-Latn,handwritten
+madat kara,help,mr-Latn,handwritten
+tumhi kay karu shakta,help,mr-Latn,handwritten
+kase vaprave railmitra,help,mr-Latn,handwritten
+menu dakhva,help,mr-Latn,handwritten
+madat kara,help,mr-Latn,handwritten
+tumhi kay karu shakta,help,mr-Latn,handwritten
+kase vaprave railmitra,help,mr-Latn,handwritten
+menu dakhva,help,mr-Latn,handwritten
+madat kara,help,mr-Latn,handwritten
+tumhi kay karu shakta,help,mr-Latn,handwritten
+kase vaprave railmitra,help,mr-Latn,handwritten
+menu dakhva,help,mr-Latn,handwritten
+madat kara,help,mr-Latn,handwritten
+tumhi kay karu shakta,help,mr-Latn,handwritten
+kase vaprave railmitra,help,mr-Latn,handwritten
+menu dakhva,help,mr-Latn,handwritten
+madat kara,help,mr-Latn,handwritten
+tumhi kay karu shakta,help,mr-Latn,handwritten
+kase vaprave railmitra,help,mr-Latn,handwritten
+menu dakhva,help,mr-Latn,handwritten
+madat kara,help,mr-Latn,handwritten
+tumhi kay karu shakta,help,mr-Latn,handwritten
+kase vaprave railmitra,help,mr-Latn,handwritten
+menu dakhva,help,mr-Latn,handwritten
+madat kara,help,mr-Latn,handwritten
+tumhi kay karu shakta,help,mr-Latn,handwritten
+kase vaprave railmitra,help,mr-Latn,handwritten
+menu dakhva,help,mr-Latn,handwritten
+namaskar,greeting,mr-Latn,handwritten
+hello,greeting,mr-Latn,handwritten
+shubh sakal,greeting,mr-Latn,handwritten
+kase ahat,greeting,mr-Latn,handwritten
+namaskar railmitra,greeting,mr-Latn,handwritten
+namaskar,greeting,mr-Latn,handwritten
+hello,greeting,mr-Latn,handwritten
+shubh sakal,greeting,mr-Latn,handwritten
+kase ahat,greeting,mr-Latn,handwritten
+namaskar railmitra,greeting,mr-Latn,handwritten
+namaskar,greeting,mr-Latn,handwritten
+hello,greeting,mr-Latn,handwritten
+shubh sakal,greeting,mr-Latn,handwritten
+kase ahat,greeting,mr-Latn,handwritten
+namaskar railmitra,greeting,mr-Latn,handwritten
+namaskar,greeting,mr-Latn,handwritten
+hello,greeting,mr-Latn,handwritten
+shubh sakal,greeting,mr-Latn,handwritten
+kase ahat,greeting,mr-Latn,handwritten
+namaskar railmitra,greeting,mr-Latn,handwritten
+namaskar,greeting,mr-Latn,handwritten
+hello,greeting,mr-Latn,handwritten
+shubh sakal,greeting,mr-Latn,handwritten
+kase ahat,greeting,mr-Latn,handwritten
+namaskar railmitra,greeting,mr-Latn,handwritten
+namaskar,greeting,mr-Latn,handwritten
+hello,greeting,mr-Latn,handwritten
+shubh sakal,greeting,mr-Latn,handwritten
+kase ahat,greeting,mr-Latn,handwritten
+namaskar railmitra,greeting,mr-Latn,handwritten
+namaskar,greeting,mr-Latn,handwritten
+hello,greeting,mr-Latn,handwritten
+shubh sakal,greeting,mr-Latn,handwritten
+kase ahat,greeting,mr-Latn,handwritten
+namaskar railmitra,greeting,mr-Latn,handwritten
+namaskar,greeting,mr-Latn,handwritten
+hello,greeting,mr-Latn,handwritten
+shubh sakal,greeting,mr-Latn,handwritten
+kase ahat,greeting,mr-Latn,handwritten
+namaskar railmitra,greeting,mr-Latn,handwritten
+namaskar,greeting,mr-Latn,handwritten
+hello,greeting,mr-Latn,handwritten
+shubh sakal,greeting,mr-Latn,handwritten
+kase ahat,greeting,mr-Latn,handwritten
+dhanyavad,thanks,mr-Latn,handwritten
+khup abhar,thanks,mr-Latn,handwritten
+abhari ahe,thanks,mr-Latn,handwritten
+thanks,thanks,mr-Latn,handwritten
+dhanyawad,thanks,mr-Latn,handwritten
+dhanyavad,thanks,mr-Latn,handwritten
+khup abhar,thanks,mr-Latn,handwritten
+abhari ahe,thanks,mr-Latn,handwritten
+thanks,thanks,mr-Latn,handwritten
+dhanyawad,thanks,mr-Latn,handwritten
+dhanyavad,thanks,mr-Latn,handwritten
+khup abhar,thanks,mr-Latn,handwritten
+abhari ahe,thanks,mr-Latn,handwritten
+thanks,thanks,mr-Latn,handwritten
+dhanyawad,thanks,mr-Latn,handwritten
+dhanyavad,thanks,mr-Latn,handwritten
+khup abhar,thanks,mr-Latn,handwritten
+abhari ahe,thanks,mr-Latn,handwritten
+thanks,thanks,mr-Latn,handwritten
+dhanyawad,thanks,mr-Latn,handwritten
+dhanyavad,thanks,mr-Latn,handwritten
+khup abhar,thanks,mr-Latn,handwritten
+abhari ahe,thanks,mr-Latn,handwritten
+thanks,thanks,mr-Latn,handwritten
+dhanyawad,thanks,mr-Latn,handwritten
+dhanyavad,thanks,mr-Latn,handwritten
+khup abhar,thanks,mr-Latn,handwritten
+abhari ahe,thanks,mr-Latn,handwritten
+thanks,thanks,mr-Latn,handwritten
+dhanyawad,thanks,mr-Latn,handwritten
+dhanyavad,thanks,mr-Latn,handwritten
+khup abhar,thanks,mr-Latn,handwritten
+abhari ahe,thanks,mr-Latn,handwritten
+thanks,thanks,mr-Latn,handwritten
+dhanyawad,thanks,mr-Latn,handwritten
+dhanyavad,thanks,mr-Latn,handwritten
+khup abhar,thanks,mr-Latn,handwritten
+abhari ahe,thanks,mr-Latn,handwritten
+thanks,thanks,mr-Latn,handwritten
+dhanyawad,thanks,mr-Latn,handwritten
+dhanyavad,thanks,mr-Latn,handwritten
+khup abhar,thanks,mr-Latn,handwritten
+abhari ahe,thanks,mr-Latn,handwritten
+thanks,thanks,mr-Latn,handwritten
+bye,goodbye,mr-Latn,handwritten
+punha bhetu,goodbye,mr-Latn,handwritten
+chala bye,goodbye,mr-Latn,handwritten
+nirop,goodbye,mr-Latn,handwritten
+ok bye,goodbye,mr-Latn,handwritten
+bye,goodbye,mr-Latn,handwritten
+punha bhetu,goodbye,mr-Latn,handwritten
+chala bye,goodbye,mr-Latn,handwritten
+nirop,goodbye,mr-Latn,handwritten
+ok bye,goodbye,mr-Latn,handwritten
+bye,goodbye,mr-Latn,handwritten
+punha bhetu,goodbye,mr-Latn,handwritten
+chala bye,goodbye,mr-Latn,handwritten
+nirop,goodbye,mr-Latn,handwritten
+ok bye,goodbye,mr-Latn,handwritten
+bye,goodbye,mr-Latn,handwritten
+punha bhetu,goodbye,mr-Latn,handwritten
+chala bye,goodbye,mr-Latn,handwritten
+nirop,goodbye,mr-Latn,handwritten
+ok bye,goodbye,mr-Latn,handwritten
+bye,goodbye,mr-Latn,handwritten
+punha bhetu,goodbye,mr-Latn,handwritten
+chala bye,goodbye,mr-Latn,handwritten
+nirop,goodbye,mr-Latn,handwritten
+ok bye,goodbye,mr-Latn,handwritten
+bye,goodbye,mr-Latn,handwritten
+punha bhetu,goodbye,mr-Latn,handwritten
+chala bye,goodbye,mr-Latn,handwritten
+nirop,goodbye,mr-Latn,handwritten
+ok bye,goodbye,mr-Latn,handwritten
+bye,goodbye,mr-Latn,handwritten
+punha bhetu,goodbye,mr-Latn,handwritten
+chala bye,goodbye,mr-Latn,handwritten
+nirop,goodbye,mr-Latn,handwritten
+ok bye,goodbye,mr-Latn,handwritten
+bye,goodbye,mr-Latn,handwritten
+punha bhetu,goodbye,mr-Latn,handwritten
+chala bye,goodbye,mr-Latn,handwritten
+nirop,goodbye,mr-Latn,handwritten
+ok bye,goodbye,mr-Latn,handwritten
+bye,goodbye,mr-Latn,handwritten
+punha bhetu,goodbye,mr-Latn,handwritten
+chala bye,goodbye,mr-Latn,handwritten
+nirop,goodbye,mr-Latn,handwritten
+aaj havaman kase ahe,out_of_scope,mr-Latn,handwritten
+cricket match kon jinkla,out_of_scope,mr-Latn,handwritten
+ek vinod sanga,out_of_scope,mr-Latn,handwritten
+aaj petrol cha bhav kay,out_of_scope,mr-Latn,handwritten
+pune te mumbai bus,out_of_scope,mr-Latn,handwritten
+aaj havaman kase ahe,out_of_scope,mr-Latn,handwritten
+cricket match kon jinkla,out_of_scope,mr-Latn,handwritten
+ek vinod sanga,out_of_scope,mr-Latn,handwritten
+aaj petrol cha bhav kay,out_of_scope,mr-Latn,handwritten
+pune te mumbai bus,out_of_scope,mr-Latn,handwritten
+aaj havaman kase ahe,out_of_scope,mr-Latn,handwritten
+cricket match kon jinkla,out_of_scope,mr-Latn,handwritten
+ek vinod sanga,out_of_scope,mr-Latn,handwritten
+aaj petrol cha bhav kay,out_of_scope,mr-Latn,handwritten
+pune te mumbai bus,out_of_scope,mr-Latn,handwritten
+aaj havaman kase ahe,out_of_scope,mr-Latn,handwritten
+cricket match kon jinkla,out_of_scope,mr-Latn,handwritten
+ek vinod sanga,out_of_scope,mr-Latn,handwritten
+aaj petrol cha bhav kay,out_of_scope,mr-Latn,handwritten
+pune te mumbai bus,out_of_scope,mr-Latn,handwritten
+aaj havaman kase ahe,out_of_scope,mr-Latn,handwritten
+cricket match kon jinkla,out_of_scope,mr-Latn,handwritten
+ek vinod sanga,out_of_scope,mr-Latn,handwritten
+aaj petrol cha bhav kay,out_of_scope,mr-Latn,handwritten
+pune te mumbai bus,out_of_scope,mr-Latn,handwritten
+aaj havaman kase ahe,out_of_scope,mr-Latn,handwritten
+cricket match kon jinkla,out_of_scope,mr-Latn,handwritten
+ek vinod sanga,out_of_scope,mr-Latn,handwritten
+aaj petrol cha bhav kay,out_of_scope,mr-Latn,handwritten
+pune te mumbai bus,out_of_scope,mr-Latn,handwritten
+aaj havaman kase ahe,out_of_scope,mr-Latn,handwritten
+cricket match kon jinkla,out_of_scope,mr-Latn,handwritten
+ek vinod sanga,out_of_scope,mr-Latn,handwritten
+aaj petrol cha bhav kay,out_of_scope,mr-Latn,handwritten
+pune te mumbai bus,out_of_scope,mr-Latn,handwritten
+aaj havaman kase ahe,out_of_scope,mr-Latn,handwritten
+cricket match kon jinkla,out_of_scope,mr-Latn,handwritten
+ek vinod sanga,out_of_scope,mr-Latn,handwritten
+aaj petrol cha bhav kay,out_of_scope,mr-Latn,handwritten
+pune te mumbai bus,out_of_scope,mr-Latn,handwritten
+aaj havaman kase ahe,out_of_scope,mr-Latn,handwritten
+cricket match kon jinkla,out_of_scope,mr-Latn,handwritten
+ek vinod sanga,out_of_scope,mr-Latn,handwritten
+aaj petrol cha bhav kay,out_of_scope,mr-Latn,handwritten

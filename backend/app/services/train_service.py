@@ -1,24 +1,45 @@
-﻿"""Train lookup, fuzzy/alias search, route retrieval, and trains-between-stations service."""
+﻿"""Train lookup, fuzzy/alias search, route retrieval, live status, and station board service."""
 
-from datetime import date
+from datetime import date, timedelta
 from difflib import SequenceMatcher
 
 from sqlalchemy import select
 from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy.orm import aliased
 
+from app.config import get_settings
 from app.models.route import Route
 from app.models.station import Station
 from app.models.train import Train, TrainAlias
+from app.providers.base import ProviderError, TrainNotFound
+from app.providers.provider_factory import ProviderChain
+from app.schemas.station import StationBoardItem, StationBoardOut
 from app.schemas.train import (
     RouteStopOut,
+    RunningStatusDetail,
     TrainBetweenItem,
+    TrainLocationOut,
     TrainOut,
     TrainRouteOut,
     TrainSearchMatch,
 )
+from app.services.cache_service import CacheService, CacheState, status_cache_key
+from app.services.eta_service import recompute_downstream_etas
+from app.services.location_service import estimate_train_location
 from app.services.station_service import get_station_by_code, search_stations
-from app.utils.time_utils import runs_on_stop_date
+from app.utils.time_utils import now_ist, resolve_running_start_date, runs_on_stop_date
+
+
+class TrainNotFoundError(Exception):
+    """Raised when a train number does not exist."""
+
+
+class StationNotFoundError(Exception):
+    """Raised when a station code does not exist."""
+
+
+class LiveDataUnavailableError(Exception):
+    """Raised when all live data providers fail and no stale cache exists."""
 
 try:
     from rapidfuzz import fuzz as _rf_fuzz
@@ -188,3 +209,166 @@ async def get_trains_between(
             )
         )
     return results
+
+
+async def resolve_train_start_date(
+    db: AsyncSession, train_no: str, target_date: date | None = None
+) -> date:
+    """Resolve the origin start_date for a train, validating the train exists."""
+    num = train_no.strip().zfill(5)
+    train = await get_train_by_number(db, num)
+    if train is None:
+        raise TrainNotFoundError(f"Train '{num}' not found")
+
+    if target_date is not None:
+        return target_date
+
+    stmt = (
+        select(Route)
+        .where(Route.train_number == num)
+        .order_by(Route.stop_sequence)
+    )
+    stops = (await db.scalars(stmt)).all()
+    if not stops:
+        return now_ist().date()
+
+    first_dep = stops[0].departure_time or stops[0].arrival_time
+    last_arr = stops[-1].arrival_time or stops[-1].departure_time
+    if first_dep is None or last_arr is None:
+        return now_ist().date()
+
+    return resolve_running_start_date(
+        train.runs_on,
+        first_dep,
+        last_arr,
+        stops[-1].day_offset,
+    )
+
+
+async def get_live_status_service(
+    db: AsyncSession,
+    cache: CacheService,
+    chain: ProviderChain,
+    train_no: str,
+    target_date: date | None = None,
+) -> tuple[RunningStatusDetail, CacheState, int]:
+    """Fetch live train status via Redis cache, single-flight provider chain, and ETA service."""
+    num = train_no.strip().zfill(5)
+    start_date = await resolve_train_start_date(db, num, target_date)
+    await cache.record_train_query(num)
+
+    cached, state, age = await cache.get_status_or_stale(num, start_date)
+    if state == "HIT" and cached is not None:
+        return cached, "HIT", age or 0
+
+    lock_key = status_cache_key(num, start_date)
+    async with cache.single_flight(lock_key):
+        # Double-check primary cache after acquiring single-flight lock
+        fresh = await cache.get_status(num, start_date)
+        if fresh is not None:
+            return fresh, "HIT", 0
+
+        try:
+            detail = await chain.get_live_status(num, start_date)
+            settings = get_settings()
+            detail = recompute_downstream_etas(
+                detail,
+                max_recovery_per_section=settings.MAX_DELAY_RECOVERY_PER_SECTION,
+            )
+            await cache.set_status(detail)
+            return detail, "MISS", 0
+        except TrainNotFound as exc:
+            raise TrainNotFoundError(str(exc)) from exc
+        except ProviderError as exc:
+            if cached is not None and state == "STALE":
+                cached.is_stale = True
+                return cached, "STALE", age or 0
+            raise LiveDataUnavailableError(
+                f"Live data unavailable for train {num}: {exc}"
+            ) from exc
+
+
+async def get_train_location_service(
+    db: AsyncSession,
+    cache: CacheService,
+    chain: ProviderChain,
+    train_no: str,
+    target_date: date | None = None,
+) -> TrainLocationOut:
+    """Compute interpolated or exact-station coordinates for a train."""
+    detail, _, _ = await get_live_status_service(db, cache, chain, train_no, target_date)
+    codes = [s.station_code for s in detail.stations]
+    coords: dict[str, tuple[float, float]] = {}
+    if codes:
+        rows = (await db.scalars(select(Station).where(Station.code.in_(codes)))).all()
+        coords = {s.code: (s.latitude, s.longitude) for s in rows}
+    return estimate_train_location(detail, coords)
+
+
+async def get_station_board_service(
+    db: AsyncSession,
+    cache: CacheService,
+    chain: ProviderChain,
+    station_code: str,
+    hours: int = 2,
+) -> StationBoardOut:
+    """Build a live arrival/departure board for `station_code` from cached statuses."""
+    station = await get_station_by_code(db, station_code)
+    if station is None:
+        raise StationNotFoundError(f"Station '{station_code}' not found")
+
+    statuses = await cache.get_all_cached_statuses()
+    if not statuses:
+        # Warm cache for trains passing through this station if worker hasn't run yet
+        train_nums = (
+            await db.scalars(
+                select(Route.train_number).where(Route.station_code == station.code).distinct()
+            )
+        ).all()
+        for t_no in train_nums:
+            try:
+                detail, _, _ = await get_live_status_service(db, cache, chain, t_no)
+                statuses.append(detail)
+            except (TrainNotFoundError, LiveDataUnavailableError):
+                continue
+
+    now = now_ist()
+    window_start = now - timedelta(minutes=30)
+    window_end = now + timedelta(hours=hours)
+
+    items: list[StationBoardItem] = []
+    for st in statuses:
+        if st.status == "cancelled":
+            continue
+        for ev in st.stations:
+            if ev.station_code != station.code:
+                continue
+            ref_time = ev.expected_arrival or ev.expected_departure or ev.scheduled_arrival or ev.scheduled_departure
+            if ref_time is not None and window_start <= ref_time <= window_end:
+                items.append(
+                    StationBoardItem(
+                        train_no=st.train_no,
+                        train_name=st.train_name,
+                        status=st.status,
+                        scheduled_arrival=ev.scheduled_arrival,
+                        expected_arrival=ev.expected_arrival,
+                        scheduled_departure=ev.scheduled_departure,
+                        expected_departure=ev.expected_departure,
+                        delay_minutes=ev.delay_minutes,
+                        platform=ev.platform,
+                        has_departed=ev.has_departed,
+                    )
+                )
+
+    items.sort(
+        key=lambda x: (
+            x.expected_arrival or x.expected_departure or x.scheduled_arrival or x.scheduled_departure or now
+        )
+    )
+    return StationBoardOut(
+        station_code=station.code,
+        station_name=station.name,
+        window_hours=hours,
+        generated_at=now,
+        trains=items,
+    )

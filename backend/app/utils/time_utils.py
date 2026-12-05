@@ -38,3 +38,42 @@ def runs_on_stop_date(runs_on: str, stop_date: date, stop_day_offset: int) -> bo
     """
     origin_start_date = get_train_start_date(stop_date, stop_day_offset)
     return runs_on_date(runs_on, origin_start_date)
+
+
+def resolve_running_start_date(
+    runs_on: str,
+    first_dep_time: time,
+    last_arr_time: time,
+    last_day_offset: int,
+    now: datetime | None = None,
+) -> date:
+    """Determine which origin `start_date` a train is currently on (or next/most-recent).
+
+    Checks candidate start dates from `today - last_day_offset - 1` up to `today + 1`
+    in IST. If a train instance is currently in progress (accounting for up to +180 min
+    typical late arrival buffer), returns that start_date. Otherwise returns the most
+    recent valid run date (if recently finished) or today's date if it runs today.
+    """
+    current = now.astimezone(IST) if now is not None else now_ist()
+    today = current.date()
+
+    # Check active journeys from oldest possible multi-day start up to today
+    candidates: list[date] = [
+        today - timedelta(days=offset) for offset in range(last_day_offset + 1, -1, -1)
+    ]
+
+    valid_candidates = [d for d in candidates if runs_on_date(runs_on, d)]
+    for cand in reversed(valid_candidates):
+        start_dt = to_ist_datetime(cand, first_dep_time, 0)
+        end_dt = to_ist_datetime(cand, last_arr_time, last_day_offset) + timedelta(minutes=180)
+        if start_dt <= current <= end_dt:
+            return cand
+
+    # If not currently active, return today if it runs today (not_started or terminated)
+    if runs_on_date(runs_on, today):
+        return today
+
+    # Otherwise return the most recent valid run date, or today as fallback
+    if valid_candidates:
+        return valid_candidates[-1]
+    return today
