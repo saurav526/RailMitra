@@ -1,1 +1,62 @@
+name: Validate Raw Data
 
+on:
+  push:
+    branches: [main]
+    paths:
+      - "data/raw/**"
+      - "data/pipeline/01_ingest.py"
+      - "data/pipeline/02_clean.py"
+      - "data/pipeline/03_validate.py"
+      - ".github/workflows/validate-data.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - "data/raw/**"
+      - "data/pipeline/01_ingest.py"
+      - "data/pipeline/02_clean.py"
+      - "data/pipeline/03_validate.py"
+      - ".github/workflows/validate-data.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-raw-data:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+          cache-dependency-path: backend/requirements.txt
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          if [ -f backend/requirements.txt ]; then
+            pip install -r backend/requirements.txt
+          fi
+
+      - name: Ingest raw datasets
+        run: python data/pipeline/01_ingest.py
+
+      - name: Clean datasets
+        run: python data/pipeline/02_clean.py
+
+      - name: Validate datasets
+        run: python data/pipeline/03_validate.py
+
+      - name: Upload validation report
+        if: always() && hashFiles('data/processed/validation_report.json') != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: validation-report
+          path: data/processed/validation_report.json
+          retention-days: 14
