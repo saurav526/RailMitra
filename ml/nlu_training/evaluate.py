@@ -41,7 +41,7 @@ def evaluate(min_macro_f1: float | None = None) -> dict[str, float]:
     per_lang_f1: dict[str, float] = {}
     print("Per-Language Metrics:")
     for lang in sorted(set(lang_test)):
-        idxs = [i for i, l in enumerate(lang_test) if l == lang]
+        idxs = [i for i, sample_lang in enumerate(lang_test) if sample_lang == lang]
         yt = [y_test[i] for i in idxs]
         yp = [y_pred[i] for i in idxs]
         acc = float(accuracy_score(yt, yp))
