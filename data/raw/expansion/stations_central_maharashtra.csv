@@ -1,0 +1,66 @@
+code,name,name_hi,name_mr,state,zone,latitude,longitude,is_junction
+KYN,Kalyan Junction,कल्याण जंक्शन,कल्याण जंक्शन,Maharashtra,CR,19.2355,73.1306,true
+TNA,Thane,ठाणे,ठाणे,Maharashtra,CR,19.1860,72.9759,false
+KJT,Karjat Junction,कर्जत जंक्शन,कर्जत जंक्शन,Maharashtra,CR,18.9107,73.3204,true
+LNL,Lonavala,लोनावला,लोणावळा,Maharashtra,CR,18.7481,73.4072,false
+SVJR,Shivajinagar,शिवाजीनगर,शिवाजीनगर,Maharashtra,CR,18.5320,73.8510,false
+DD,Daund Junction,दौंड जंक्शन,दौंड जंक्शन,Maharashtra,CR,18.4638,74.5784,true
+KWV,Kurduvadi Junction,कुर्डुवाडी जंक्शन,कुर्डुवाडी जंक्शन,Maharashtra,CR,18.0884,75.4307,true
+SUR,Solapur,सोलापुर,सोलापूर,Maharashtra,CR,17.6608,75.8937,true
+STR,Satara,सतारा,सातारा,Maharashtra,CR,17.6805,74.0510,false
+KRD,Karad,कराड,कराड,Maharashtra,CR,17.2891,74.2255,false
+SLI,Sangli,सांगली,सांगली,Maharashtra,CR,16.8601,74.5736,false
+MRJ,Miraj Junction,मिरज जंक्शन,मिरज जंक्शन,Maharashtra,CR,16.8277,74.6512,true
+KOP,CSMT Kolhapur,कोल्हापुर,कोल्हापूर,Maharashtra,CR,16.7014,74.2383,false
+ANG,Ahmednagar,अहमदनगर,अहमदनगर,Maharashtra,CR,19.0836,74.7160,false
+BAP,Belapur,बेलापुर,बेलापूर,Maharashtra,CR,19.5675,74.6611,false
+KPG,Kopargaon,कोपरगांव,कोपरगाव,Maharashtra,CR,19.8950,74.4770,false
+SNSI,Sainagar Shirdi,साईनगर शिरडी,साईनगर शिर्डी,Maharashtra,CR,19.7764,74.4961,false
+MMR,Manmad Junction,मनमाड जंक्शन,मनमाड जंक्शन,Maharashtra,CR,20.2512,74.4391,true
+NK,Nashik Road,नासिक रोड,नाशिक रोड,Maharashtra,CR,19.9478,73.8414,false
+IGP,Igatpuri,इगतपुरी,इगतपुरी,Maharashtra,CR,19.6986,73.5624,false
+CSN,Chalisgaon Junction,चालीसगांव जंक्शन,चाळीसगाव जंक्शन,Maharashtra,CR,20.4606,75.0029,true
+JL,Jalgaon Junction,जलगांव जंक्शन,जळगाव जंक्शन,Maharashtra,CR,21.0185,75.5622,true
+BSL,Bhusaval Junction,भुसावल जंक्शन,भुसावळ जंक्शन,Maharashtra,CR,21.0455,75.7860,true
+MKU,Malkapur,मलकापुर,मलकापूर,Maharashtra,CR,20.8870,76.2008,false
+SEG,Shegaon,शेगांव,शेगाव,Maharashtra,CR,20.7931,76.6976,false
+AK,Akola Junction,अकोला जंक्शन,अकोला जंक्शन,Maharashtra,CR,20.7069,77.0082,true
+MZR,Murtizapur Junction,मुर्तिजापुर जंक्शन,मूर्तिजापूर जंक्शन,Maharashtra,CR,20.7310,77.3596,true
+BD,Badnera Junction,बडनेरा जंक्शन,बडनेरा जंक्शन,Maharashtra,CR,20.8639,77.7289,true
+AMI,Amravati,अमरावती,अमरावती,Maharashtra,CR,20.9320,77.7523,false
+DMN,Dhamangaon,धामणगांव,धामणगाव,Maharashtra,CR,20.7918,78.1333,false
+WR,Wardha Junction,वर्धा जंक्शन,वर्धा जंक्शन,Maharashtra,CR,20.7319,78.6004,true
+SEGM,Sewagram Junction,सेवाग्राम जंक्शन,सेवाग्राम जंक्शन,Maharashtra,CR,20.7453,78.6410,true
+CD,Chandrapur,चंद्रपुर,चंद्रपूर,Maharashtra,CR,19.9563,79.2961,false
+BPQ,Balharshah Junction,बल्हारशाह जंक्शन,बल्हारशाह जंक्शन,Maharashtra,CR,19.8568,79.3519,true
+G,Gondia Junction,गोंदिया जंक्शन,गोंदिया जंक्शन,Maharashtra,SECR,21.4624,80.1972,true
+AWB,Aurangabad,औरंगाबाद,छत्रपती संभाजीनगर,Maharashtra,SCR,19.8606,75.3119,false
+J,Jalna,जालना,जालना,Maharashtra,SCR,19.8256,75.8878,false
+PBN,Parbhani Junction,परभणी जंक्शन,परभणी जंक्शन,Maharashtra,SCR,19.2608,76.7748,true
+PAU,Purna Junction,पूर्णा जंक्शन,पूर्णा जंक्शन,Maharashtra,SCR,19.1778,77.0308,true
+NED,Hazur Sahib Nanded,हजूर साहिब नांदेड़,हजूर साहिब नांदेड,Maharashtra,SCR,19.1605,77.3112,false
+LUR,Latur,लातूर,लातूर,Maharashtra,CR,18.4148,76.5784,false
+OSMD,Osmanabad,उस्मानाबाद,धाराशिव,Maharashtra,CR,18.2100,76.0419,false
+ROHA,Roha,रोहा,रोहा,Maharashtra,CR,18.4369,73.1225,true
+CHI,Chiplun,चिपलून,चिपळूण,Maharashtra,KR,17.5323,73.5290,false
+KKW,Kankavali,कणकवली,कणकवली,Maharashtra,KR,16.2654,73.7042,false
+KUDL,Kudal,कुडाल,कुडाळ,Maharashtra,KR,16.0135,73.6946,false
+SWV,Sawantwadi Road,सावंतवाड़ी रोड,सावंतवाडी रोड,Maharashtra,KR,15.8648,73.8162,false
+THVM,Thivim,थिविम,थिवी,Goa,KR,15.6161,73.8339,false
+KRMI,Karmali,करमली,करमळी,Goa,KR,15.4955,73.9277,false
+BINA,Bina Junction,बीना जंक्शन,बीना जंक्शन,Madhya Pradesh,WCR,24.1830,78.1879,true
+SGO,Saugor,सागर,सागर,Madhya Pradesh,WCR,23.8388,78.7378,false
+DMO,Damoh,दमोह,दमोह,Madhya Pradesh,WCR,23.8323,79.4421,false
+REWA,Rewa,रीवा,रीवा,Madhya Pradesh,WCR,24.5362,81.3037,false
+BZU,Betul,बैतूल,बैतूल,Madhya Pradesh,CR,21.9010,77.8961,false
+KNW,Khandwa Junction,खंडवा जंक्शन,खंडवा जंक्शन,Madhya Pradesh,CR,21.8257,76.3526,true
+BAU,Burhanpur,बुरहानपुर,बुरहानपूर,Madhya Pradesh,CR,21.3104,76.2300,false
+DWX,Dewas Junction,देवास जंक्शन,देवास जंक्शन,Madhya Pradesh,WR,22.9676,76.0534,true
+MKC,Maksi Junction,मक्सी जंक्शन,मक्सी जंक्शन,Madhya Pradesh,WR,23.2610,76.1536,true
+GUNA,Guna Junction,गुना जंक्शन,गुना जंक्शन,Madhya Pradesh,WCR,24.6465,77.3113,true
+DURG,Durg Junction,दुर्ग जंक्शन,दुर्ग जंक्शन,Chhattisgarh,SECR,21.1959,81.2849,true
+RJN,Rajnandgaon,राजनांदगांव,राजनांदगाव,Chhattisgarh,SECR,21.0972,81.0282,false
+RIG,Raigarh,रायगढ़,रायगड,Chhattisgarh,SECR,21.8974,83.3950,false
+KRBA,Korba,कोरबा,कोरबा,Chhattisgarh,SECR,22.3595,82.7501,false
+CPH,Champa Junction,चांपा जंक्शन,चांपा जंक्शन,Chhattisgarh,SECR,22.0357,82.6518,true
+USL,Uslapur,उसलापुर,उसलापूर,Chhattisgarh,SECR,22.0942,82.1112,false
