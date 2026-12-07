@@ -28,3 +28,16 @@ RailMitra is an end-to-end engineering platform that delivers real-time train st
 7. [Testing & Quality Assurance](#testing--quality-assurance)
 8. [Security, Privacy & Deployment](#security-privacy--deployment)
 9. [Documentation, Roadmap & License](#documentation-roadmap--license)
+
+---
+
+## Core Capabilities
+
+| Domain | Engineering Highlights |
+| :--- | :--- |
+| **Multilingual Conversational NLU** | Detects and responds across 5 language modes (`en`, `hi`, `hi-Latn`, `mr`, `mr-Latn`), normalizes Devanagari digits (`१२९५१` -> `12951`), classifies 15 railway intents, performs fuzzy station/train resolution (`bombay` -> `CSMT`, `पुणे` -> `PUNE`), and maintains multi-turn slot state in Redis. |
+| **Guarded LLM Fallback** | Integrates `google-genai` (Gemini) strictly for low-confidence NLU fallback and clarification, wrapped in `<USER_MESSAGE>` prompt-injection delimiters with schema validation that rejects hallucinated train/station entities. |
+| **Resilient Live Tracking** | `ProviderChain` orchestrates `ThirdPartyProvider`, `NTESProvider`, and a deterministic `MockLiveDataProvider` (supporting overnight, multi-day, and cancelled journeys) behind a circuit breaker and Redis stale-while-revalidate cache (`X-Cache: STALE`). |
+| **Omnichannel & Proactive Alerts** | Native webhooks for **Telegram** and **WhatsApp Business Cloud API** (plus an extensible `SMSChannel` interface). `NotificationService` evaluates active subscriptions via Celery workers with deduplication and instant `STOP` / `/stop` opt-out compliance. |
+| **Lightweight Progressive Web App** | React + Vite + Tailwind CSS PWA with offline service worker (`dist/sw.js`), `<150 KB` gzipped JS budget (`28.91 kB` initial bundle), i18n (`en`, `hi`, `mr`), live chat, station-by-station train tracker with live map, station board, and directory. |
+| **Truthful Failure Semantics** | Never fabricates platform numbers (`platform_unknown` template fallback), strips 10-digit PII/PNR values before logging or LLM calls, and handles IST midnight-crossing and 2-day schedules accurately. |
