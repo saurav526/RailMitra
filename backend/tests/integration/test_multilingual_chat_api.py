@@ -1,5 +1,7 @@
 """Integration tests for multilingual chat, language stickiness, UTF-8 DB/Redis round-trip."""
 
+from __future__ import annotations
+
 import importlib
 import sys
 import uuid

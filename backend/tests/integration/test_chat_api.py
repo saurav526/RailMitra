@@ -1,5 +1,7 @@
 ﻿"""Integration tests for POST /api/v1/chat and 10 scripted multi-turn dialogues."""
 
+from __future__ import annotations
+
 import importlib
 import sys
 import uuid

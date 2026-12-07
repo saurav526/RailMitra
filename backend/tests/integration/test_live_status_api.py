@@ -1,5 +1,7 @@
 """Integration tests for Phase 3 live status, location, station board, admin, and worker."""
 
+from __future__ import annotations
+
 import asyncio
 import importlib
 import sys

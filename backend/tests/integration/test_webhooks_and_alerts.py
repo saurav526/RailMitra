@@ -1,5 +1,7 @@
 """Integration tests for Telegram/WhatsApp webhooks, HMAC verification, windowing, and alerts."""
 
+from __future__ import annotations
+
 import asyncio
 import hashlib
 import hmac
