@@ -1,0 +1,47 @@
+number,name,name_hi,type,source_code,destination_code,runs_on,classes_available,avg_speed_kmph
+11007,Deccan Express,डेक्कन एक्सप्रेस,Express,CSMT,PUNE,1111111,CC|2S,47.0
+11008,Pune CSMT Deccan Express,पुणे सीएसएमटी डेक्कन एक्सप्रेस,Express,PUNE,CSMT,1111111,CC|2S,47.0
+12127,CSMT Pune Intercity Superfast Express,सीएसएमटी पुणे इंटरसिटी सुपरफास्ट एक्सप्रेस,Superfast,CSMT,PUNE,1111111,CC|2S,60.0
+12128,Pune CSMT Intercity Superfast Express,पुणे सीएसएमटी इंटरसिटी सुपरफास्ट एक्सप्रेस,Superfast,PUNE,CSMT,1111111,CC|2S,60.0
+11029,Koyna Express,कोयना एक्सप्रेस,Express,CSMT,KOP,1111111,CC|2S,43.0
+11030,CSMT Kolhapur Koyna Express,कोल्हापुर सीएसएमटी कोयना एक्सप्रेस,Express,KOP,CSMT,1111111,CC|2S,43.0
+17411,Mahalaxmi Express,महालक्ष्मी एक्सप्रेस,Express,CSMT,KOP,1111111,1A|2A|3A|SL,47.0
+17412,Kolhapur CSMT Mahalaxmi Express,कोल्हापुर सीएसएमटी महालक्ष्मी एक्सप्रेस,Express,KOP,CSMT,1111111,1A|2A|3A|SL,47.0
+11023,Sahyadri Express,सह्याद्री एक्सप्रेस,Express,CSMT,KOP,1111111,2A|3A|SL,42.0
+11024,Kolhapur CSMT Sahyadri Express,कोल्हापुर सीएसएमटी सह्याद्री एक्सप्रेस,Express,KOP,CSMT,1111111,2A|3A|SL,42.0
+12115,Siddheshwar Superfast Express,सिद्धेश्वर सुपरफास्ट एक्सप्रेस,Superfast,CSMT,SUR,1111111,1A|2A|3A|SL,57.0
+12116,Solapur CSMT Siddheshwar Express,सोलापुर सीएसएमटी सिद्धेश्वर एक्सप्रेस,Superfast,SUR,CSMT,1111111,1A|2A|3A|SL,57.0
+12139,Sewagram Superfast Express,सेवाग्राम सुपरफास्ट एक्सप्रेस,Superfast,CSMT,NGP,1111111,1A|2A|3A|SL,55.0
+12140,Nagpur CSMT Sewagram Express,नागपुर सीएसएमटी सेवाग्राम एक्सप्रेस,Superfast,NGP,CSMT,1111111,1A|2A|3A|SL,55.0
+12105,Vidarbha Superfast Express,विदर्भ सुपरफास्ट एक्सप्रेस,Superfast,CSMT,G,1111111,1A|2A|3A|SL,60.0
+12106,Gondia CSMT Vidarbha Express,गोंदिया सीएसएमटी विदर्भ एक्सप्रेस,Superfast,G,CSMT,1111111,1A|2A|3A|SL,60.0
+12111,CSMT Amravati Superfast Express,सीएसएमटी अमरावती सुपरफास्ट एक्सप्रेस,Superfast,CSMT,AMI,1111111,1A|2A|3A|SL,58.0
+12112,Amravati CSMT Superfast Express,अमरावती सीएसएमटी सुपरफास्ट एक्सप्रेस,Superfast,AMI,CSMT,1111111,1A|2A|3A|SL,58.0
+17057,Devagiri Express,देवगिरी एक्सप्रेस,Express,CSMT,SC,1111111,1A|2A|3A|SL,51.0
+17058,Secunderabad CSMT Devagiri Express,सिकंदराबाद सीएसएमटी देवगिरी एक्सप्रेस,Express,SC,CSMT,1111111,1A|2A|3A|SL,51.0
+12071,CSMT Jalna Jan Shatabdi Express,सीएसएमटी जालना जन शताब्दी एक्सप्रेस,Jan Shatabdi,CSMT,J,1111111,CC|2S,62.0
+12072,Jalna CSMT Jan Shatabdi Express,जालना सीएसएमटी जन शताब्दी एक्सप्रेस,Jan Shatabdi,J,CSMT,1111111,CC|2S,62.0
+17617,Tapovan Express,तपोवन एक्सप्रेस,Express,CSMT,NED,1111111,CC|2S,52.0
+17618,Nanded CSMT Tapovan Express,नांदेड़ सीएसएमटी तपोवन एक्सप्रेस,Express,NED,CSMT,1111111,CC|2S,52.0
+12113,Pune Nagpur Garib Rath Express,पुणे नागपुर गरीब रथ एक्सप्रेस,Garib Rath,PUNE,NGP,1010010,3A,58.0
+12114,Nagpur Pune Garib Rath Express,नागपुर पुणे गरीब रथ एक्सप्रेस,Garib Rath,NGP,PUNE,0101001,3A,58.0
+12135,Pune Nagpur Superfast Express,पुणे नागपुर सुपरफास्ट एक्सप्रेस,Superfast,PUNE,NGP,0101001,2A|3A|SL,56.0
+12136,Nagpur Pune Superfast Express,नागपुर पुणे सुपरफास्ट एक्सप्रेस,Superfast,NGP,PUNE,1010010,2A|3A|SL,56.0
+11039,Maharashtra Express,महाराष्ट्र एक्सप्रेस,Express,KOP,G,1111111,2A|3A|SL,47.0
+11040,Gondia Kolhapur Maharashtra Express,गोंदिया कोल्हापुर महाराष्ट्र एक्सप्रेस,Express,G,KOP,1111111,2A|3A|SL,47.0
+12051,CSMT Madgaon Jan Shatabdi Express,सीएसएमटी मडगांव जन शताब्दी एक्सप्रेस,Jan Shatabdi,CSMT,MAO,1111111,CC|2S,64.0
+12052,Madgaon CSMT Jan Shatabdi Express,मडगांव सीएसएमटी जन शताब्दी एक्सप्रेस,Jan Shatabdi,MAO,CSMT,1111111,CC|2S,64.0
+10103,Mandovi Express,मांडवी एक्सप्रेस,Express,CSMT,MAO,1111111,1A|2A|3A|SL,51.0
+10104,Madgaon CSMT Mandovi Express,मडगांव सीएसएमटी मांडवी एक्सप्रेस,Express,MAO,CSMT,1111111,1A|2A|3A|SL,51.0
+10111,Konkan Kanya Express,कोंकण कन्या एक्सप्रेस,Express,CSMT,MAO,1111111,1A|2A|3A|SL,54.0
+10112,Madgaon CSMT Konkan Kanya Express,मडगांव सीएसएमटी कोंकण कन्या एक्सप्रेस,Express,MAO,CSMT,1111111,1A|2A|3A|SL,54.0
+12109,Panchavati Express,पंचवटी एक्सप्रेस,Superfast,CSMT,MMR,1111111,CC|2S,58.0
+12110,Manmad CSMT Panchavati Express,मनमाड सीएसएमटी पंचवटी एक्सप्रेस,Superfast,MMR,CSMT,1111111,CC|2S,58.0
+12931,Mumbai Central Ahmedabad Double Decker,मुंबई सेंट्रल अहमदाबाद डबल डेकर,Superfast,BCT,ADI,1111110,CC,71.0
+12932,Ahmedabad Mumbai Central Double Decker,अहमदाबाद मुंबई सेंट्रल डबल डेकर,Superfast,ADI,BCT,1111110,CC,71.0
+12933,Karnavati Express,कर्णावती एक्सप्रेस,Superfast,BCT,ADI,1111111,CC|2S,69.0
+12934,Ahmedabad Mumbai Central Karnavati Express,अहमदाबाद मुंबई सेंट्रल कर्णावती एक्सप्रेस,Superfast,ADI,BCT,1111111,CC|2S,69.0
+19323,Indore Bhopal Intercity Express,इंदौर भोपाल इंटरसिटी एक्सप्रेस,Express,INDB,BPL,1111111,CC|2S,53.0
+19324,Bhopal Indore Intercity Express,भोपाल इंदौर इंटरसिटी एक्सप्रेस,Express,BPL,INDB,1111111,CC|2S,53.0
+12185,Rewanchal Express,रेवांचल एक्सप्रेस,Superfast,RKMP,REWA,1111111,1A|2A|3A|SL,58.0
+12186,Rewa Rani Kamalapati Rewanchal Express,रीवा रानी कमलापति रेवांचल एक्सप्रेस,Superfast,REWA,RKMP,1111111,1A|2A|3A|SL,58.0
