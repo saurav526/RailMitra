@@ -251,3 +251,30 @@ The data pipeline in `data/pipeline/` transforms curated Indian Railways CSV dat
 
 - **Multilingual Intent NLU (`ml/nlu_training/`)**: Synthetic + curated dataset generators (`generate_dataset_en.py`, `generate_multilingual_data.py`), classifier training (`train_intent.py`), and evaluation (`evaluate.py`). Verified evaluation benchmarks achieve **0.9553 macro-F1** on English and **1.0000 macro-F1** across Hindi, Hinglish, Marathi, and Marathi-Latin fixtures.
 - **Delay Prediction (`ml/delay_prediction/`)**: Modular feature engineering (`features.py`), model training (`train.py`), and inference (`predict.py`) for route-aware ETA estimation.
+
+---
+
+## Testing & Quality Assurance
+
+RailMitra ships with automated unit, integration, multilingual NLU, frontend, and end-to-end smoke suites designed to run both inside Docker and fully offline via SQLite + in-memory Redis.
+
+```bash
+# Backend unit & integration tests with coverage
+python -m pytest backend/tests -v --cov=app --cov=workers --cov-report=term-missing
+
+# End-to-end smoke suite (offline in-process mode — no Docker required)
+python scripts/smoke_test.py --in-process
+
+# End-to-end smoke suite against a live Docker Compose / Nginx stack
+python scripts/smoke_test.py --base-url http://localhost:8000 --frontend-url http://localhost
+
+# Static analysis & linting (Python Ruff + Frontend Vitest / ESLint)
+python -m ruff check backend data ml
+cd frontend && npm test && npm run build
+```
+
+### Continuous Integration (`.github/workflows/`)
+
+- **`ci.yml`**: Runs Ruff correctness checks across `backend/`, `data/`, and `ml/`, executes the backend `pytest` suite, and verifies the React/Vite frontend tests and production bundle.
+- **`validate-data.yml`**: Validates raw CSV schemas, station/train cross-references, and route graph generation on dataset updates.
+- **`deploy.yml`**: Production container build and deployment workflow.
