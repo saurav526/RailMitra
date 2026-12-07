@@ -1,7 +1,6 @@
 ﻿"""Redis cache service for live train status with stale fallback and single-flight locking."""
 
 import asyncio
-import json
 import time
 from collections.abc import AsyncIterator
 from contextlib import asynccontextmanager
