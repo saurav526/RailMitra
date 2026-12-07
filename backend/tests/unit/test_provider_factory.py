@@ -3,7 +3,7 @@
 import asyncio
 from datetime import date
 
-from app.providers.base import LiveDataProvider, ProviderUnavailable, RateLimited
+from app.providers.base import LiveDataProvider, RateLimited
 from app.providers.provider_factory import CircuitBreaker, ProviderChain
 from app.schemas.train import RunningStatusDetail
 from app.utils.time_utils import now_ist
