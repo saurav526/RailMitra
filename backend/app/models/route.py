@@ -1,6 +1,11 @@
 ﻿"""Route stop SQLAlchemy ORM model (local IST wall-clock times + day_offset)."""
 
 from datetime import time
+from typing import TYPE_CHECKING
+
+if TYPE_CHECKING:
+    from app.models.station import Station
+    from app.models.train import Train
 
 from sqlalchemy import Float, ForeignKey, Index, Integer, String, Time, UniqueConstraint
 from sqlalchemy.orm import Mapped, mapped_column, relationship
