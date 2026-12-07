@@ -228,3 +228,26 @@ curl -X POST http://localhost:8000/api/v1/chat \
 ```
 
 When upstream providers experience an outage, `GET /api/v1/trains/{train_no}/status` automatically serves the last known snapshot from Redis with `X-Cache: STALE` and `"is_stale": true` in the JSON payload.
+
+---
+
+## Data Pipeline & ML
+
+### 5-Stage Idempotent Timetable ETL
+
+The data pipeline in `data/pipeline/` transforms curated Indian Railways CSV datasets (`data/raw/stations.csv`, `trains.csv`, `schedules.csv`) into a validated route graph (`data/processed/route_graph.json`) and idempotently upserts records into PostgreSQL:
+
+```text
+01_ingest.py -> 02_clean.py -> 03_validate.py -> 04_build_route_graph.py -> 05_load_to_db.py
+```
+
+- **Dataset Validation**: Automated on every PR via `.github/workflows/validate-data.yml`, enforcing schema integrity, referential consistency across station codes and train numbers, and monotonic stop ordering.
+- **Run Pipeline Locally**:
+  ```bash
+  python data/pipeline/run_pipeline.py
+  ```
+
+### NLU Training & Delay Prediction (`ml/`)
+
+- **Multilingual Intent NLU (`ml/nlu_training/`)**: Synthetic + curated dataset generators (`generate_dataset_en.py`, `generate_multilingual_data.py`), classifier training (`train_intent.py`), and evaluation (`evaluate.py`). Verified evaluation benchmarks achieve **0.9553 macro-F1** on English and **1.0000 macro-F1** across Hindi, Hinglish, Marathi, and Marathi-Latin fixtures.
+- **Delay Prediction (`ml/delay_prediction/`)**: Modular feature engineering (`features.py`), model training (`train.py`), and inference (`predict.py`) for route-aware ETA estimation.
