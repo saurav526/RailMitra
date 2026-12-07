@@ -185,3 +185,131 @@ QLN,Kollam Junction,कोल्लम जंक्शन,कोल्लम ज
 TVC,Thiruvananthapuram Central,तिरुवनंतपुरम सेंट्रल,तिरुवनंतपुरम सेंट्रल,Kerala,SR,8.4875,76.9525,true
 CLT,Kozhikode,कोझीकोड,कोझिकोड,Kerala,SR,11.247,75.7804,false
 CAN,Kannur,कन्नूर,कन्नूर,Kerala,SR,11.8745,75.3704,false
+SVJR,Shivajinagar,शिवाजीनगर,शिवाजीनगर,Maharashtra,CR,18.5320,73.8510,false
+KWV,Kurduvadi Junction,कुर्डुवाडी जंक्शन,कुर्डुवाडी जंक्शन,Maharashtra,CR,18.0884,75.4307,true
+KRD,Karad,कराड,कराड,Maharashtra,CR,17.2891,74.2255,false
+SLI,Sangli,सांगली,सांगली,Maharashtra,CR,16.8601,74.5736,false
+ANG,Ahmednagar,अहमदनगर,अहमदनगर,Maharashtra,CR,19.0836,74.7160,false
+BAP,Belapur,बेलापुर,बेलापूर,Maharashtra,CR,19.5675,74.6611,false
+KPG,Kopargaon,कोपरगांव,कोपरगाव,Maharashtra,CR,19.8950,74.4770,false
+SNSI,Sainagar Shirdi,साईनगर शिरडी,साईनगर शिर्डी,Maharashtra,CR,19.7764,74.4961,false
+CSN,Chalisgaon Junction,चालीसगांव जंक्शन,चाळीसगाव जंक्शन,Maharashtra,CR,20.4606,75.0029,true
+MKU,Malkapur,मलकापुर,मलकापूर,Maharashtra,CR,20.8870,76.2008,false
+SEG,Shegaon,शेगांव,शेगाव,Maharashtra,CR,20.7931,76.6976,false
+MZR,Murtizapur Junction,मुर्तिजापुर जंक्शन,मूर्तिजापूर जंक्शन,Maharashtra,CR,20.7310,77.3596,true
+AMI,Amravati,अमरावती,अमरावती,Maharashtra,CR,20.9320,77.7523,false
+DMN,Dhamangaon,धामणगांव,धामणगाव,Maharashtra,CR,20.7918,78.1333,false
+WR,Wardha Junction,वर्धा जंक्शन,वर्धा जंक्शन,Maharashtra,CR,20.7319,78.6004,true
+SEGM,Sewagram Junction,सेवाग्राम जंक्शन,सेवाग्राम जंक्शन,Maharashtra,CR,20.7453,78.6410,true
+CD,Chandrapur,चंद्रपुर,चंद्रपूर,Maharashtra,CR,19.9563,79.2961,false
+J,Jalna,जालना,जालना,Maharashtra,SCR,19.8256,75.8878,false
+PBN,Parbhani Junction,परभणी जंक्शन,परभणी जंक्शन,Maharashtra,SCR,19.2608,76.7748,true
+PAU,Purna Junction,पूर्णा जंक्शन,पूर्णा जंक्शन,Maharashtra,SCR,19.1778,77.0308,true
+LUR,Latur,लातूर,लातूर,Maharashtra,CR,18.4148,76.5784,false
+OSMD,Osmanabad,उस्मानाबाद,धाराशिव,Maharashtra,CR,18.2100,76.0419,false
+ROHA,Roha,रोहा,रोहा,Maharashtra,CR,18.4369,73.1225,true
+CHI,Chiplun,चिपलून,चिपळूण,Maharashtra,KR,17.5323,73.5290,false
+KKW,Kankavali,कणकवली,कणकवली,Maharashtra,KR,16.2654,73.7042,false
+KUDL,Kudal,कुडाल,कुडाळ,Maharashtra,KR,16.0135,73.6946,false
+KRMI,Karmali,करमली,करमळी,Goa,KR,15.4955,73.9277,false
+SGO,Saugor,सागर,सागर,Madhya Pradesh,WCR,23.8388,78.7378,false
+DMO,Damoh,दमोह,दमोह,Madhya Pradesh,WCR,23.8323,79.4421,false
+REWA,Rewa,रीवा,रीवा,Madhya Pradesh,WCR,24.5362,81.3037,false
+BZU,Betul,बैतूल,बैतूल,Madhya Pradesh,CR,21.9010,77.8961,false
+KNW,Khandwa Junction,खंडवा जंक्शन,खंडवा जंक्शन,Madhya Pradesh,CR,21.8257,76.3526,true
+BAU,Burhanpur,बुरहानपुर,बुरहानपूर,Madhya Pradesh,CR,21.3104,76.2300,false
+DWX,Dewas Junction,देवास जंक्शन,देवास जंक्शन,Madhya Pradesh,WR,22.9676,76.0534,true
+MKC,Maksi Junction,मक्सी जंक्शन,मक्सी जंक्शन,Madhya Pradesh,WR,23.2610,76.1536,true
+GUNA,Guna Junction,गुना जंक्शन,गुना जंक्शन,Madhya Pradesh,WCR,24.6465,77.3113,true
+RJN,Rajnandgaon,राजनांदगांव,राजनांदगाव,Chhattisgarh,SECR,21.0972,81.0282,false
+RIG,Raigarh,रायगढ़,रायगड,Chhattisgarh,SECR,21.8974,83.3950,false
+KRBA,Korba,कोरबा,कोरबा,Chhattisgarh,SECR,22.3595,82.7501,false
+CPH,Champa Junction,चांपा जंक्शन,चांपा जंक्शन,Chhattisgarh,SECR,22.0357,82.6518,true
+USL,Uslapur,उसलापुर,उसलापूर,Chhattisgarh,SECR,22.0942,82.1112,false
+JUC,Jalandhar City Junction,जालंधर सिटी जंक्शन,जालंधर सिटी जंक्शन,Punjab,NR,31.3316,75.5937,true
+KLK,Kalka,कालका,कालका,Haryana,NR,30.8364,76.9325,false
+FZR,Firozpur Cantt Junction,फिरोजपुर कैंट जंक्शन,फिरोजपूर कॅन्ट जंक्शन,Punjab,NR,30.9255,74.6143,true
+BTI,Bathinda Junction,बठिंडा जंक्शन,भटिंडा जंक्शन,Punjab,NR,30.2096,74.9369,true
+KUN,Karnal,करनाल,कर्नाल,Haryana,NR,29.6857,76.9905,false
+ROK,Rohtak Junction,रोहतक जंक्शन,रोहतक जंक्शन,Haryana,NR,28.8955,76.5796,true
+HSR,Hisar Junction,हिसार जंक्शन,हिसार जंक्शन,Haryana,NWR,29.1539,75.7229,true
+RE,Rewari Junction,रेवाड़ी जंक्शन,रेवाडी जंक्शन,Haryana,NWR,28.1990,76.6150,true
+FDB,Faridabad,फरीदाबाद,फरिदाबाद,Haryana,NR,28.4089,77.3178,false
+MTC,Meerut City Junction,मेरठ सिटी जंक्शन,मेरठ सिटी जंक्शन,Uttar Pradesh,NR,28.9845,77.6762,true
+KGM,Kathgodam,काठगोदाम,काठगोदाम,Uttarakhand,NER,29.2610,79.5468,false
+SPN,Shahjahanpur,शाहजहांपुर,शाहजहांपूर,Uttar Pradesh,NR,27.8804,79.9109,false
+LJN,Lucknow Junction NER,लखनऊ जंक्शन,लखनऊ जंक्शन,Uttar Pradesh,NER,26.8315,80.9165,true
+AYC,Ayodhya Cantt,अयोध्या कैंट,अयोध्या कॅन्ट,Uttar Pradesh,NR,26.7745,82.1380,true
+GNC,Gandhinagar Capital,गांधीनगर कैपिटल,गांधीनगर कॅपिटल,Gujarat,WR,23.2225,72.6285,false
+DWK,Dwarka,द्वारका,द्वारका,Gujarat,WR,22.2442,68.9685,false
+BHUJ,Bhuj,भुज,भुज,Gujarat,WR,23.2420,69.6669,false
+VRL,Veraval Junction,वेरावल जंक्शन,वेरावल जंक्शन,Gujarat,WR,20.9159,70.3629,true
+ND,Nadiad Junction,नडियाद जंक्शन,नडियाद जंक्शन,Gujarat,WR,22.6916,72.8634,true
+NVS,Navsari,नवसारी,नवसारी,Gujarat,WR,20.9467,72.9520,false
+GDA,Godhra Junction,गोधरा जंक्शन,गोधरा जंक्शन,Gujarat,WR,22.7788,73.6143,true
+DHD,Dahod,दाहोद,दाहोद,Gujarat,WR,22.8396,74.2531,false
+NAD,Nagda Junction,नागदा जंक्शन,नागदा जंक्शन,Madhya Pradesh,WR,23.4581,75.4175,true
+COR,Chittaurgarh Junction,चित्तौड़गढ़ जंक्शन,चित्तोडगड जंक्शन,Rajasthan,WR,24.8799,74.6230,true
+BHL,Bhilwara,भीलवाड़ा,भिलवाडा,Rajasthan,NWR,25.3407,74.6313,false
+JSM,Jaisalmer,जैसलमेर,जैसलमेर,Rajasthan,NWR,26.9157,70.9083,false
+DNR,Danapur,दानापुर,दानापूर,Bihar,ECR,25.5818,85.0431,false
+PPTA,Patliputra Junction,पाटलिपुत्र जंक्शन,पाटलिपुत्र जंक्शन,Bihar,ECR,25.6290,85.0694,true
+ARA,Ara Junction,आरा जंक्शन,आरा जंक्शन,Bihar,ECR,25.5469,84.6615,true
+BXR,Buxar,बक्सर,बक्सर,Bihar,ECR,25.5629,83.9806,false
+SPJ,Samastipur Junction,समस्तीपुर जंक्शन,समस्तीपूर जंक्शन,Bihar,ECR,25.8622,85.7810,true
+JYG,Jaynagar,जयनगर,जयनगर,Bihar,ECR,26.5919,86.1380,false
+SHC,Saharsa Junction,सहरसा जंक्शन,सहरसा जंक्शन,Bihar,ECR,25.8800,86.5960,true
+KQR,Koderma Junction,कोडरमा जंक्शन,कोडरमा जंक्शन,Jharkhand,ECR,24.4676,85.5936,true
+CPR,Chhapra Junction,छपरा जंक्शन,छपरा जंक्शन,Bihar,NER,25.7848,84.7495,true
+SV,Siwan Junction,सीवान जंक्शन,सीवान जंक्शन,Bihar,NER,26.2243,84.3600,true
+BUI,Ballia,बलिया,बलिया,Uttar Pradesh,NER,25.7600,84.1497,false
+GCT,Ghazipur City,गाजीपुर सिटी,गाझीपूर सिटी,Uttar Pradesh,NER,25.5878,83.5783,false
+MAU,Mau Junction,मऊ जंक्शन,मऊ जंक्शन,Uttar Pradesh,NER,25.9417,83.5611,true
+AMH,Azamgarh,आजमगढ़,आझमगड,Uttar Pradesh,NER,26.0674,83.1836,false
+JNU,Jaunpur Junction,जौनपुर जंक्शन,जौनपूर जंक्शन,Uttar Pradesh,NR,25.7536,82.6869,true
+SLN,Sultanpur Junction,सुल्तानपुर जंक्शन,सुलतानपूर जंक्शन,Uttar Pradesh,NR,26.2648,82.0727,true
+PBH,Pratapgarh Junction,प्रतापगढ़ जंक्शन,प्रतापगड जंक्शन,Uttar Pradesh,NR,25.8971,81.9453,true
+RBL,Rae Bareli Junction,रायबरेली जंक्शन,रायबरेली जंक्शन,Uttar Pradesh,NR,26.2210,81.2400,true
+MZP,Mirzapur,मिर्जापुर,मिर्झापूर,Uttar Pradesh,NCR,25.1337,82.5644,false
+MKP,Manikpur Junction,मानिकपुर जंक्शन,माणिकपूर जंक्शन,Uttar Pradesh,NCR,25.0510,81.0931,true
+BNDA,Banda Junction,बांदा जंक्शन,बांदा जंक्शन,Uttar Pradesh,NCR,25.4776,80.3395,true
+RNY,Rangiya Junction,रंगिया जंक्शन,रंगिया जंक्शन,Assam,NFR,26.4408,91.6177,true
+NBQ,New Bongaigaon Junction,न्यू बोंगाईगांव जंक्शन,न्यू बोंगाईगाव जंक्शन,Assam,NFR,26.4730,90.5380,true
+DMV,Dimapur,दीमापुर,दिमापूर,Nagaland,NFR,25.9091,93.7266,false
+MXN,Mariani Junction,मरिआनी जंक्शन,मरिआनी जंक्शन,Assam,NFR,26.6540,94.3168,true
+NTSK,New Tinsukia Junction,न्यू तिनसुकिया जंक्शन,न्यू तिनसुकिया जंक्शन,Assam,NFR,27.4923,95.3600,true
+SCL,Silchar,सिलचर,सिलचर,Assam,NFR,24.8333,92.7789,false
+NCB,New Cooch Behar,न्यू कूच बिहार,न्यू कूच बिहार,West Bengal,NFR,26.3514,89.4765,true
+APDJ,Alipurduar Junction,अलीपुरद्वार जंक्शन,अलिपूरद्वार जंक्शन,West Bengal,NFR,26.5194,89.5326,true
+RPH,Rampurhat Junction,रामपुरहाट जंक्शन,रामपूरहाट जंक्शन,West Bengal,ER,24.1748,87.7784,true
+BHP,Bolpur Shantiniketan,बोलपुर शांतिनिकेतन,बोलपूर शांतिनिकेतन,West Bengal,ER,23.6687,87.6900,false
+BHC,Bhadrak,भद्रक,भद्रक,Odisha,ECoR,21.0574,86.5156,false
+JJKR,Jajpur Keonjhar Road,जाजपुर क्योंझर रोड,जाजपूर क्योंझर रोड,Odisha,ECoR,20.9461,86.1228,false
+RGDA,Rayagada,रायगड़ा,रायगडा,Odisha,ECoR,19.1712,83.4163,false
+ALLP,Alappuzha,अलप्पुझा,अलप्पुझा,Kerala,SR,9.4981,76.3220,false
+KYJ,Kayamkulam Junction,कायमकुलम जंक्शन,कायमकुलम जंक्शन,Kerala,SR,9.1753,76.5137,true
+CNGR,Chengannur,चेंगन्नूर,चेंगन्नूर,Kerala,SR,9.3183,76.6129,false
+KGQ,Kasaragod,कासरगोड,कासरगोड,Kerala,SR,12.4996,74.9869,false
+TIR,Tirur,तिरूर,तिरूर,Kerala,SR,10.9167,75.9218,false
+TUP,Tiruppur,तिरुप्पुर,तिरुप्पूर,Tamil Nadu,SR,11.1085,77.3411,false
+DG,Dindigul Junction,डिंडीगुल जंक्शन,डिंडीगुल जंक्शन,Tamil Nadu,SR,10.3624,77.9810,true
+VM,Villupuram Junction,विल्लुपुरम जंक्शन,विल्लुपुरम जंक्शन,Tamil Nadu,SR,11.9401,79.5008,true
+VRI,Vriddhachalam Junction,वृद्धाचलम जंक्शन,वृद्धाचलम जंक्शन,Tamil Nadu,SR,11.5197,79.3144,true
+TJ,Thanjavur Junction,तंजावुर जंक्शन,तंजावूर जंक्शन,Tamil Nadu,SR,10.7790,79.1378,true
+KJM,Krishnarajapuram,कृष्णराजपुरम,कृष्णराजपुरम,Karnataka,SWR,13.0005,77.6752,false
+BWT,Bangarapet Junction,बंगारपेट जंक्शन,बंगारपेट जंक्शन,Karnataka,SWR,12.9908,78.1795,true
+DVG,Davangere,दावणगेरे,दावणगेरे,Karnataka,SWR,14.4644,75.9218,false
+ASK,Arsikere Junction,अरसीकेरे जंक्शन,अरसीकेरे जंक्शन,Karnataka,SWR,13.3140,76.2564,true
+RC,Raichur Junction,रायचूर जंक्शन,रायचूर जंक्शन,Karnataka,SCR,16.1973,77.3458,true
+OGL,Ongole,ओंगोल,ओंगोल,Andhra Pradesh,SCR,15.5057,80.0499,false
+TEL,Tenali Junction,तेनाली जंक्शन,तेनाली जंक्शन,Andhra Pradesh,SCR,16.2428,80.6400,true
+EE,Eluru,एलुरु,एलुरु,Andhra Pradesh,SCR,16.7107,81.0952,false
+SLO,Samalkot Junction,सामलकोट जंक्शन,सामलकोट जंक्शन,Andhra Pradesh,SCR,17.0528,82.1725,true
+TBM,Tambaram,तांबरम,तांबरम,Tamil Nadu,SR,12.9259,80.1180,false
+NCJ,Nagercoil Junction,नागरकोइल जंक्शन,नागरकोइल जंक्शन,Tamil Nadu,SR,8.1657,77.4414,true
+RMM,Rameswaram,रामेश्वरम,रामेश्वरम,Tamil Nadu,SR,9.2827,79.3106,false
+SRR,Shoranur Junction,शोरनूर जंक्शन,शोरनूर जंक्शन,Kerala,SR,10.7582,76.2695,true
+UD,Udupi,उडुपी,उडुपी,Karnataka,KR,13.3323,74.7697,false
+KAWR,Karwar,कारवार,कारवार,Karnataka,KR,14.8126,74.1620,false
+VZM,Vizianagaram Junction,विजयनगरम जंक्शन,विजयनगरम जंक्शन,Andhra Pradesh,ECoR,18.1166,83.4000,true
+SHM,Shalimar,शालीमार,शालीमार,West Bengal,SER,22.5567,88.3168,false
