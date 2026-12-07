@@ -149,3 +149,50 @@ RailMitra/
 ├── docs/                    # Architecture, API spec, channels, LLM setup, audit report & open items
 └── .github/workflows/       # CI, dataset validation, and deployment pipelines
 ```
+
+---
+
+## Quick Start
+
+### Prerequisites
+
+- **Docker Desktop** (or Docker Engine + Compose v2)
+- **Python 3.11+** (for local scripts, ML pipelines, and in-process smoke tests)
+- **Node.js 20+** (optional, for standalone frontend development)
+
+### macOS / Linux
+
+```bash
+git clone https://github.com/saurav526/RailMitra.git
+cd RailMitra
+
+cp .env.example .env
+docker compose up --build -d
+make seed
+curl http://localhost:8000/api/v1/health
+```
+
+### Windows (Command Prompt / PowerShell)
+
+> **OneDrive Note**: Avoid cloning inside a OneDrive-synced directory, which can trigger `EPERM` file-locking errors during `npm install` or Docker volume mounts. Use a local path such as `C:\dev\RailMitra`.
+
+```bat
+copy .env.example .env
+scripts\up.bat
+scripts\seed.bat
+python scripts\smoke_test.py
+```
+
+PowerShell equivalents (`scripts\up.ps1`, `scripts\down.ps1`, `scripts\seed.ps1`, `scripts\test.ps1`, `scripts\lint.ps1`, `scripts\logs.ps1`, and `scripts\reset-db.ps1`) are also provided.
+
+### Interactive Demo Walkthrough
+
+1. Open the PWA at `http://localhost` (via Nginx) or `http://localhost:5173` (Vite dev server).
+2. Try multilingual queries directly in the chat window:
+   - **English**: `"Where is 12951 now?"` or `"When will 12951 reach Surat?"`
+   - **Hinglish**: `"Mumbai Rajdhani kitni late hai?"`
+   - **Hindi**: `"१२९५१ कहाँ है?"`
+   - **Marathi**: `"12951 आता कुठे आहे?"`
+3. Open **Track Train** to inspect the station-by-station timeline and click **Show Live Map**.
+4. Open **Station Board** and search `PUNE` to view upcoming departures and arrivals.
+5. Tear down the local stack anytime with `make down` (macOS/Linux) or `scripts\down.bat` (Windows).
