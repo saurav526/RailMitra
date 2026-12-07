@@ -1,6 +1,6 @@
 {
   "version": "2.0.0-multilingual",
-  "trained_at": "2026-12-03T18:54:26.047891+00:00",
+  "trained_at": "2026-12-07T16:17:45.797414+00:00",
   "total_samples": 3315,
   "train_samples": 2652,
   "eval_samples": 663,

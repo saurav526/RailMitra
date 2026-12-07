@@ -175,9 +175,21 @@ class MockLiveDataProvider(LiveDataProvider):
         stops = spec.stops
         total_distance = stops[-1].distance_km
 
-        # Build scheduled times for every stop
+        # Build scheduled times for every stop (overnight halts record day_offset on departure day)
         sched_arrs: list[datetime | None] = [
-            to_ist_datetime(start_date, s.arrival_time, s.day_offset) if s.arrival_time else None
+            to_ist_datetime(
+                start_date,
+                s.arrival_time,
+                s.day_offset - 1
+                if (
+                    s.departure_time is not None
+                    and s.departure_time < s.arrival_time
+                    and s.day_offset > 0
+                )
+                else s.day_offset,
+            )
+            if s.arrival_time
+            else None
             for s in stops
         ]
         sched_deps: list[datetime | None] = [

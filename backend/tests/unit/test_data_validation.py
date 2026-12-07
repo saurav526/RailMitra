@@ -117,3 +117,131 @@ def test_catches_lat_lon_outside_india() -> None:
     report = validate_mod.validate_dataframes(stations, trains, schedules)
     assert report["valid"] is False
     assert any("bounding box" in e.lower() for e in report["errors"])
+
+
+def test_allows_valid_overnight_halt() -> None:
+    stations, trains, _ = _base_valid_frames()
+    stations = pd.concat(
+        [
+            stations,
+            pd.DataFrame(
+                [
+                    {
+                        "code": "KOP",
+                        "name": "Kolhapur",
+                        "state": "Maharashtra",
+                        "zone": "CR",
+                        "latitude": 16.705,
+                        "longitude": 74.2433,
+                        "is_junction": False,
+                    }
+                ]
+            ),
+        ],
+        ignore_index=True,
+    )
+    trains.loc[0, "destination_code"] = "KOP"
+    schedules = pd.DataFrame(
+        [
+            {
+                "train_number": "12123",
+                "stop_sequence": 1,
+                "station_code": "CSMT",
+                "arrival_time": None,
+                "departure_time": "20:20",
+                "day_offset": 0,
+                "distance_km": 0.0,
+                "halt_minutes": 0,
+                "default_platform": "12",
+            },
+            {
+                "train_number": "12123",
+                "stop_sequence": 2,
+                "station_code": "PUNE",
+                "arrival_time": "23:55",
+                "departure_time": "00:05",
+                "day_offset": 1,
+                "distance_km": 192.0,
+                "halt_minutes": 10,
+                "default_platform": "1",
+            },
+            {
+                "train_number": "12123",
+                "stop_sequence": 3,
+                "station_code": "KOP",
+                "arrival_time": "07:20",
+                "departure_time": None,
+                "day_offset": 1,
+                "distance_km": 518.0,
+                "halt_minutes": 0,
+                "default_platform": "1",
+            },
+        ]
+    )
+    report = validate_mod.validate_dataframes(stations, trains, schedules)
+    assert report["valid"] is True
+    assert report["error_count"] == 0
+
+
+def test_catches_invalid_departure_before_arrival_within_stop() -> None:
+    stations, trains, _ = _base_valid_frames()
+    stations = pd.concat(
+        [
+            stations,
+            pd.DataFrame(
+                [
+                    {
+                        "code": "KOP",
+                        "name": "Kolhapur",
+                        "state": "Maharashtra",
+                        "zone": "CR",
+                        "latitude": 16.705,
+                        "longitude": 74.2433,
+                        "is_junction": False,
+                    }
+                ]
+            ),
+        ],
+        ignore_index=True,
+    )
+    trains.loc[0, "destination_code"] = "KOP"
+    schedules = pd.DataFrame(
+        [
+            {
+                "train_number": "12123",
+                "stop_sequence": 1,
+                "station_code": "CSMT",
+                "arrival_time": None,
+                "departure_time": "10:00",
+                "day_offset": 0,
+                "distance_km": 0.0,
+                "halt_minutes": 0,
+                "default_platform": "1",
+            },
+            {
+                "train_number": "12123",
+                "stop_sequence": 2,
+                "station_code": "PUNE",
+                "arrival_time": "14:00",
+                "departure_time": "12:00",
+                "day_offset": 0,
+                "distance_km": 192.0,
+                "halt_minutes": 5,
+                "default_platform": "1",
+            },
+            {
+                "train_number": "12123",
+                "stop_sequence": 3,
+                "station_code": "KOP",
+                "arrival_time": "20:00",
+                "departure_time": None,
+                "day_offset": 0,
+                "distance_km": 518.0,
+                "halt_minutes": 0,
+                "default_platform": "1",
+            },
+        ]
+    )
+    report = validate_mod.validate_dataframes(stations, trains, schedules)
+    assert report["valid"] is False
+    assert any("departure 12:00 < arrival 14:00" in e for e in report["errors"])

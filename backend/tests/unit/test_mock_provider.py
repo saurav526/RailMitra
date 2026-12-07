@@ -117,3 +117,26 @@ def test_force_cancel_and_outage() -> None:
         raise AssertionError("Expected ProviderUnavailable")
     except ProviderUnavailable:
         pass
+
+
+def test_overnight_halt_arrival_occurs_on_prior_day() -> None:
+    spec = MockTrainSpec(
+        number="17411",
+        name="Mahalaxmi Express",
+        runs_on="1111111",
+        stops=[
+            MockStopSpec(1, "CSMT", "Mumbai CSMT", None, time(20, 20), 0, 0.0, 0, "12"),
+            MockStopSpec(2, "PUNE", "Pune Junction", time(23, 55), time(0, 5), 1, 192.0, 10, "1"),
+            MockStopSpec(3, "KOP", "Kolhapur", time(7, 20), None, 1, 518.0, 0, "1"),
+        ],
+    )
+    start = date(2026, 12, 3)
+    p = _make_provider(spec, datetime(2026, 12, 4, 1, 0, tzinfo=IST))
+    p.force_delay("17411", 0)
+    res = asyncio.run(p.get_live_status("17411", start))
+    pune_ev = res.stations[1]
+    assert pune_ev.scheduled_arrival is not None
+    assert pune_ev.scheduled_departure is not None
+    assert pune_ev.scheduled_arrival.date() == date(2026, 12, 3)
+    assert pune_ev.scheduled_departure.date() == date(2026, 12, 4)
+    assert pune_ev.scheduled_arrival < pune_ev.scheduled_departure

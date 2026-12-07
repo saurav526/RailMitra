@@ -5,6 +5,7 @@ on:
     branches: [main]
   pull_request:
     branches: [main]
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -14,6 +15,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       PYTHONPATH: backend:.
+      PYTHONDONTWRITEBYTECODE: "1"
 
     steps:
       - name: Checkout repository
@@ -30,10 +32,19 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           pip install -r backend/requirements.txt
-          pip install ruff pytest-cov
 
       - name: Lint with ruff
         run: ruff check backend data ml
+
+      - name: Prepare and validate datasets
+        run: |
+          python data/pipeline/01_ingest.py
+          python data/pipeline/02_clean.py
+          python data/pipeline/03_validate.py
+          python data/pipeline/04_build_route_graph.py
+
+      - name: Train NLU intent classifier
+        run: python -m ml.nlu_training.train_intent
 
       - name: Run NLU evaluation gate
         run: python -m ml.nlu_training.evaluate
@@ -60,6 +71,12 @@ jobs:
 
       - name: Install dependencies
         run: npm ci
+
+      - name: Lint frontend
+        run: npm run lint
+
+      - name: Run frontend tests
+        run: npm test
 
       - name: Build frontend
         run: npm run build

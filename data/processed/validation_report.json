@@ -1,11 +1,7 @@
 {
-  "valid": false,
-  "error_count": 3,
-  "errors": [
-    "Train 12346 stop MLDT: departure 00:05 < arrival 23:55",
-    "Train 12841 stop BAM: departure 00:00 < arrival 23:55",
-    "Train 17411 stop PUNE: departure 00:05 < arrival 23:55"
-  ],
+  "valid": true,
+  "error_count": 0,
+  "errors": [],
   "summary": {
     "stations": 314,
     "trains": 234,

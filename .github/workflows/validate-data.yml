@@ -8,6 +8,7 @@ on:
       - "data/pipeline/01_ingest.py"
       - "data/pipeline/02_clean.py"
       - "data/pipeline/03_validate.py"
+      - "data/pipeline/04_build_route_graph.py"
       - ".github/workflows/validate-data.yml"
   pull_request:
     branches: [main]
@@ -16,6 +17,7 @@ on:
       - "data/pipeline/01_ingest.py"
       - "data/pipeline/02_clean.py"
       - "data/pipeline/03_validate.py"
+      - "data/pipeline/04_build_route_graph.py"
       - ".github/workflows/validate-data.yml"
   workflow_dispatch:
 
@@ -40,9 +42,7 @@ jobs:
       - name: Install Python dependencies
         run: |
           python -m pip install --upgrade pip
-          if [ -f backend/requirements.txt ]; then
-            pip install -r backend/requirements.txt
-          fi
+          pip install -r backend/requirements.txt
 
       - name: Ingest raw datasets
         run: python data/pipeline/01_ingest.py
@@ -53,10 +53,14 @@ jobs:
       - name: Validate datasets
         run: python data/pipeline/03_validate.py
 
+      - name: Build route graph
+        run: python data/pipeline/04_build_route_graph.py
+
       - name: Upload validation report
-        if: always() && hashFiles('data/processed/validation_report.json') != ''
+        if: always()
         uses: actions/upload-artifact@v4
         with:
           name: validation-report
           path: data/processed/validation_report.json
+          if-no-files-found: ignore
           retention-days: 14

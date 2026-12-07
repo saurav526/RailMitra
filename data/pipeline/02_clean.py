@@ -115,8 +115,12 @@ def clean_data(
             ref_m = arr_m if arr_m is not None else dep_m
             if explicit >= 0:
                 current_day = explicit
-            elif ref_m is not None and prev_min is not None and ref_m < prev_min:
-                current_day += 1
+            else:
+                if ref_m is not None and prev_min is not None and ref_m < prev_min:
+                    current_day += 1
+                # Overnight halt (arr > dep at same stop): store departure day as day_offset
+                if arr_m is not None and dep_m is not None and dep_m < arr_m:
+                    current_day += 1
             resolved_offsets.append(current_day)
             if dep_m is not None:
                 prev_min = dep_m

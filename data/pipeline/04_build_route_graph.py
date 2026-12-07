@@ -24,6 +24,15 @@ def _abs_minutes(time_str: object, day_offset: int) -> int | None:
     return day_offset * 1440 + int(hh) * 60 + int(mm)
 
 
+def _arrival_day_offset(arr_time: object, dep_time: object, day_offset: int) -> int:
+    """Return the arrival day_offset, adjusting for overnight halts (dep < arr)."""
+    arr_min = _abs_minutes(arr_time, 0)
+    dep_min = _abs_minutes(dep_time, 0)
+    if arr_min is not None and dep_min is not None and dep_min < arr_min and day_offset > 0:
+        return day_offset - 1
+    return day_offset
+
+
 def build_route_graph(
     processed_dir: Path = DEFAULT_PROCESSED_DIR,
     dry_run: bool = False,
@@ -57,7 +66,10 @@ def build_route_graph(
             curr = stops.iloc[i]
             nxt = stops.iloc[i + 1]
             dep_min = _abs_minutes(curr["departure_time"], int(curr["day_offset"]))
-            arr_min = _abs_minutes(nxt["arrival_time"], int(nxt["day_offset"]))
+            nxt_arr_day = _arrival_day_offset(
+                nxt["arrival_time"], nxt["departure_time"], int(nxt["day_offset"])
+            )
+            arr_min = _abs_minutes(nxt["arrival_time"], nxt_arr_day)
             duration = (arr_min - dep_min) if (dep_min is not None and arr_min is not None) else 0
             distance = float(nxt["distance_km"]) - float(curr["distance_km"])
 

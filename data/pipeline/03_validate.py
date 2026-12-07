@@ -17,6 +17,37 @@ INDIA_LAT_MIN, INDIA_LAT_MAX = 6.0, 37.5
 INDIA_LON_MIN, INDIA_LON_MAX = 68.0, 97.5
 
 
+MAX_OVERNIGHT_HALT_MINUTES = 360
+
+
+def _resolve_stop_minutes(
+    day: int,
+    arr_m: int | None,
+    dep_m: int | None,
+    halt_minutes: int | None,
+    prev_abs_min: int | None,
+) -> tuple[int | None, int | None]:
+    """Compute absolute (arrival, departure) minutes, supporting overnight halts.
+
+    When a stop arrives before midnight (e.g. 23:55) and departs after midnight
+    (e.g. 00:05) with `day_offset` recorded on the departure day (`day > 0`),
+    arrival belongs to `day - 1` if it follows `prev_abs_min` and has a valid
+    overnight halt duration.
+    """
+    arr_abs = day * 1440 + arr_m if arr_m is not None else None
+    dep_abs = day * 1440 + dep_m if dep_m is not None else None
+
+    if arr_m is not None and dep_m is not None and dep_m < arr_m and day > 0:
+        wrapped_halt = (1440 - arr_m) + dep_m
+        prev_day_arr_abs = (day - 1) * 1440 + arr_m
+        arr_follows_prev = prev_abs_min is None or prev_day_arr_abs >= prev_abs_min
+        halt_consistent = halt_minutes is None or halt_minutes <= 0 or halt_minutes == wrapped_halt
+        if arr_follows_prev and wrapped_halt <= MAX_OVERNIGHT_HALT_MINUTES and halt_consistent:
+            arr_abs = prev_day_arr_abs
+
+    return arr_abs, dep_abs
+
+
 def _time_to_minutes(val: object) -> int | None:
     if val is None or (isinstance(val, float) and pd.isna(val)):
         return None
@@ -108,8 +139,9 @@ def validate_dataframes(
             day = int(row["day_offset"])
             arr_m = _time_to_minutes(row["arrival_time"])
             dep_m = _time_to_minutes(row["departure_time"])
-            arr_abs = day * 1440 + arr_m if arr_m is not None else None
-            dep_abs = day * 1440 + dep_m if dep_m is not None else None
+            raw_halt = row.get("halt_minutes") if hasattr(row, "get") else None
+            halt_min = int(raw_halt) if raw_halt is not None and not pd.isna(raw_halt) else None
+            arr_abs, dep_abs = _resolve_stop_minutes(day, arr_m, dep_m, halt_min, prev_abs_min)
 
             if arr_abs is not None and dep_abs is not None and dep_abs < arr_abs:
                 errors.append(
