@@ -295,3 +295,31 @@ cd frontend && npm test && npm run build
 - **Containerized Stack**: Multi-service `docker-compose.yml` with Nginx edge routing (`infra/nginx/`), FastAPI backend, Celery worker/beat, PostgreSQL 16, and Redis 7.
 - **Kubernetes Manifests**: Production-ready manifests in `infra/k8s/` (`backend-deployment.yaml`, `worker-deployment.yaml`, `redis.yaml`, `ingress.yaml`) wired to `/api/v1/health/ready`.
 - **Monitoring**: Prometheus scrape config (`infra/monitoring/prometheus.yml`) and pre-built Grafana dashboard (`infra/monitoring/grafana_dashboard.json`).
+
+---
+
+## Documentation, Roadmap & License
+
+### Documentation Index
+
+- [`docs/architecture.md`](docs/architecture.md) — Detailed system design and data flows
+- [`docs/api_spec.md`](docs/api_spec.md) — Endpoint contracts and payload schemas
+- [`docs/intents_and_entities.md`](docs/intents_and_entities.md) — NLU taxonomy and slot definitions
+- [`docs/llm_setup.md`](docs/llm_setup.md) — Gemini fallback configuration and guardrails
+- [`docs/channels.md`](docs/channels.md) — Telegram, WhatsApp, and SMS webhook setup
+- [`docs/data_sources.md`](docs/data_sources.md) — Timetable schema and provider integration notes
+- [`docs/deployment.md`](docs/deployment.md) — Production container and Kubernetes deployment guide
+- [`docs/audit_report.md`](docs/audit_report.md) — Phase 1–7 engineering verification matrix
+- [`docs/open_items.md`](docs/open_items.md) — Pre-launch commercial & operational checklist
+
+### Pre-Launch Production Checklist
+
+- [ ] Integrate a licensed Indian Railways live-status vendor in `backend/app/providers/thirdparty_provider.py` and set `PROVIDER_CHAIN=thirdparty,mock`
+- [ ] Complete native speaker sign-off for Hindi/Marathi/Hinglish/Marathi-Latin templates (`docs/translation_review.md`)
+- [ ] Configure Meta Business Cloud API credentials and approved WhatsApp message templates (`backend/config/whatsapp_templates.yaml`)
+- [ ] Connect an authorized IRCTC/CRIS partner API for live PNR and seat availability handlers
+- [ ] Provision TLS certificates in `infra/k8s/ingress.yaml` and enable container image scanning (`trivy` / `pip-audit`)
+
+### License
+
+Released under the [MIT License](LICENSE).
