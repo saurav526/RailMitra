@@ -1,0 +1,61 @@
+number,name,name_hi,type,source_code,destination_code,runs_on,classes_available,avg_speed_kmph
+22436,New Delhi Varanasi Vande Bharat Express,नई दिल्ली वाराणसी वंदे भारत एक्सप्रेस,Vande Bharat,NDLS,BSB,1011111,CC|EC,95.0
+22435,Varanasi New Delhi Vande Bharat Express,वाराणसी नई दिल्ली वंदे भारत एक्सप्रेस,Vande Bharat,BSB,NDLS,1011111,CC|EC,95.0
+22439,New Delhi SVDK Vande Bharat Express,नई दिल्ली कटरा वंदे भारत एक्सप्रेस,Vande Bharat,NDLS,SVDK,1101111,CC|EC,82.0
+22440,SVDK New Delhi Vande Bharat Express,कटरा नई दिल्ली वंदे भारत एक्सप्रेस,Vande Bharat,SVDK,NDLS,1101111,CC|EC,82.0
+20901,Mumbai Central Gandhinagar Vande Bharat Express,मुंबई सेंट्रल गांधीनगर वंदे भारत एक्सप्रेस,Vande Bharat,BCT,GNC,1111110,CC|EC,84.0
+20902,Gandhinagar Mumbai Central Vande Bharat Express,गांधीनगर मुंबई सेंट्रल वंदे भारत एक्सप्रेस,Vande Bharat,GNC,BCT,1111110,CC|EC,84.0
+20607,MGR Chennai Central Mysuru Vande Bharat Express,चेन्नई सेंट्रल मैसूरु वंदे भारत एक्सप्रेस,Vande Bharat,MAS,MYS,1101111,CC|EC,76.0
+20608,Mysuru MGR Chennai Central Vande Bharat Express,मैसूरु चेन्नई सेंट्रल वंदे भारत एक्सप्रेस,Vande Bharat,MYS,MAS,1101111,CC|EC,76.0
+20825,Bilaspur Nagpur Vande Bharat Express,बिलासपुर नागपुर वंदे भारत एक्सप्रेस,Vande Bharat,BSP,NGP,1111101,CC|EC,75.0
+20826,Nagpur Bilaspur Vande Bharat Express,नागपुर बिलासपुर वंदे भारत एक्सप्रेस,Vande Bharat,NGP,BSP,1111101,CC|EC,75.0
+22301,Howrah New Jalpaiguri Vande Bharat Express,हावड़ा न्यू जलपाईगुड़ी वंदे भारत एक्सप्रेस,Vande Bharat,HWH,NJP,1101111,CC|EC,74.0
+22302,New Jalpaiguri Howrah Vande Bharat Express,न्यू जलपाईगुड़ी हावड़ा वंदे भारत एक्सप्रेस,Vande Bharat,NJP,HWH,1101111,CC|EC,74.0
+20833,Visakhapatnam Secunderabad Vande Bharat Express,विशाखापत्तनम सिकंदराबाद वंदे भारत एक्सप्रेस,Vande Bharat,VSKP,SC,1111110,CC|EC,82.0
+20834,Secunderabad Visakhapatnam Vande Bharat Express,सिकंदराबाद विशाखापत्तनम वंदे भारत एक्सप्रेस,Vande Bharat,SC,VSKP,1111110,CC|EC,82.0
+22225,CSMT Solapur Vande Bharat Express,सीएसएमटी सोलापुर वंदे भारत एक्सप्रेस,Vande Bharat,CSMT,SUR,1101111,CC|EC,70.0
+22226,Solapur CSMT Vande Bharat Express,सोलापुर सीएसएमटी वंदे भारत एक्सप्रेस,Vande Bharat,SUR,CSMT,1101111,CC|EC,70.0
+22229,CSMT Madgaon Vande Bharat Express,सीएसएमटी मडगांव वंदे भारत एक्सप्रेस,Vande Bharat,CSMT,MAO,1111011,CC|EC,73.0
+22230,Madgaon CSMT Vande Bharat Express,मडगांव सीएसएमटी वंदे भारत एक्सप्रेस,Vande Bharat,MAO,CSMT,1111011,CC|EC,73.0
+20171,Rani Kamalapati Hazrat Nizamuddin Vande Bharat Express,रानी कमलापति निजामुद्दीन वंदे भारत एक्सप्रेस,Vande Bharat,RKMP,NZM,1111101,CC|EC,93.0
+20172,Hazrat Nizamuddin Rani Kamalapati Vande Bharat Express,निजामुद्दीन रानी कमलापति वंदे भारत एक्सप्रेस,Vande Bharat,NZM,RKMP,1111101,CC|EC,93.0
+20633,Kasaragod Thiruvananthapuram Vande Bharat Express,कासरगोड तिरुवनंतपुरम वंदे भारत एक्सप्रेस,Vande Bharat,KGQ,TVC,1110111,CC|EC,72.0
+20634,Thiruvananthapuram Kasaragod Vande Bharat Express,तिरुवनंतपुरम कासरगोड वंदे भारत एक्सप्रेस,Vande Bharat,TVC,KGQ,1110111,CC|EC,72.0
+22895,Howrah Puri Vande Bharat Express,हावड़ा पुरी वंदे भारत एक्सप्रेस,Vande Bharat,HWH,PURI,1110111,CC|EC,77.0
+22896,Puri Howrah Vande Bharat Express,पुरी हावड़ा वंदे भारत एक्सप्रेस,Vande Bharat,PURI,HWH,1110111,CC|EC,77.0
+22549,Gorakhpur Prayagraj Vande Bharat Express,गोरखपुर प्रयागराज वंदे भारत एक्सप्रेस,Vande Bharat,GKP,PRYJ,1111101,CC|EC,71.0
+22550,Prayagraj Gorakhpur Vande Bharat Express,प्रयागराज गोरखपुर वंदे भारत एक्सप्रेस,Vande Bharat,PRYJ,GKP,1111101,CC|EC,71.0
+12301,Howrah New Delhi Rajdhani Express,हावड़ा नई दिल्ली राजधानी एक्सप्रेस,Rajdhani,HWH,NDLS,1111110,1A|2A|3A,84.0
+12302,New Delhi Howrah Rajdhani Express,नई दिल्ली हावड़ा राजधानी एक्सप्रेस,Rajdhani,NDLS,HWH,1111110,1A|2A|3A,84.0
+12313,Sealdah New Delhi Rajdhani Express,सियालदह नई दिल्ली राजधानी एक्सप्रेस,Rajdhani,SDAH,NDLS,1111111,1A|2A|3A,82.0
+12314,New Delhi Sealdah Rajdhani Express,नई दिल्ली सियालदह राजधानी एक्सप्रेस,Rajdhani,NDLS,SDAH,1111111,1A|2A|3A,82.0
+12309,Rajendra Nagar New Delhi Tejas Rajdhani Express,राजेंद्र नगर नई दिल्ली तेजस राजधानी एक्सप्रेस,Rajdhani,PNBE,NDLS,1111111,1A|2A|3A,81.0
+12310,New Delhi Rajendra Nagar Tejas Rajdhani Express,नई दिल्ली राजेंद्र नगर तेजस राजधानी एक्सप्रेस,Rajdhani,NDLS,PNBE,1111111,1A|2A|3A,81.0
+12423,Dibrugarh New Delhi Rajdhani Express,डिब्रूगढ़ नई दिल्ली राजधानी एक्सप्रेस,Rajdhani,DBRG,NDLS,1111111,1A|2A|3A,65.0
+12424,New Delhi Dibrugarh Rajdhani Express,नई दिल्ली डिब्रूगढ़ राजधानी एक्सप्रेस,Rajdhani,NDLS,DBRG,1111111,1A|2A|3A,65.0
+12957,Swarna Jayanti Rajdhani Express,स्वर्ण जयंती राजधानी एक्सप्रेस,Rajdhani,ADI,NDLS,1111111,1A|2A|3A,71.0
+12958,New Delhi Ahmedabad Swarna Jayanti Rajdhani,नई दिल्ली अहमदाबाद स्वर्ण जयंती राजधानी,Rajdhani,NDLS,ADI,1111111,1A|2A|3A,71.0
+12431,Thiruvananthapuram Hazrat Nizamuddin Rajdhani Express,तिरुवनंतपुरम निजामुद्दीन राजधानी एक्सप्रेस,Rajdhani,TVC,NZM,0101100,1A|2A|3A,69.0
+12432,Hazrat Nizamuddin Thiruvananthapuram Rajdhani Express,निजामुद्दीन तिरुवनंतपुरम राजधानी एक्सप्रेस,Rajdhani,NZM,TVC,0110001,1A|2A|3A,69.0
+22691,KSR Bengaluru Hazrat Nizamuddin Rajdhani Express,बेंगलुरु निजामुद्दीन राजधानी एक्सप्रेस,Rajdhani,SBC,NZM,1111111,1A|2A|3A,70.0
+22692,Hazrat Nizamuddin KSR Bengaluru Rajdhani Express,निजामुद्दीन बेंगलुरु राजधानी एक्सप्रेस,Rajdhani,NZM,SBC,1111111,1A|2A|3A,70.0
+12437,Secunderabad Hazrat Nizamuddin Rajdhani Express,सिकंदराबाद निजामुद्दीन राजधानी एक्सप्रेस,Rajdhani,SC,NZM,0010000,1A|2A|3A,76.0
+12438,Hazrat Nizamuddin Secunderabad Rajdhani Express,निजामुद्दीन सिकंदराबाद राजधानी एक्सप्रेस,Rajdhani,NZM,SC,0000001,1A|2A|3A,76.0
+22823,Bhubaneswar New Delhi Rajdhani Express,भुवनेश्वर नई दिल्ली राजधानी एक्सप्रेस,Rajdhani,BBS,NDLS,1101100,1A|2A|3A,75.0
+22824,New Delhi Bhubaneswar Rajdhani Express,नई दिल्ली भुवनेश्वर राजधानी एक्सप्रेस,Rajdhani,NDLS,BBS,0110110,1A|2A|3A,75.0
+12001,Rani Kamalapati New Delhi Shatabdi Express,रानी कमलापति नई दिल्ली शताब्दी एक्सप्रेस,Shatabdi,RKMP,NDLS,1111111,CC|EC,85.0
+12002,New Delhi Rani Kamalapati Shatabdi Express,नई दिल्ली रानी कमलापति शताब्दी एक्सप्रेस,Shatabdi,NDLS,RKMP,1111111,CC|EC,85.0
+12003,Lucknow New Delhi Swarna Shatabdi Express,लखनऊ नई दिल्ली स्वर्ण शताब्दी एक्सप्रेस,Shatabdi,LJN,NDLS,1111111,CC|EC,79.0
+12004,New Delhi Lucknow Swarna Shatabdi Express,नई दिल्ली लखनऊ स्वर्ण शताब्दी एक्सप्रेस,Shatabdi,NDLS,LJN,1111111,CC|EC,79.0
+12005,New Delhi Kalka Shatabdi Express,नई दिल्ली कालका शताब्दी एक्सप्रेस,Shatabdi,NDLS,KLK,1111111,CC|EC,76.0
+12006,Kalka New Delhi Shatabdi Express,कालका नई दिल्ली शताब्दी एक्सप्रेस,Shatabdi,KLK,NDLS,1111111,CC|EC,76.0
+12009,Mumbai Central Ahmedabad Shatabdi Express,मुंबई सेंट्रल अहमदाबाद शताब्दी एक्सप्रेस,Shatabdi,BCT,ADI,1111110,CC|EC,78.0
+12010,Ahmedabad Mumbai Central Shatabdi Express,अहमदाबाद मुंबई सेंट्रल शताब्दी एक्सप्रेस,Shatabdi,ADI,BCT,1111110,CC|EC,78.0
+12007,MGR Chennai Central Mysuru Shatabdi Express,चेन्नई सेंट्रल मैसूरु शताब्दी एक्सप्रेस,Shatabdi,MAS,MYS,1101111,CC|EC,72.0
+12008,Mysuru MGR Chennai Central Shatabdi Express,मैसूरु चेन्नई सेंट्रल शताब्दी एक्सप्रेस,Shatabdi,MYS,MAS,1101111,CC|EC,72.0
+12015,New Delhi Ajmer Shatabdi Express,नई दिल्ली अजमेर शताब्दी एक्सप्रेस,Shatabdi,NDLS,AII,1111111,CC|EC,68.0
+12016,Ajmer New Delhi Shatabdi Express,अजमेर नई दिल्ली शताब्दी एक्सप्रेस,Shatabdi,AII,NDLS,1111111,CC|EC,68.0
+12050,Gatimaan Express,गतिमान एक्सप्रेस,Superfast,NZM,VGLJ,1111011,CC|EC,91.0
+12049,VGLJ Hazrat Nizamuddin Gatimaan Express,झांसी निजामुद्दीन गतिमान एक्सप्रेस,Superfast,VGLJ,NZM,1111011,CC|EC,91.0
+12261,CSMT Howrah Duronto Express,सीएसएमटी हावड़ा दुरंतो एक्सप्रेस,Duronto,CSMT,HWH,0111001,1A|2A|3A,74.0
+12262,Howrah CSMT Duronto Express,हावड़ा सीएसएमटी दुरंतो एक्सप्रेस,Duronto,HWH,CSMT,1011010,1A|2A|3A,74.0
