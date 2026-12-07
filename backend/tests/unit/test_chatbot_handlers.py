@@ -15,8 +15,6 @@ from app.chatbot.handlers.platform_info import PlatformInfoHandler
 from app.chatbot.handlers.pnr_status import PNRStatusHandler
 from app.chatbot.handlers.seat_availability import SeatAvailabilityHandler
 from app.chatbot.handlers.smalltalk import SmalltalkHandler
-from app.chatbot.handlers.train_schedule import TrainScheduleHandler
-from app.chatbot.handlers.trains_between import TrainsBetweenHandler
 from app.chatbot.llm.prompts import run_llm_nlu_fallback
 from app.chatbot.nlu.entity_extractor import EntityCatalog, ExtractedEntities
 from app.chatbot.responses.builder import ResponseBuilder
