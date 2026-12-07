@@ -105,3 +105,47 @@ flowchart TB
 | **NLU & ML** | Custom 15-intent multilingual classifier, fuzzy entity matcher, `google-genai` fallback, delay prediction & NLU training pipelines (`ml/`) |
 | **Frontend** | React, Vite, Tailwind CSS, Service Worker PWA (`dist/sw.js`), Vitest, ESLint, Prettier |
 | **Infrastructure** | Docker Compose, Nginx, Kubernetes manifests (`infra/k8s/`), Prometheus, Grafana, GitHub Actions CI/CD |
+
+---
+
+## Repository Structure
+
+```text
+RailMitra/
+├── backend/
+│   ├── app/
+│   │   ├── api/v1/          # REST & webhook routers (health, stations, trains, chat, pnr, providers, webhooks)
+│   │   ├── channels/        # Channel adapters (telegram.py, whatsapp.py, sms.py)
+│   │   ├── chatbot/         # ChatEngine, dialogue state manager, 15 intent handlers, NLU, LLM client, i18n templates
+│   │   ├── db/              # Async SQLAlchemy session & Redis client wiring
+│   │   ├── models/          # ORM models (train, station, route, user, subscription, chat_log)
+│   │   ├── providers/       # ProviderChain circuit breaker + Mock, ThirdParty, NTES providers
+│   │   ├── schemas/         # Pydantic v2 request/response contracts
+│   │   ├── services/        # CacheService, ETAService, LocationService, NotificationService, Train/Station services
+│   │   └── utils/           # IST time utils, PII scrubber, rate limiter
+│   ├── workers/             # Celery app & tasks (poll_live_status, send_alerts, refresh_schedules)
+│   ├── alembic/             # Database schema migrations
+│   └── tests/               # Unit, integration, and multilingual NLU fixture suites
+├── frontend/
+│   ├── src/
+│   │   ├── pages/           # Home, TrackTrain, StationBoard, Directory
+│   │   ├── components/      # ChatWindow, LanguageSwitcher, LiveMap, timeline & UI primitives
+│   │   ├── i18n/            # Localized UI bundles (en.json, hi.json, mr.json)
+│   │   ├── api/             # Typed API clients
+│   │   └── store/           # Client state management
+│   └── nginx.conf           # SPA + reverse proxy configuration
+├── data/
+│   ├── raw/                 # Curated Indian Railways CSVs (stations, trains, schedules)
+│   ├── processed/           # Generated route_graph.json
+│   └── pipeline/            # 5-stage idempotent ETL (01_ingest -> 05_load_to_db) + runner
+├── ml/
+│   ├── nlu_training/        # Multilingual dataset generation, intent classifier training & F1 evaluation
+│   └── delay_prediction/    # Feature engineering, training, and inference modules
+├── infra/
+│   ├── k8s/                 # Kubernetes deployments (backend, worker, redis) & ingress
+│   ├── monitoring/          # Prometheus scrape config & Grafana dashboard JSON
+│   └── nginx/               # Edge reverse proxy configuration
+├── scripts/                 # Cross-platform helpers (up/down/seed/test/lint/logs/reset-db) & smoke_test.py
+├── docs/                    # Architecture, API spec, channels, LLM setup, audit report & open items
+└── .github/workflows/       # CI, dataset validation, and deployment pipelines
+```
