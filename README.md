@@ -278,3 +278,20 @@ cd frontend && npm test && npm run build
 - **`ci.yml`**: Runs Ruff correctness checks across `backend/`, `data/`, and `ml/`, executes the backend `pytest` suite, and verifies the React/Vite frontend tests and production bundle.
 - **`validate-data.yml`**: Validates raw CSV schemas, station/train cross-references, and route graph generation on dataset updates.
 - **`deploy.yml`**: Production container build and deployment workflow.
+
+---
+
+## Security, Privacy & Deployment
+
+### Security & Privacy Controls
+
+- **PII Scrubbing**: Automatically redacts 10-digit phone and PNR numbers before persistence (`ChatLog`) or LLM fallback while preserving 5-digit train numbers.
+- **LLM Guardrails**: User messages are isolated inside `<USER_MESSAGE>` delimiters to mitigate prompt injection, and model responses are validated against known train/station schemas to reject hallucinations.
+- **Webhook & Admin Auth**: Enforces HMAC-SHA256 verification (`X-Hub-Signature-256`) for WhatsApp, secret token headers (`X-Telegram-Bot-Api-Secret-Token`) for Telegram, and `X-Admin-Key` for operational admin endpoints.
+- **Rate Limiting**: Redis-backed sliding-window rate limits protect public chat and status APIs.
+
+### Deployment & Observability
+
+- **Containerized Stack**: Multi-service `docker-compose.yml` with Nginx edge routing (`infra/nginx/`), FastAPI backend, Celery worker/beat, PostgreSQL 16, and Redis 7.
+- **Kubernetes Manifests**: Production-ready manifests in `infra/k8s/` (`backend-deployment.yaml`, `worker-deployment.yaml`, `redis.yaml`, `ingress.yaml`) wired to `/api/v1/health/ready`.
+- **Monitoring**: Prometheus scrape config (`infra/monitoring/prometheus.yml`) and pre-built Grafana dashboard (`infra/monitoring/grafana_dashboard.json`).
