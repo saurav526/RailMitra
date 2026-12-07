@@ -10,7 +10,7 @@ from collections.abc import AsyncGenerator
 from datetime import datetime
 from pathlib import Path
 from typing import Any
-from unittest.mock import AsyncMock, patch
+from unittest.mock import patch
 
 import pytest
 from fastapi.testclient import TestClient
@@ -222,7 +222,7 @@ def test_telegram_webhook_security_idempotency_and_commands(ch_stack) -> None:
         assert "type your question" in tg.sent_messages[-1]["text"]
 
         # /track 12951 -> subscribes
-        r_trk = client.post(
+        client.post(
             "/api/v1/webhooks/telegram",
             json={"update_id": 103, "message": {"chat": {"id": 9001}, "text": "/track 12951"}},
             headers={"X-Telegram-Bot-Api-Secret-Token": "tg-secret"},
