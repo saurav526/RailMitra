@@ -196,3 +196,35 @@ PowerShell equivalents (`scripts\up.ps1`, `scripts\down.ps1`, `scripts\seed.ps1`
 3. Open **Track Train** to inspect the station-by-station timeline and click **Show Live Map**.
 4. Open **Station Board** and search `PUNE` to view upcoming departures and arrivals.
 5. Tear down the local stack anytime with `make down` (macOS/Linux) or `scripts\down.bat` (Windows).
+
+---
+
+## API Reference
+
+Interactive OpenAPI documentation is available at `/docs` (Swagger UI) and `/redoc` when the backend is running. See [`docs/api_spec.md`](docs/api_spec.md) for full schemas.
+
+| Method | Endpoint | Auth / Headers | Description |
+| :--- | :--- | :--- | :--- |
+| `GET` | `/api/v1/health` | Public | Liveness check for API, PostgreSQL, Redis, and optional LLM status |
+| `GET` | `/api/v1/health/ready` | Public | Kubernetes / load-balancer readiness probe |
+| `GET` | `/api/v1/stations/search?q={query}` | Public | Fuzzy multilingual station search (`pune`, `bombay`, `पुणे`) |
+| `GET` | `/api/v1/trains/{train_no}` | Public | Static metadata for a 5-digit train number |
+| `GET` | `/api/v1/trains/{train_no}/route` | Public | Ordered station-by-station route and timetable |
+| `GET` | `/api/v1/trains/{train_no}/status` | Public | Live running status, delay, ETA, and `X-Cache` (`HIT`/`MISS`/`STALE`) |
+| `POST` | `/api/v1/chat` | Rate-limited | Conversational NLU endpoint with multi-turn `session_id` context |
+| `POST` | `/api/v1/webhooks/telegram` | `X-Telegram-Bot-Api-Secret-Token` | Telegram Bot webhook (`/track`, `/stop`, natural queries) |
+| `POST` | `/api/v1/webhooks/whatsapp` | `X-Hub-Signature-256` | Signed WhatsApp Business Cloud API webhook |
+| `POST` | `/api/v1/admin/mock/force-cancel` | `X-Admin-Key` | Deterministic simulation control for testing disruption flows |
+
+### Example Chat Request
+
+```bash
+curl -X POST http://localhost:8000/api/v1/chat \
+  -H "Content-Type: application/json" \
+  -d '{
+    "session_id": "550e8400-e29b-41d4-a716-446655440000",
+    "message": "12951 surat kab pahunchegi"
+  }'
+```
+
+When upstream providers experience an outage, `GET /api/v1/trains/{train_no}/status` automatically serves the last known snapshot from Redis with `X-Cache: STALE` and `"is_stale": true` in the JSON payload.
