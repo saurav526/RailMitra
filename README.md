@@ -41,3 +41,67 @@ RailMitra is an end-to-end engineering platform that delivers real-time train st
 | **Omnichannel & Proactive Alerts** | Native webhooks for **Telegram** and **WhatsApp Business Cloud API** (plus an extensible `SMSChannel` interface). `NotificationService` evaluates active subscriptions via Celery workers with deduplication and instant `STOP` / `/stop` opt-out compliance. |
 | **Lightweight Progressive Web App** | React + Vite + Tailwind CSS PWA with offline service worker (`dist/sw.js`), `<150 KB` gzipped JS budget (`28.91 kB` initial bundle), i18n (`en`, `hi`, `mr`), live chat, station-by-station train tracker with live map, station board, and directory. |
 | **Truthful Failure Semantics** | Never fabricates platform numbers (`platform_unknown` template fallback), strips 10-digit PII/PNR values before logging or LLM calls, and handles IST midnight-crossing and 2-day schedules accurately. |
+
+---
+
+## System Architecture
+
+```mermaid
+flowchart TB
+    subgraph Clients["Client Channels"]
+        PWA["React + Vite PWA\n(EN / HI / MR)"]
+        TG["Telegram Bot\n(Webhook)"]
+        WA["WhatsApp Cloud API\n(Signed Webhook)"]
+    end
+
+    NGINX["Nginx Reverse Proxy\n(TLS / Static / API Routing)"]
+
+    subgraph Backend["FastAPI Application (backend/app)"]
+        API["REST & Webhook Routers\n(/api/v1/*)"]
+        CHAT["ChatEngine\nPII Scrubber -> NLU -> Dialogue State -> Handlers"]
+        LLM["Gemini Fallback Client\n(google-genai, Anti-Hallucination)"]
+        SERVICES["Domain Services\nTrain / Station / ETA / Location / Notification"]
+        PROVIDERS["ProviderChain + Circuit Breaker\nThirdParty -> NTES -> MockLiveDataProvider"]
+    end
+
+    subgraph Async["Background Workers (Celery)"]
+        POLL["poll_live_status\n(Periodic Cache Warmup)"]
+        ALERTS["send_alerts\n(Deduped Disruption Push)"]
+        REFRESH["refresh_schedules\n(Daily Timetable Sync)"]
+    end
+
+    subgraph Data["Data & Observability"]
+        PG[("PostgreSQL 16\nTrains, Stations, Routes,\nSubscriptions, ChatLogs")]
+        REDIS[("Redis 7\nLive Cache, Stale Fallback,\nDialogue State, Rate Limits")]
+        MON["Prometheus + Grafana\nMetrics & Dashboards"]
+    end
+
+    PWA --> NGINX
+    TG --> NGINX
+    WA --> NGINX
+    NGINX --> API
+    API --> CHAT
+    API --> SERVICES
+    CHAT -. low-confidence .-> LLM
+    CHAT --> SERVICES
+    CHAT --> REDIS
+    SERVICES --> PROVIDERS
+    SERVICES --> REDIS
+    SERVICES --> PG
+    POLL --> PROVIDERS
+    POLL --> REDIS
+    ALERTS --> PG
+    ALERTS --> REDIS
+    API --> MON
+```
+
+### Technology Stack
+
+| Layer | Technologies |
+| :--- | :--- |
+| **Backend API** | Python 3.11+, FastAPI, SQLAlchemy 2.0 (async), Alembic, Pydantic v2, Uvicorn |
+| **Data & Caching** | PostgreSQL 16, Redis 7 (caching, stale fallback, dialogue state, rate limiting, alert dedup) |
+| **Async Workers** | Celery + Celery Beat (`poll_live_status`, `send_alerts`, `refresh_schedules`) |
+| **NLU & ML** | Custom 15-intent multilingual classifier, fuzzy entity matcher, `google-genai` fallback, delay prediction & NLU training pipelines (`ml/`) |
+| **Frontend** | React, Vite, Tailwind CSS, Service Worker PWA (`dist/sw.js`), Vitest, ESLint, Prettier |
+| **Infrastructure** | Docker Compose, Nginx, Kubernetes manifests (`infra/k8s/`), Prometheus, Grafana, GitHub Actions CI/CD |
