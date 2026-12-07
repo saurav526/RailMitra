@@ -1,5 +1,10 @@
 ﻿"""Train and TrainAlias SQLAlchemy ORM models."""
 
+from typing import TYPE_CHECKING
+
+if TYPE_CHECKING:
+    from app.models.route import Route
+
 from sqlalchemy import Float, ForeignKey, Integer, JSON, String, UniqueConstraint
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 
