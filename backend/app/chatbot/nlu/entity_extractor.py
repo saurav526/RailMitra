@@ -89,6 +89,27 @@ _STOP_WORDS_FOR_TRAIN = {
     "hello",
     "thanks",
     "help",
+    "and",
+    "it",
+    "its",
+    "this",
+    "that",
+    "what",
+    "about",
+    "of",
+    "for",
+    "in",
+    "on",
+    "a",
+    "an",
+    "my",
+    "me",
+    "show",
+    "tell",
+    "give",
+    "please",
+    "wahi",
+    "same",
 }
 
 
@@ -377,7 +398,7 @@ def extract_entities(
         }
         candidate_phrase = " ".join(t for t in cleaned_tokens if t not in station_words).strip()
 
-        if candidate_phrase:
+        if len(candidate_phrase) >= 4:
             # Check if user typed a generic train type word like "shatabdi" or "vande bharat"
             if candidate_phrase in _GENERIC_TRAIN_WORDS:
                 matching = [

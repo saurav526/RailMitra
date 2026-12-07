@@ -104,3 +104,14 @@ def test_language_detection_and_transliteration() -> None:
     assert lang == "hi-Latn"
     assert normalize_hinglish("12951 kahan hai") == "12951 where is"
     assert normalize_hinglish("12951 kitni late hai") == "12951 how late hai"
+
+
+def test_followup_pronoun_phrase_does_not_fuzzy_match_train_names() -> None:
+    cat = _catalog()
+    cat.trains_by_number["12615"] = "Grand Trunk Express"
+    cat.trains_by_number["22225"] = "CSMT Solapur Vande Bharat Express"
+
+    ent = extract_entities("and when will it reach Surat?", "and when will it reach Surat?", cat)
+    assert ent.to_station == "ST"
+    assert ent.train_number is None
+    assert ent.train_candidates == []
