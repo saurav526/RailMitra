@@ -5,6 +5,8 @@ Usage:
   python scripts/smoke_test.py --base-url http://localhost:8000 --frontend-url http://localhost
 """
 
+from __future__ import annotations
+
 import argparse
 import asyncio
 import hashlib
