@@ -47,12 +47,12 @@ def partial_score(query: str, candidate: str) -> float:
     c = " ".join(candidate.lower().split())
     if not q or not c:
         return 0.0
+    shorter = min(len(q), len(c))
+    longer = max(len(q), len(c))
     if q in c or c in q:
-        shorter = min(len(q), len(c))
-        longer = max(len(q), len(c))
         if shorter >= 4 and shorter / longer >= 0.4:
             return 92.0
-    if _rf_fuzz is not None:
+    if _rf_fuzz is not None and shorter >= 4 and shorter / longer >= 0.35:
         return float(_rf_fuzz.partial_ratio(q, c))
     return round(SequenceMatcher(None, q, c).ratio() * 100.0, 2)
 

@@ -110,8 +110,13 @@ def test_followup_pronoun_phrase_does_not_fuzzy_match_train_names() -> None:
     cat = _catalog()
     cat.trains_by_number["12615"] = "Grand Trunk Express"
     cat.trains_by_number["22225"] = "CSMT Solapur Vande Bharat Express"
+    cat.trains_by_number["12859"] = "Gitanjali Express"
 
     ent = extract_entities("and when will it reach Surat?", "and when will it reach Surat?", cat)
     assert ent.to_station == "ST"
     assert ent.train_number is None
     assert ent.train_candidates == []
+
+    ent_live = extract_entities("live status", "live status", cat)
+    assert ent_live.train_number is None
+    assert ent_live.train_candidates == []
