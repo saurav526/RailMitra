@@ -16,7 +16,9 @@ if BACKEND_DIR.exists() and str(BACKEND_DIR) not in sys.path:
 elif Path("/app").exists() and "/app" not in sys.path:
     sys.path.insert(0, "/app")
 
+import app.models  # noqa: E401, F401
 from app.config import get_settings  # noqa: E402
+from app.db.session import Base  # noqa: E402
 from app.models.route import Route  # noqa: E402
 from app.models.station import Station, StationAlias  # noqa: E402
 from app.models.train import Train, TrainAlias  # noqa: E402
@@ -67,6 +69,8 @@ def load_to_db(
 
     url = _to_sync_db_url(db_url or get_settings().DATABASE_URL)
     engine = create_engine(url, pool_pre_ping=True)
+    if engine.dialect.name == "sqlite":
+        Base.metadata.create_all(engine)
 
     counts: dict[str, dict[str, int]] = {
         "stations": {"inserted": 0, "updated": 0},
