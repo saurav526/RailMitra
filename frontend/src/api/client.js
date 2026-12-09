@@ -48,7 +48,17 @@ export const api = {
   getTrainLocation: (trainNo) => request(`/trains/${encodeURIComponent(trainNo)}/location`),
 
   /** @param {string} trainNo */
+  getTrainMeta: (trainNo) => request(`/trains/${encodeURIComponent(trainNo)}`),
+
+  /** @param {string} trainNo */
   getTrainRoute: (trainNo) => request(`/trains/${encodeURIComponent(trainNo)}/route`),
+
+  /** @param {string} from @param {string} to @param {string} [date] */
+  getTrainsBetween: (from, to, date) => {
+    const params = new URLSearchParams({ from, to });
+    if (date) params.set("date", date);
+    return request(`/trains/between?${params.toString()}`);
+  },
 
   /** @param {number} [limit=500] */
   listTrains: (limit = 500) => request(`/trains?limit=${limit}`),
