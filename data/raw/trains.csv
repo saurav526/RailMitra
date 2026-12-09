@@ -270,3 +270,2091 @@ number,name,name_hi,type,source_code,destination_code,runs_on,classes_available,
 22349,Patna Ranchi Vande Bharat Express,पटना रांची वंदे भारत एक्सप्रेस,Vande Bharat,PNBE,RNC,1101111,CC|EC,74.0
 18184,Buxar Tatanagar Superfast Express,बक्सर टाटानगर सुपरफास्ट एक्सप्रेस,Superfast,BXR,TATA,1111111,CC|2S,55.0
 12362,Patna Howrah Superfast Express,पटना हावड़ा सुपरफास्ट एक्सप्रेस,Superfast,PNBE,HWH,1111111,2A|3A|SL|2S,62.0
+04728,Mumbai BandraT-Bikaner SF Special,Mumbai BandraT-Bikaner SF Special,SF,BDTS,BKN,1111111,2A|3A|SL,55.3
+09022,JAMMU TAWI - BANDRA TERMINUS AC Suvidha Special (Starts 5 April),JAMMU TAWI - BANDRA TERMINUS AC Suvidha Special (Starts 5 April),SF,JAT,BDTS,1111111,1A|2A|3A|SL,60.5
+11017,Chalukya Express,Chalukya Express,Exp,DR,YPR,1111111,2A|3A|SL,49.4
+11025,Manmad Pune Express(Via Nasik),Manmad Pune Express(Via Nasik),Exp,MMR,PUNE,1111111,CC,48.0
+11026,Pune Manmad Express,Pune Manmad Express,Exp,PUNE,MMR,1111111,CC,42.0
+11033,PUNE - DARBHANGA Gyan Ganga Exp,PUNE - DARBHANGA Gyan Ganga Exp,Exp,PUNE,DBG,1111111,2A|3A|SL,50.6
+11035,Dadar-Mysore Sharavati Express,Dadar-Mysore Sharavati Express,Exp,DR,MYS,1111111,2A|3A|SL,50.0
+11036,Mysore-Dadar Sharavati Express,Mysore-Dadar Sharavati Express,Exp,MYS,DR,1111111,2A|3A|SL,51.4
+11037,PUNE - GORAKHPUR Exp,PUNE - GORAKHPUR Exp,Exp,PUNE,GKP,1111111,2A|3A|SL,53.7
+11038,GORAKHPUR - PUNE Exp,GORAKHPUR - PUNE Exp,Exp,GKP,PUNE,1111111,2A|3A|SL,48.4
+11043,MUMBAI LTT - MADURAI Exp,MUMBAI LTT - MADURAI Exp,Exp,LTT,MDU,1111111,2A|3A|SL,47.0
+11044,MADURAI - MUMBAI LTT Exp,MADURAI - MUMBAI LTT Exp,Exp,MDU,LTT,1111111,2A|3A|SL,47.6
+11045,KOLHAPUR CSMT - DHANBAD Deekshabhoomi Exp,KOLHAPUR CSMT - DHANBAD Deekshabhoomi Exp,Exp,KOP,DHN,1111111,3A|SL,49.3
+11047,Hubli Express,Hubli Express,Exp,MRJ,UBL,1111111,SL,44.6
+11048,Hubli Miraj Express,Hubli Miraj Express,Exp,UBL,MRJ,1111111,SL,44.6
+11049,Ahmedabad-Kolhapur Express,Ahmedabad-Kolhapur Express,Exp,ADI,KOP,1111111,2A|3A|SL,48.3
+11050,Kolhapur-Ahmedabad Express,Kolhapur-Ahmedabad Express,Exp,KOP,ADI,1111111,2A|3A|SL,50.8
+11051,Solapur-Kolhapur Express,Solapur-Kolhapur Express,Exp,SUR,KOP,1111111,3A|SL,51.8
+11052,Kolhapur Solapur Express,Kolhapur Solapur Express,Exp,KOP,SUR,1111111,3A|SL,50.4
+11056,GORAKHPUR - MUMBAI LTT Exp,GORAKHPUR - MUMBAI LTT Exp,Exp,GKP,LTT,1111111,2A|3A|SL,51.5
+11057,Dadar Amritsar Express,Dadar Amritsar Express,Exp,DR,ASR,1111111,2A|3A|SL,50.0
+11058,Amritsar Dadar Express,Amritsar Dadar Express,Exp,ASR,DR,1111111,2A|3A|SL,46.8
+11059,MUMBAI LTT - CHHAPRA Godan Exp,MUMBAI LTT - CHHAPRA Godan Exp,Exp,LTT,CPR,1111111,2A|3A|SL,52.1
+11060,CHHAPRA - MUMBAI LTT Godan Exp,CHHAPRA - MUMBAI LTT Godan Exp,Exp,CPR,LTT,1111111,2A|3A|SL,51.2
+11062,DARBHANGA - MUMBAI LTT Pawan Exp,DARBHANGA - MUMBAI LTT Pawan Exp,Exp,DBG,LTT,1111111,2A|3A|SL,49.9
+56305,Kottayam Kollam Passenger,Kottayam Kollam Passenger,Pass,KTYM,QLN,1111111,SL|3A,38.4
+05650,Kamakhya - Mumbai LTT (Weekly) Special,Kamakhya - Mumbai LTT (Weekly) Special,Exp,KYQ,LTT,1111111,3A|SL,47.6
+06002,Kollam-Chennai Central SF Special,Kollam-Chennai Central SF Special,SF,QLN,MAS,1111111,2A|3A|SL,53.1
+06003,Chennai Central-Kollam Special,Chennai Central-Kollam Special,Exp,MAS,QLN,1111111,2A|3A|SL,58.1
+06004,Kollam-Chennai Central Special,Kollam-Chennai Central Special,Exp,QLN,MAS,1111111,2A|3A|SL,50.7
+06005,Chennai Central-Kollam SF Special,Chennai Central-Kollam SF Special,SF,MAS,QLN,1111111,2A|3A|SL,58.1
+06006,Kollam-Chennai Central SF Special,Kollam-Chennai Central SF Special,SF,QLN,MAS,1111111,2A|3A|SL,50.7
+06007,Chennai Central-Kollam SF Special,Chennai Central-Kollam SF Special,SF,MAS,QLN,1111111,2A|3A|SL,55.4
+06008,KollamChennai Central SF Special,KollamChennai Central SF Special,SF,QLN,MAS,1111111,2A|3A|SL,53.1
+06009,Chennai CentralKollam SF Special,Chennai CentralKollam SF Special,SF,MAS,QLN,1111111,2A|3A|SL,53.6
+06011,Chennai Central Kollam (Weekly) SF Special,Chennai Central Kollam (Weekly) SF Special,SF,MAS,QLN,1111111,2A|3A|SL,59.2
+06201,Mysore-Sainagar Shirdi Special,Mysore-Sainagar Shirdi Special,Exp,MYS,SNSI,1111111,2A|3A|SL,43.5
+06202,Sainagar Shirdi - Mysore Special,Sainagar Shirdi - Mysore Special,Exp,SNSI,MYS,1111111,2A|3A|SL,41.7
+06301,Nagercoil-Mangalore Special,Nagercoil-Mangalore Special,Exp,NCJ,MAJN,1111111,2A|3A|SL,40.2
+06302,Mangalore-Nagercoil Special,Mangalore-Nagercoil Special,Exp,MAJN,NCJ,1111111,2A|3A|SL,45.6
+06501,Yesvantpur - Ahmedabad Garib Rath Special,Yesvantpur - Ahmedabad Garib Rath Special,GR,YPR,ADI,1111111,3A,49.3
+06502,Ahmedabad -Yesvantpur Garib Rath Special,Ahmedabad -Yesvantpur Garib Rath Special,GR,ADI,YPR,1111111,3A,43.9
+06617,Coimbatore-Nagercoil Special,Coimbatore-Nagercoil Special,Exp,CBE,NCJ,1111111,2A|3A|SL,48.1
+06618,Nagercoil-Coimbatore Special,Nagercoil-Coimbatore Special,Exp,NCJ,CBE,1111111,2A|3A|SL,42.3
+06621,Coimbatore-Yesvantpur SF Special,Coimbatore-Yesvantpur SF Special,SF,CBE,YPR,1111111,CC,60.0
+06622,Yesvantpur-Coimbatore SF Special,Yesvantpur-Coimbatore SF Special,SF,YPR,CBE,1111111,CC,59.3
+06948,Hubli Jn - Vasco Da Gama Link Express,Hubli Jn - Vasco Da Gama Link Express,Exp,UBL,VSG,1111111,3A|SL,31.5
+07003,Hyderabad-Korba Special,Hyderabad-Korba Special,Exp,HYB,KRBA,1111111,2A|3A|SL,52.4
+07004,Korba-Hyderabad Special,Korba-Hyderabad Special,Exp,KRBA,HYB,1111111,2A|3A|SL,48.1
+07105,Ajmer - Hyderabad Special,Ajmer - Hyderabad Special,Exp,AII,HYB,1111111,2A|3A|SL,51.8
+56393,Kottayam Kollam Passenger,Kottayam Kollam Passenger,Pass,KTYM,QLN,1111111,SL|3A,38.4
+07144,Shahu Maharaj T. Kolhapur - Hyderabad Special,Shahu Maharaj T. Kolhapur - Hyderabad Special,Exp,KOP,HYB,1111111,2A|3A|SL,42.9
+08004,Mysore - Howrah Special,Mysore - Howrah Special,Exp,MYS,HWH,1111111,2A|3A|SL,55.1
+08043,Kolkata Shalimar-Haridwar Puja Special,Kolkata Shalimar-Haridwar Puja Special,Exp,SHM,HW,1111111,2A|3A|SL,53.6
+08055,Shalimar-Tirupati Special,Shalimar-Tirupati Special,SF,SHM,TPTY,1111111,2A|3A|SL,61.8
+08113,Tatanagar Bilaspur Passenger,Tatanagar Bilaspur Passenger,Pass,TATA,BSP,1111111,SL|3A,33.0
+08114,Bilaspur Tatanagar Passenger,Bilaspur Tatanagar Passenger,Pass,BSP,TATA,1111111,SL|3A,26.6
+08469,Puri-Bangalore weekly Garib Rath special,Puri-Bangalore weekly Garib Rath special,GR,PURI,SBC,1111111,3A,47.4
+08470,Bangalore-Puri Garib Rath Special,Bangalore-Puri Garib Rath Special,GR,SBC,PURI,1111111,3A,51.1
+08471,Bhubaneswar - Tirupati Weekly Special,Bhubaneswar - Tirupati Weekly Special,Exp,BBS,TPTY,1111111,2A|3A|SL,54.8
+08472,Tirupati - Bhubaneswar Weekly Special,Tirupati - Bhubaneswar Weekly Special,Exp,TPTY,BBS,1111111,2A|3A|SL,50.2
+08565,Visakhapatnam-Secunderabad Special,Visakhapatnam-Secunderabad Special,Exp,VSKP,SC,1111111,2A|3A|SL,52.6
+08566,Secunderabad Vishakaptnam Special,Secunderabad Vishakaptnam Special,Exp,SC,VSKP,1111111,2A|3A|SL,55.0
+08567,Visakhapatnam Sainagar Shirdi special,Visakhapatnam Sainagar Shirdi special,Exp,VSKP,SNSI,1111111,2A|3A|SL,47.6
+08568,Shirdi-Visakhapatnam Weekly Special,Shirdi-Visakhapatnam Weekly Special,Exp,SNSI,VSKP,1111111,2A|3A|SL,49.4
+08569,Visakhapatnam-Kollam Sabarimalai Special,Visakhapatnam-Kollam Sabarimalai Special,Exp,VSKP,QLN,1111111,2A|3A|SL,51.4
+08787,Raipur-Durg Special,Raipur-Durg Special,Pass,R,DURG,1111111,SL|3A,37.0
+08788,Durg-Raipur Special,Durg-Raipur Special,Pass,DURG,R,1111111,SL|3A,37.0
+09002,Ahmedabad Mumbai Central Superfast Special,Ahmedabad Mumbai Central Superfast Special,SF,ADI,BCT,1111111,2A|3A|SL,60.7
+09021,BANDRA TERMINUS - JAMMU TAWI AC Suvidha Special (Starts 4 April),BANDRA TERMINUS - JAMMU TAWI AC Suvidha Special (Starts 4 April),SF,BDTS,JAT,1111111,1A|2A|3A|SL,59.7
+09051,Valsad-Varanasi Weekly Special,Valsad-Varanasi Weekly Special,Exp,BL,BSB,1111111,2A|3A|SL,49.7
+11015,Kushinagar Express,Kushinagar Express,Exp,LTT,GKP,1111111,2A|3A|SL,51.4
+13401,InterCity Express,InterCity Express,Exp,BGP,DNR,1111111,CC,33.8
+13410,InterCity Express,InterCity Express,Exp,BGP,MLDT,1111111,SL|3A,41.1
+56320,Coimbatore Nagercoil Passenger,Coimbatore Nagercoil Passenger,Pass,CBE,NCJ,1111111,SL|3A,40.2
+09405,Ahmedabad Yesvantpur (Weekly) Special,Ahmedabad Yesvantpur (Weekly) Special,Exp,ADI,YPR,1111111,3A|SL,47.9
+09406,Yeshwantpur-Ahmedabad Special,Yeshwantpur-Ahmedabad Special,Exp,YPR,ADI,1111111,2A|3A|SL,47.4
+09621,Ajmer Jaipur SF Special,Ajmer Jaipur SF Special,SF,AII,JP,1111111,CC,70.4
+09622,Jaipur Ajmer SF Special,Jaipur Ajmer SF Special,SF,JP,AII,1111111,CC,70.4
+09715,Jaipur Solapur (Weekly) Special,Jaipur Solapur (Weekly) Special,Exp,JP,SUR,1111111,2A|3A|SL,46.3
+09716,Solapur - Jaipur Special,Solapur - Jaipur Special,Exp,SUR,JP,1111111,2A|3A|SL,48.8
+09721,Jaipur Delhi Sarai Rohilla SF Special,Jaipur Delhi Sarai Rohilla SF Special,SF,JP,DEE,1111111,2A|3A|CC,67.3
+09727,Indore-Jaipur Special,Indore-Jaipur Special,Exp,INDB,JP,1111111,2A|3A|SL,63.1
+09728,Jaipur-Indore Special,Jaipur-Indore Special,Exp,JP,INDB,1111111,2A|3A|SL,60.4
+09735,Secunderabad-Jaipur Special,Secunderabad-Jaipur Special,Exp,SC,JP,1111111,1A|2A|3A|SL,54.6
+09736,Jaipur - Secunderabad (Weekly) Special,Jaipur - Secunderabad (Weekly) Special,Exp,JP,SC,1111111,1A|2A|3A|SL,54.3
+09741,Rewari - Delhi Sarai Rohilla (Daily) Special,Rewari - Delhi Sarai Rohilla (Daily) Special,Exp,RE,DEE,1111111,2A|3A|CC,52.0
+09742,Delhi Sarai Rohilla - Rewari (Daily) Special,Delhi Sarai Rohilla - Rewari (Daily) Special,Exp,DEE,RE,1111111,2A|3A|CC,52.0
+10215,Madgaon Ernakulam Weekly Super Fast Express,Madgaon Ernakulam Weekly Super Fast Express,Exp,MAO,ERS,1111111,1A|2A|3A|SL,63.4
+10216,Ernakulam Madgaon Weekly SF Express,Ernakulam Madgaon Weekly SF Express,Exp,ERS,MAO,1111111,1A|2A|3A|SL,63.4
+11003,DADAR - SAWANTWADI RD Rajya Rani Exp,DADAR - SAWANTWADI RD Rajya Rani Exp,Exp,DR,SWV,1111111,2A|3A|SL,58.7
+11004,SAWANTWADI RD - DADAR Rajya Rani Exp,SAWANTWADI RD - DADAR Rajya Rani Exp,Exp,SWV,DR,1111111,2A|3A|SL,52.4
+11014,Coimbatore Mumbai LTT Express,Coimbatore Mumbai LTT Express,Exp,CBE,LTT,1111111,1A|2A|3A|SL,49.8
+11016,Kushinagar Express,Kushinagar Express,Exp,GKP,LTT,1111111,2A|3A|SL,50.5
+11018,Chalukya Express,Chalukya Express,Exp,YPR,DR,1111111,2A|3A|SL,51.6
+15212,AMRITSAR - DARBHANGA Jan Nayak Exp,AMRITSAR - DARBHANGA Jan Nayak Exp,Exp,ASR,DBG,1111111,SL|3A,45.3
+56304,Nagercoil Kottayam Passenger,Nagercoil Kottayam Passenger,Pass,NCJ,KTYM,1111111,SL|3A,30.8
+56386,Kottayam Ernakulam Passenger,Kottayam Ernakulam Passenger,Pass,KTYM,ERS,1111111,SL|3A,36.0
+56390,Kottayam Ernakulam Passenger,Kottayam Ernakulam Passenger,Pass,KTYM,ERS,1111111,SL|3A,36.0
+02779,Vasco da Gama Bangalore Link Express,Vasco da Gama Bangalore Link Express,SF,VSG,SBC,1111111,3A|SL,42.9
+03283,Rajendra Nagar-Tatanagar Special,Rajendra Nagar-Tatanagar Special,Exp,RJPB,TATA,1111111,2A|3A|SL,45.8
+03284,Tatanagar-Rajendra Nagar Special,Tatanagar-Rajendra Nagar Special,Exp,TATA,RJPB,1111111,2A|3A|SL,45.1
+03686,Delhi Gaya S,Delhi Gaya S,SF,DLI,GAYA,1111111,2A|3A|SL,66.7
+04011,Sainagar Shirdi - H. Nizamuddin (Weekly) Special,Sainagar Shirdi - H. Nizamuddin (Weekly) Special,Exp,SNSI,NZM,1111111,2A|3A|SL,50.6
+04031,Delhi-Panipat Special,Delhi-Panipat Special,Exp,DLI,PNP,1111111,2A|3A|SL,31.4
+04032,Panipat Delhi Special,Panipat Delhi Special,Exp,PNP,DLI,1111111,2A|3A|SL,35.6
+04053,Anand Vihar T.-Jammu Tawi Special,Anand Vihar T.-Jammu Tawi Special,Exp,ANVT,JAT,1111111,SL,50.3
+04054,Jammu Tawi-Anand Vihar Special,Jammu Tawi-Anand Vihar Special,Exp,JAT,ANVT,1111111,SL,52.0
+04201,Lucknow -New Delhi Special,Lucknow -New Delhi Special,Exp,LKO,NDLS,1111111,2A|3A|SL,51.4
+04202,New Delhi-Lucknow tri-weekly Special,New Delhi-Lucknow tri-weekly Special,Exp,NDLS,LKO,1111111,2A|3A|SL,50.1
+04203,Varanasi-Old Delhi Special,Varanasi-Old Delhi Special,Exp,BSB,DLI,1111111,2A|3A|SL,54.4
+11108,Varanasi-Gwalior Bundelkhand Express,Varanasi-Gwalior Bundelkhand Express,Exp,BSB,GWL,1111111,1A|2A|3A|SL,42.1
+11123,Barauni-Gwalior Mail,Barauni-Gwalior Mail,Mail,BJU,GWL,1111111,2A|3A|SL,40.2
+11124,Gwalior Barauni Mail,Gwalior Barauni Mail,Mail,GWL,BJU,1111111,2A|3A|SL,41.6
+11125,Indore Gwalior Express,Indore Gwalior Express,Exp,INDB,GWL,1111111,2A|3A|SL,46.2
+11126,Gwalior Indore Express,Gwalior Indore Express,Exp,GWL,INDB,1111111,2A|3A|SL,45.6
+11454,Prerna Express,Prerna Express,Exp,NGP,ADI,1111111,3A|SL,53.0
+11065,MUMBAI LTT - DARBHANGA Pawan Exp,MUMBAI LTT - DARBHANGA Pawan Exp,Exp,LTT,DBG,1111111,2A|3A|SL,50.7
+11066,DARBHANGA - MUMBAI LTT Pawan Exp,DARBHANGA - MUMBAI LTT Pawan Exp,Exp,DBG,LTT,1111111,2A|3A|SL,48.7
+11071,Kamayani Express,Kamayani Express,Exp,LTT,BSB,1111111,2A|3A|SL,53.3
+11072,Kamayani Express,Kamayani Express,Exp,BSB,LTT,1111111,2A|3A|SL,52.5
+11078,Jhelum Express,Jhelum Express,Exp,JAT,PUNE,1111111,2A|3A|SL,53.2
+11087,Veraval Pune Express,Veraval Pune Express,Exp,VRL,PUNE,1111111,2A|3A|SL,47.7
+11088,Pune Veraval Express,Pune Veraval Express,Exp,PUNE,VRL,1111111,2A|3A|SL,51.2
+11091,BHUJ - PUNE Ahimsa Exp,BHUJ - PUNE Ahimsa Exp,Exp,BHUJ,PUNE,1111111,2A|3A|SL,47.9
+11092,PUNE - BHUJ Ahimsa Exp,PUNE - BHUJ Ahimsa Exp,Exp,PUNE,BHUJ,1111111,2A|3A|SL,50.9
+11095,Ahimsa Express,Ahimsa Express,Exp,ADI,PUNE,1111111,2A|3A|SL,49.8
+11096,Ahimsa Express,Ahimsa Express,Exp,PUNE,ADI,1111111,2A|3A|SL,53.3
+11403,NAGPUR - KOLHAPUR EXP,NAGPUR - KOLHAPUR EXP,Exp,NGP,KOP,1111111,2A|3A|SL,42.5
+11404,KOLHAPUR - NAGPUR EXP,KOLHAPUR - NAGPUR EXP,Exp,KOP,NGP,1111111,2A|3A|SL,43.7
+11423,Solapur - Hubli Express,Solapur - Hubli Express,Exp,SUR,UBL,1111111,SL|3A,44.3
+11424,Hubli Jn - Solapur Express,Hubli Jn - Solapur Express,Exp,UBL,SUR,1111111,SL|3A,43.3
+11447,JABALPUR - KOL HOWRAH Shaktipunj Exp,JABALPUR - KOL HOWRAH Shaktipunj Exp,Exp,JBP,HWH,1111111,2A|3A|SL,41.5
+11448,HOWRAH - JABALPUR Shaktipunj Exp,HOWRAH - JABALPUR Shaktipunj Exp,Exp,HWH,JBP,1111111,2A|3A|SL,45.6
+11449,JABALPUR - SHRI MATA VAISHNO DEVI KATRA Express,JABALPUR - SHRI MATA VAISHNO DEVI KATRA Express,Exp,JBP,SVDK,1111111,2A|3A|SL,48.4
+11450,SHRI MATA VAISHNO DEVI KATRA - JABALPUR Express,SHRI MATA VAISHNO DEVI KATRA - JABALPUR Express,Exp,SVDK,JBP,1111111,2A|3A|SL,45.8
+11451,JABALPUR - REWA Intercity Exp,JABALPUR - REWA Intercity Exp,Exp,JBP,REWA,1111111,CC,51.9
+11452,REWA - JABALPUR Intercity Exp,REWA - JABALPUR Intercity Exp,Exp,REWA,JBP,1111111,CC,53.9
+11453,Prerna Express,Prerna Express,Exp,ADI,NGP,1111111,3A|SL,48.4
+11471,Indore-Jabalpur Overnight Express,Indore-Jabalpur Overnight Express,Exp,INDB,JBP,1111111,1A|2A|3A|SL,46.6
+11472,Jabalpur-Indore Express,Jabalpur-Indore Express,Exp,JBP,INDB,1111111,1A|2A|3A|SL,48.3
+12020,Ranchi-Howrah Shatabdi Express,Ranchi-Howrah Shatabdi Express,Shtb,RNC,HWH,1111111,1A|CC,57.0
+12189,JABALPUR - DELHI H NIZAMUDDIN Mahakoshal SF Exp,JABALPUR - DELHI H NIZAMUDDIN Mahakoshal SF Exp,SF,JBP,NZM,1111111,2A|3A|SL,55.2
+56385,Ernakulam Kottayam Passenger,Ernakulam Kottayam Passenger,Pass,ERS,KTYM,1111111,SL|3A,31.3
+11702,INDORE - JABALPUR Intercity Exp,INDORE - JABALPUR Intercity Exp,Exp,INDB,JBP,1111111,CC,47.1
+12011,Kalka Shatabdi Express,Kalka Shatabdi Express,Shtb,NDLS,KLK,1111111,CC,74.2
+12012,Kalka-New Delhi Shatabdi,Kalka-New Delhi Shatabdi,Shtb,KLK,NDLS,1111111,CC,72.7
+12013,New Delhi-Amritsar Shatabdi Express,New Delhi-Amritsar Shatabdi Express,Shtb,NDLS,ASR,1111111,1A|CC,73.6
+12014,Amritsar-NewDelhi Shatabdi,Amritsar-NewDelhi Shatabdi,Shtb,ASR,NDLS,1111111,1A|CC,71.7
+12017,New Delhi-Dehradun Shatabdi,New Delhi-Dehradun Shatabdi,Shtb,NDLS,DDN,1111111,1A|CC,54.0
+12018,Dehradun-New Delhi Shatabdi,Dehradun-New Delhi Shatabdi,Shtb,DDN,NDLS,1111111,1A|CC,54.8
+12028,BANGALORE CITY - CHENNAI CENT Shatabdi Exp,BANGALORE CITY - CHENNAI CENT Shatabdi Exp,Shtb,SBC,MAS,1111111,CC,72.4
+12029,New Delhi-Amritsar Swarna Shatabdi Express,New Delhi-Amritsar Swarna Shatabdi Express,Shtb,NDLS,ASR,1111111,1A|CC,73.6
+12031,Amritsar Shatabdi Express,Amritsar Shatabdi Express,Shtb,NDLS,ASR,1111111,1A|CC,73.6
+12032,Amritsar Shatabdi Express,Amritsar Shatabdi Express,Shtb,ASR,NDLS,1111111,1A|CC,72.6
+12033,Kanpur Shatabdi,Kanpur Shatabdi,Shtb,CNB,NDLS,1111111,1A|CC,84.6
+12034,New Delhi-Kanpur Shatabdi Express,New Delhi-Kanpur Shatabdi Express,Shtb,NDLS,CNB,1111111,1A|CC,88.9
+12037,New Delhi-Ludhiana Shatabdi Express,New Delhi-Ludhiana Shatabdi Express,Shtb,NDLS,LDH,1111111,CC,61.7
+12038,Ludhiana-New Delhi Shatabdi Express,Ludhiana-New Delhi Shatabdi Express,Shtb,LDH,NDLS,1111111,CC,60.7
+12053,Haridwar Amritsar Jan Shatabdi Express,Haridwar Amritsar Jan Shatabdi Express,JShtb,HW,ASR,1111111,CC,55.5
+12054,Amritsar Haridwar Jan Shatabdi,Amritsar Haridwar Jan Shatabdi,JShtb,ASR,HW,1111111,CC,58.8
+12055,Dehradun Jan Shatabdi Express,Dehradun Jan Shatabdi Express,JShtb,NDLS,DDN,1111111,CC,51.2
+12059,Kota-Hazrat Nizamuddin Jan Shatabdi,Kota-Hazrat Nizamuddin Jan Shatabdi,JShtb,KOTA,NZM,1111111,CC,69.6
+12060,Hazarat Nizamuddin-Kota Jan Shatabdi,Hazarat Nizamuddin-Kota Jan Shatabdi,JShtb,NZM,KOTA,1111111,CC,72.3
+12107,Mumbai LTT Lucknow Superfast Express,Mumbai LTT Lucknow Superfast Express,SF,LTT,LJN,1111111,2A|3A|SL,62.0
+12108,Lucknow Mumbai LTT Superfast Express,Lucknow Mumbai LTT Superfast Express,SF,LJN,LTT,1111111,2A|3A|SL,58.7
+12118,Manmad-Mumbai LTT Express,Manmad-Mumbai LTT Express,SF,MMR,LTT,1111111,CC,55.5
+56389,Ernakulam Kottayam Passenger,Ernakulam Kottayam Passenger,Pass,ERS,KTYM,1111111,SL|3A,31.3
+12056,Dehradun Jan Shatabdi Express,Dehradun Jan Shatabdi Express,JShtb,DDN,NDLS,1111111,CC,50.1
+12069,Raigarh-Gondia Jan Shatabdi,Raigarh-Gondia Jan Shatabdi,JShtb,RIG,G,1111111,CC,59.1
+12070,Gondia-Raigarh Jan Shatabdi,Gondia-Raigarh Jan Shatabdi,JShtb,G,RIG,1111111,CC,59.1
+12078,Vijayawada Chennai Jan Shatabdi,Vijayawada Chennai Jan Shatabdi,JShtb,BZA,MAS,1111111,CC,65.5
+12103,Pune Lucknow Jn SuperFast Express,Pune Lucknow Jn SuperFast Express,SF,PUNE,LJN,1111111,2A|3A|SL,59.3
+12104,Lucknow Jn - Pune Express,Lucknow Jn - Pune Express,SF,LJN,PUNE,1111111,2A|3A|SL,57.7
+12117,Mumbai LTT- Manmad Express,Mumbai LTT- Manmad Express,SF,LTT,MMR,1111111,CC,55.5
+12119,Amaravati Nagpur Express,Amaravati Nagpur Express,SF,AMI,NGP,1111111,CC,55.2
+12120,Nagpur Amravati Express,Nagpur Amravati Express,SF,NGP,AMI,1111111,CC,55.2
+12122,DELHI H NIZAMUDDIN - JABALPUR S Kranti Exp,DELHI H NIZAMUDDIN - JABALPUR S Kranti Exp,SKr,NZM,JBP,1111111,1A|2A|3A|SL,62.3
+12143,LTT Sultanpur Superfast Weekly Express,LTT Sultanpur Superfast Weekly Express,SF,LTT,SLN,1111111,2A|3A|SL,57.2
+12144,Sultanpur-LTT Weekly SF Express,Sultanpur-LTT Weekly SF Express,SF,SLN,LTT,1111111,2A|3A|SL,54.9
+12148,Nizamuddin-Kolhapur Express,Nizamuddin-Kolhapur Express,SF,NZM,KOP,1111111,2A|3A|SL,55.8
+12161,Lashkar Superfast Express,Lashkar Superfast Express,SF,LTT,AGC,1111111,2A|3A|SL,65.1
+12162,Lashkar Express,Lashkar Express,SF,AGC,LTT,1111111,2A|3A|SL,58.2
+12129,PUNE - HOWRAH Azad Hind SF Exp,PUNE - HOWRAH Azad Hind SF Exp,SF,PUNE,HWH,1111111,2A|3A|SL,60.4
+12130,HOWRAH - PUNE Azad Hind SF Exp,HOWRAH - PUNE Azad Hind SF Exp,SF,HWH,PUNE,1111111,2A|3A|SL,61.4
+12131,Mumbai Dadar-Sainagar Shirdi Express,Mumbai Dadar-Sainagar Shirdi Express,SF,DR,SNSI,1111111,2A|3A|SL,55.1
+12132,Sainagar Shirdi-Mumbai Dadar Express,Sainagar Shirdi-Mumbai Dadar Express,SF,SNSI,DR,1111111,2A|3A|SL,55.2
+12141,MUMBAI LTT - PATLIPUTRA SF Exp,MUMBAI LTT - PATLIPUTRA SF Exp,SF,LTT,PPTA,1111111,2A|3A|SL,58.6
+12145,MUMBAI LTT - PURI SF Exp,MUMBAI LTT - PURI SF Exp,SF,LTT,PURI,1111111,2A|3A|SL,55.2
+12147,Kolhapur-Nizamuddin Express,Kolhapur-Nizamuddin Express,SF,KOP,NZM,1111111,2A|3A|SL,59.8
+12149,PUNE - PATLIPUTRA SF Exp,PUNE - PATLIPUTRA SF Exp,SF,PUNE,PPTA,1111111,2A|3A|SL,57.3
+12151,MUMBAI LTT - HOWRAH Samarsata SF Exp,MUMBAI LTT - HOWRAH Samarsata SF Exp,SF,LTT,HWH,1111111,1A|2A|3A|SL,58.1
+12152,HOWRAH - MUMBAI LTT Samarsata SF Exp,HOWRAH - MUMBAI LTT Samarsata SF Exp,SF,HWH,LTT,1111111,1A|2A|3A|SL,60.8
+12157,Hutatma Express,Hutatma Express,SF,PUNE,SUR,1111111,CC,66.0
+12158,Hutatma Express,Hutatma Express,SF,SUR,PUNE,1111111,CC,66.0
+12159,Amravati -Jabalpur Express,Amravati -Jabalpur Express,SF,AMI,JBP,1111111,2A|3A|SL,55.8
+12160,Jabalpur - Amravati Express,Jabalpur - Amravati Express,SF,JBP,AMI,1111111,2A|3A|SL,55.8
+12166,VARANASI - MUMBAI LTT Ratnagiri SF Exp,VARANASI - MUMBAI LTT Ratnagiri SF Exp,SF,BSB,LTT,1111111,2A|3A|SL,58.7
+12167,MUMBAI LTT - VARANASI SF Exp,MUMBAI LTT - VARANASI SF Exp,SF,LTT,BSB,1111111,3A|SL,54.3
+12168,VARANASI - MUMBAI LTT SF Exp,VARANASI - MUMBAI LTT SF Exp,SF,BSB,LTT,1111111,3A|SL,56.7
+12169,Pune Solapur InterCity Express,Pune Solapur InterCity Express,SF,PUNE,SUR,1111111,CC,66.0
+12170,Solapur Pune Intercity Express,Solapur Pune Intercity Express,SF,SUR,PUNE,1111111,CC,64.7
+12171,Mumbai LTT -Haridwar AC Express,Mumbai LTT -Haridwar AC Express,SF,LTT,HW,1111111,1A|2A|3A,60.4
+12172,Haridwar-Mumbai LTT AC Express,Haridwar-Mumbai LTT AC Express,SF,HW,LTT,1111111,1A|2A|3A,60.9
+12173,Udyog Nagri Express,Udyog Nagri Express,SF,LTT,PBH,1111111,2A|3A|SL,59.7
+12174,Udyog Nagri Express,Udyog Nagri Express,SF,PBH,LTT,1111111,2A|3A|SL,55.7
+12177,Chambal Express,Chambal Express,SF,HWH,MTJ,1111111,2A|3A|SL,55.1
+12178,Chambal Express,Chambal Express,SF,MTJ,HWH,1111111,2A|3A|SL,55.8
+12183,Bhopal Partapgarh Express,Bhopal Partapgarh Express,SF,BPL,PBH,1111111,2A|3A|SL,55.5
+12184,Pratapgarh-Bhopal Express,Pratapgarh-Bhopal Express,SF,PBH,BPL,1111111,2A|3A|SL,55.3
+12194,Partapgarh Bhopal SuperFast Express,Partapgarh Bhopal SuperFast Express,SF,PBH,BPL,1111111,2A|3A|SL,55.3
+12176,Chambal Express,Chambal Express,SF,GWL,HWH,1111111,2A|3A|SL,55.1
+12179,Lucknow Agra Intercity SF Express,Lucknow Agra Intercity SF Express,SF,LJN,AGC,1111111,CC,56.6
+12180,Agra Lucknow Intercity SF Express,Agra Lucknow Intercity SF Express,SF,AGC,LJN,1111111,CC,59.1
+12190,DELHI H NIZAMUDDIN - JABALPUR Mahakoshal SF Exp,DELHI H NIZAMUDDIN - JABALPUR Mahakoshal SF Exp,SF,NZM,JBP,1111111,2A|3A|SL,55.2
+12191,Shridham Express,Shridham Express,SF,NDLS,JBP,1111111,1A|2A|3A|SL,60.5
+12192,Jabalpur-New Delhi Superfast Express,Jabalpur-New Delhi Superfast Express,SF,JBP,NDLS,1111111,1A|2A|3A|SL,57.9
+12197,Bhopal Gwalior InterCity Express,Bhopal Gwalior InterCity Express,SF,BPL,GWL,1111111,SL|3A,57.6
+12198,Gwalior Bhopal InterCity Express,Gwalior Bhopal InterCity Express,SF,GWL,BPL,1111111,SL|3A,55.4
+12203,Saharsa Amritsar Garib Rath,Saharsa Amritsar Garib Rath,GR,SHC,ASR,1111111,3A|CC,57.9
+12204,Amritsar Saharsa Garib Rath,Amritsar Saharsa Garib Rath,GR,ASR,SHC,1111111,3A|CC,58.4
+12205,New Delhi-Dehradun AC Express,New Delhi-Dehradun AC Express,SF,NDLS,DDN,1111111,1A|2A|3A,52.7
+12206,Dehradun-NewDelhi AC Express,Dehradun-NewDelhi AC Express,SF,DDN,NDLS,1111111,1A|2A|3A,53.5
+12207,Kathgodam-Jammu Garib Rath Express,Kathgodam-Jammu Garib Rath Express,GR,KGM,JAT,1111111,3A,50.7
+12208,Jammu-Kathgodam Garib Rath Express,Jammu-Kathgodam Garib Rath Express,GR,JAT,KGM,1111111,3A,51.8
+12209,Kanpur-Kathgodam Garib Rath,Kanpur-Kathgodam Garib Rath,GR,CNB,KGM,1111111,3A,52.0
+12210,Kathgodam-Kanpur Garib Rath,Kathgodam-Kanpur Garib Rath,GR,KGM,CNB,1111111,3A,45.9
+12211,Muzaffarpur-Anand Vihar(T) Garib Rath Exp.,Muzaffarpur-Anand Vihar(T) Garib Rath Exp.,GR,MFP,ANVT,1111111,3A,50.1
+12212,Anand Vihar T.- Muzaffarpur Garib Rath,Anand Vihar T.- Muzaffarpur Garib Rath,GR,ANVT,MFP,1111111,3A,51.1
+12213,Yeswantpur-Delhi Sarai Rohilla AC Duronto Express,Yeswantpur-Delhi Sarai Rohilla AC Duronto Express,Drnt,YPR,DEE,1111111,1A|2A|3A,74.2
+12214,Delhi Sarai Rohilla-Yesvantpur AC Duronto Express,Delhi Sarai Rohilla-Yesvantpur AC Duronto Express,Drnt,DEE,YPR,1111111,1A|2A|3A,71.2
+12215,Delhi Sarai Rohilla-Mumbai BandraT Garib Rath,Delhi Sarai Rohilla-Mumbai BandraT Garib Rath,GR,DEE,BDTS,1111111,3A,62.7
+12216,Mumbai Bandra T. - Delhi Sarai Rohilla Garib Rath,Mumbai Bandra T. - Delhi Sarai Rohilla Garib Rath,GR,BDTS,DEE,1111111,3A,61.1
+12219,Lokmanya Tilak (T)-Secunderabad AC Duronto Express,Lokmanya Tilak (T)-Secunderabad AC Duronto Express,Drnt,LTT,SC,1111111,1A|2A|3A,64.4
+12220,Secunderabad-Mumbai LTT AC Duronto Express,Secunderabad-Mumbai LTT AC Duronto Express,Drnt,SC,LTT,1111111,1A|2A|3A,64.4
+12222,HOWRAH - PUNE AC Duronto Exp,HOWRAH - PUNE AC Duronto Exp,Drnt,HWH,PUNE,1111111,1A|2A|3A,74.1
+12223,MUM LTT - ERNAKULAM AC Duronto,MUM LTT - ERNAKULAM AC Duronto,Drnt,LTT,ERS,1111111,1A|2A|3A,76.4
+12224,ERNAKULAM - MUM LTT AC Duronto,ERNAKULAM - MUM LTT AC Duronto,Drnt,ERS,LTT,1111111,1A|2A|3A,77.0
+12225,Kaifiat Express,Kaifiat Express,SF,AMH,DLI,1111111,1A|2A|3A|SL,55.4
+12226,Kaifiat Express,Kaifiat Express,SF,DLI,AMH,1111111,1A|2A|3A|SL,56.7
+12228,Indore- Mumbai Central Duronto Express,Indore- Mumbai Central Duronto Express,Drnt,INDB,BCT,1111111,1A|2A|3A,64.6
+12231,Lucknow-Chandigarh Express,Lucknow-Chandigarh Express,SF,LKO,CDG,1111111,2A|3A|SL,58.4
+12232,Chandigarh - Lucknow Sadhbhavna SF Express,Chandigarh - Lucknow Sadhbhavna SF Express,SF,CDG,LKO,1111111,2A|3A|SL,56.8
+12233,Lucknow New Delhi AC Express,Lucknow New Delhi AC Express,SF,LKO,NDLS,1111111,1A|2A|3A,61.6
+12239,Mumbai Central Jaipur AC Duronto Express,Mumbai Central Jaipur AC Duronto Express,Drnt,BCT,JP,1111111,1A|2A|3A,79.0
+12260,New Delhi-Sealdah AC Duronto Express,New Delhi-Sealdah AC Duronto Express,Drnt,NDLS,SDAH,1111111,1A|2A|3A,89.0
+12271,Lucknow-New Delhi AC Duronto Express,Lucknow-New Delhi AC Duronto Express,Drnt,LKO,NDLS,1111111,1A|2A|3A,61.6
+12273,Howrah-New Delhi Duronto Express,Howrah-New Delhi Duronto Express,Drnt,HWH,NDLS,1111111,1A|2A|3A|SL,84.6
+12274,New Delhi-Howrah Duronto Express,New Delhi-Howrah Duronto Express,Drnt,NDLS,HWH,1111111,1A|2A|3A|SL,84.8
+56394,Kollam Kottayam Passenger,Kollam Kottayam Passenger,Pass,QLN,KTYM,1111111,SL|3A,32.9
+12234,NewDelhi-Lucknow AC Express,NewDelhi-Lucknow AC Express,SF,NDLS,LKO,1111111,1A|2A|3A,64.3
+12235,DIBRUGARH - NEW DELHI Rajdhani Exp,DIBRUGARH - NEW DELHI Rajdhani Exp,Raj,DBRG,NDLS,1111111,1A|2A|3A,57.7
+12236,NEW DELHI - DIBRUGARH Rajdhani Exp,NEW DELHI - DIBRUGARH Rajdhani Exp,Raj,NDLS,DBRG,1111111,1A|2A|3A,55.9
+12237,Varanasi-Jammu Tawi SF Express,Varanasi-Jammu Tawi SF Express,SF,BSB,JAT,1111111,3A|SL,55.8
+12238,Jammu-Varanasi SF Express,Jammu-Varanasi SF Express,SF,JAT,BSB,1111111,3A|SL,54.8
+12241,Chandigarh-Amritsar Duronto Express,Chandigarh-Amritsar Duronto Express,Drnt,CDG,ASR,1111111,CC,62.8
+12242,Amritsar-Chandigarh Duronto Express,Amritsar-Chandigarh Duronto Express,Drnt,ASR,CDG,1111111,CC,65.4
+12243,Chennai Central-Coimbatore AC Duronto Express,Chennai Central-Coimbatore AC Duronto Express,Drnt,MAS,CBE,1111111,CC,74.5
+12244,Coimbatore-Chennai Central AC Duronto Express,Coimbatore-Chennai Central AC Duronto Express,Drnt,CBE,MAS,1111111,CC,73.6
+12251,Wainganga express,Wainganga express,SF,YPR,KRBA,1111111,2A|3A|SL,56.0
+12252,Wainganga express,Wainganga express,SF,KRBA,YPR,1111111,2A|3A|SL,54.4
+12253,YESVANTPUR - BHAGALPUR Anga SF Exp,YESVANTPUR - BHAGALPUR Anga SF Exp,SF,YPR,BGP,1111111,2A|3A|SL,57.5
+12254,BHAGALPUR - YESVANTPUR Anga SF Exp,BHAGALPUR - YESVANTPUR Anga SF Exp,SF,BGP,YPR,1111111,2A|3A|SL,56.8
+12265,Delhi Sarai Rohilla Jammu Tawi Duronto Express,Delhi Sarai Rohilla Jammu Tawi Duronto Express,Drnt,DEE,JAT,1111111,1A|2A|3A|SL,64.8
+12266,Jammu Tawi-Delhi Sarai Rohilla Duronto Express,Jammu Tawi-Delhi Sarai Rohilla Duronto Express,Drnt,JAT,DEE,1111111,1A|2A|3A|SL,67.3
+12269,Chennai-Hazrat Nizamuddin Duronto Express,Chennai-Hazrat Nizamuddin Duronto Express,Drnt,MAS,NZM,1111111,1A|2A|3A|SL,77.9
+12270,Hazrat Nizamuddin-Chennai Duronto,Hazrat Nizamuddin-Chennai Duronto,Drnt,NZM,MAS,1111111,1A|2A|3A|SL,76.8
+12272,New Delhi-Lucknow AC Duronto Express,New Delhi-Lucknow AC Duronto Express,Drnt,NDLS,LKO,1111111,1A|2A|3A,64.3
+12277,Howrah Puri Duronto Express,Howrah Puri Duronto Express,Drnt,HWH,PURI,1111111,CC,69.2
+12307,Howrah-Jodhpur SF Express,Howrah-Jodhpur SF Express,SF,HWH,JU,1111111,2A|3A|SL,59.5
+12316,Ananya Express,Ananya Express,SF,UDZ,SDAH,1111111,2A|3A|SL,55.4
+12318,AKAL TAKHT Express,AKAL TAKHT Express,SF,ASR,SDAH,1111111,2A|3A|SL,57.4
+12320,AGRA CANTT - KOLKATA CHITPUR SF Exp,AGRA CANTT - KOLKATA CHITPUR SF Exp,SF,AGC,KOAA,1111111,2A|3A|SL,57.7
+12327,Upasana Express,Upasana Express,SF,HWH,DDN,1111111,2A|3A|SL,55.0
+12329,West Bengal Sampark Kranti,West Bengal Sampark Kranti,SKr,SDAH,DLI,1111111,2A|3A|SL,63.6
+12330,West Bengal Sampark Kranti Express,West Bengal Sampark Kranti Express,SKr,DLI,SDAH,1111111,2A|3A|SL,65.1
+12331,Himgiri Express,Himgiri Express,SF,HWH,JAT,1111111,2A|3A|SL,55.5
+12278,Puri-Howrah AC Duronto Express,Puri-Howrah AC Duronto Express,Drnt,PURI,HWH,1111111,CC,69.2
+12281,Bhubaneswar-New Delhi Duronto,Bhubaneswar-New Delhi Duronto,Drnt,BBS,NDLS,1111111,1A|2A|3A|SL,78.7
+12282,New Delhi-Bhubaneswar Duronto Express,New Delhi-Bhubaneswar Duronto Express,Drnt,NDLS,BBS,1111111,1A|2A|3A|SL,78.1
+12284,DELHI H NIZAMUDDIN - ERNAKULAM Duronto Exp,DELHI H NIZAMUDDIN - ERNAKULAM Duronto Exp,Drnt,NZM,ERS,1111111,1A|2A|3A|SL,70.2
+12291,YESVANTPUR - CHENNAI SF Exp,YESVANTPUR - CHENNAI SF Exp,SF,YPR,MAS,1111111,2A|3A|SL,56.9
+12292,CHENNAI - YESVANTPUR SF Exp,CHENNAI - YESVANTPUR SF Exp,SF,MAS,YPR,1111111,2A|3A|SL,55.5
+12295,BANGALORE - PATLIPUTRA Sanghamitra SF Exp,BANGALORE - PATLIPUTRA Sanghamitra SF Exp,SF,SBC,PPTA,1111111,2A|3A|SL,56.5
+12305,Howrah-New Delhi Rajdhani Express,Howrah-New Delhi Rajdhani Express,Raj,HWH,NDLS,1111111,1A|2A|3A,77.1
+12306,New Delhi-Howrah Rajdhani Express,New Delhi-Howrah Rajdhani Express,Raj,NDLS,HWH,1111111,1A|2A|3A,78.4
+12308,Jodhpur-Howrah SF Express,Jodhpur-Howrah SF Express,SF,JU,HWH,1111111,2A|3A|SL,57.6
+12312,Kalka Mail,Kalka Mail,SF,KLK,HWH,1111111,1A|2A|3A|SL,55.2
+12323,Howrah-NewDelhi SF Express,Howrah-NewDelhi SF Express,SF,HWH,NDLS,1111111,2A|3A|SL,65.0
+12324,New Delhi-Howrah SF Express,New Delhi-Howrah SF Express,SF,NDLS,HWH,1111111,2A|3A|SL,63.4
+12328,Upasana Express,Upasana Express,SF,DDN,HWH,1111111,2A|3A|SL,55.0
+12332,Himgiri Express,Himgiri Express,SF,JAT,HWH,1111111,2A|3A|SL,55.4
+12339,Coalfield Express,Coalfield Express,SF,HWH,DHN,1111111,CC,59.8
+12340,Coalfield Express,Coalfield Express,SF,DHN,HWH,1111111,CC,57.6
+12359,KOLKATA CHITPUR - PATNA Garib Rath Exp,KOLKATA CHITPUR - PATNA Garib Rath Exp,GR,KOAA,PNBE,1111111,3A,56.2
+12367,Vikramshila Express,Vikramshila Express,SF,BGP,ANVT,1111111,1A|2A|3A|SL,59.1
+12377,Padatik Express,Padatik Express,SF,SDAH,NJP,1111111,1A|2A|3A|SL,55.8
+12378,Padatik Express,Padatik Express,SF,NJP,SDAH,1111111,1A|2A|3A|SL,58.2
+12379,Sealdah - Amritsar Superfast Express,Sealdah - Amritsar Superfast Express,SF,SDAH,ASR,1111111,2A|3A|SL,62.1
+12383,Howrah-Dhanbad AC DD Express,Howrah-Dhanbad AC DD Express,SF,HWH,DHN,1111111,CC,59.8
+12384,Dhanbad-Howrah AC DD Express,Dhanbad-Howrah AC DD Express,SF,DHN,HWH,1111111,CC,60.9
+12757,Tirupati-Coimbatore Intercity Express,Tirupati-Coimbatore Intercity Express,SF,TPTY,CBE,1111111,CC,60.3
+12758,Coimbatore-Tirupati (Triweekly) SF Intercity Expre,Coimbatore-Tirupati (Triweekly) SF Intercity Expre,SF,CBE,TPTY,1111111,CC,62.9
+17488,Tirumala Express,Tirumala Express,Exp,VSKP,TPTY,1111111,2A|3A|SL,49.1
+54552,Bhatinda Ambala Passenger,Bhatinda Ambala Passenger,Pass,BTI,UMB,1111111,SL|3A,39.3
+57200,Rajahmundry Vijayawada Passenger,Rajahmundry Vijayawada Passenger,Pass,RJY,BZA,1111111,SL|3A,29.8
+12246,YESVANTPUR - HOWRAH AC Duronto Exp,YESVANTPUR - HOWRAH AC Duronto Exp,Drnt,YPR,HWH,1111111,1A|2A|3A|SL,67.7
+12337,Shantiniketan Express,Shantiniketan Express,SF,HWH,BHP,1111111,CC,64.9
+12338,Shantiniketan Express,Shantiniketan Express,SF,BHP,HWH,1111111,CC,58.4
+12341,Agniveena Express,Agniveena Express,SF,HWH,ASN,1111111,CC,60.0
+12342,Agniveena Express,Agniveena Express,SF,ASN,HWH,1111111,CC,61.5
+12347,Howrah-Rampur Hat SF Express,Howrah-Rampur Hat SF Express,SF,HWH,RPH,1111111,CC,57.8
+12348,Rampur Hat-Howrah SF Express,Rampur Hat-Howrah SF Express,SF,RPH,HWH,1111111,CC,56.5
+12351,Howrah- Danapur Express,Howrah- Danapur Express,SF,HWH,DNR,1111111,1A|2A|3A|SL,53.7
+12352,Danapur- Howrah Express,Danapur- Howrah Express,SF,DNR,HWH,1111111,1A|2A|3A|SL,54.1
+12356,Archana Express,Archana Express,SF,JAT,RJPB,1111111,2A|3A|SL,56.3
+12357,KOLKATA CHITPUR - AMRITSAR Durgiana SF Exp,KOLKATA CHITPUR - AMRITSAR Durgiana SF Exp,SF,KOAA,ASR,1111111,2A|3A|SL,64.0
+12358,AMRITSAR - KOLKATA CHITPUR Durgiana SF Exp,AMRITSAR - KOLKATA CHITPUR Durgiana SF Exp,SF,ASR,KOAA,1111111,2A|3A|SL,62.5
+12360,KOLKATA CHITPUR - PATNA Garib Rath Exp,KOLKATA CHITPUR - PATNA Garib Rath Exp,GR,PNBE,KOAA,1111111,3A,58.8
+12370,Kumbh Express,Kumbh Express,SF,HW,HWH,1111111,2A|3A|SL,56.2
+12389,GAYA - CHENNAI EGMORE SF Exp,GAYA - CHENNAI EGMORE SF Exp,SF,GAYA,MS,1111111,2A|3A|SL,60.2
+12390,CHENNAI EGMORE - GAYA SF Exp,CHENNAI EGMORE - GAYA SF Exp,SF,MS,GAYA,1111111,2A|3A|SL,61.5
+12396,Ajmer-RajendraNagar Ziyarat Express,Ajmer-RajendraNagar Ziyarat Express,SF,AII,RJPB,1111111,2A|3A|SL,56.3
+12408,AMRITSAR - NEW JALPAIGURI Karmabhoomi Exp,AMRITSAR - NEW JALPAIGURI Karmabhoomi Exp,SF,ASR,NJP,1111111,SL|3A,55.4
+12410,Gondwana Express,Gondwana Express,SF,NZM,RIG,1111111,2A|3A|SL,58.8
+12411,CHANDIGARH - AMRITSAR Intercity SF Exp,CHANDIGARH - AMRITSAR Intercity SF Exp,SF,CDG,ASR,1111111,1A|2A|3A|SL,58.6
+12412,AMRITSAR - CHANDIGARH Intercity SF Exp,AMRITSAR - CHANDIGARH Intercity SF Exp,SF,ASR,CDG,1111111,1A|2A|3A|SL,57.4
+12413,Pooja express,Pooja express,SF,AII,JAT,1111111,1A|2A|3A|SL,57.0
+12414,Pooja Express,Pooja Express,SF,JAT,AII,1111111,1A|2A|3A|SL,56.5
+12427,REWA - DELHI ANAND VIHAR SF Exp,REWA - DELHI ANAND VIHAR SF Exp,SF,REWA,ANVT,1111111,2A|3A|SL,58.3
+12428,DELHI ANAND VIHAR - REWA SF Exp,DELHI ANAND VIHAR - REWA SF Exp,SF,ANVT,REWA,1111111,2A|3A|SL,60.0
+12439,RANCHI - NEW DELHI Rajdhani Exp,RANCHI - NEW DELHI Rajdhani Exp,Raj,RNC,NDLS,1111111,1A|2A|3A,77.2
+12440,NEW DELHI - RANCHI Rajdhani Exp,NEW DELHI - RANCHI Rajdhani Exp,Raj,NDLS,RNC,1111111,1A|2A|3A,76.8
+12398,Mahabodhi Express,Mahabodhi Express,SF,NDLS,GAYA,1111111,2A|3A|SL,63.2
+12405,Gondwana Express,Gondwana Express,SF,BSL,NZM,1111111,2A|3A|SL,57.3
+12406,H.Nizamuddin-Bhusaval Gondwana Express,H.Nizamuddin-Bhusaval Gondwana Express,SF,NZM,BSL,1111111,2A|3A|SL,60.5
+12415,Indore-Nizamuddin Express,Indore-Nizamuddin Express,SF,INDB,NZM,1111111,1A|2A|3A|SL,61.3
+12416,Nizamuddin-Indore Express,Nizamuddin-Indore Express,SF,NZM,INDB,1111111,1A|2A|3A|SL,59.8
+12425,Jammu Rajdhani Express,Jammu Rajdhani Express,Raj,NDLS,JAT,1111111,1A|2A|3A,64.1
+12426,Jammu Rajdhani Express,Jammu Rajdhani Express,Raj,JAT,NDLS,1111111,1A|2A|3A,62.4
+12429,Bangalore - Hazrat Nizamuddin Rajdhani Express,Bangalore - Hazrat Nizamuddin Rajdhani Express,Raj,SBC,NZM,1111111,1A|2A|3A,70.6
+12430,Delhi H Nizamuddin-Bangalore Rajdhani Express,Delhi H Nizamuddin-Bangalore Rajdhani Express,Raj,NZM,SBC,1111111,1A|2A|3A,70.4
+12433,Chennai Central-Delhi H.Nizamuddin Rajdhani Expres,Chennai Central-Delhi H.Nizamuddin Rajdhani Expres,Raj,MAS,NZM,1111111,1A|2A|3A,77.3
+12441,Bilaspur-New Delhi Rajdhani Express,Bilaspur-New Delhi Rajdhani Express,Raj,BSP,NDLS,1111111,1A|2A|3A,72.3
+12442,Bilaspur Rajdhani Express,Bilaspur Rajdhani Express,Raj,NDLS,BSP,1111111,1A|2A|3A,74.1
+12447,UP Sampark Kranti Express,UP Sampark Kranti Express,SKr,MKP,NZM,1111111,1A|2A|3A|SL,56.0
+12448,UP Sampark Kranti Express,UP Sampark Kranti Express,SKr,NZM,MKP,1111111,1A|2A|3A|SL,56.4
+12497,Shan-e-Punjab Express,Shan-e-Punjab Express,SF,NDLS,ASR,1111111,CC,59.1
+12457,Delhi SaraiRohilla-Bikaner Express,Delhi SaraiRohilla-Bikaner Express,SF,DEE,BKN,1111111,2A|3A|SL,56.1
+12458,Bikaner-DelhiSaraiRohiilla Express,Bikaner-DelhiSaraiRohiilla Express,SF,BKN,DEE,1111111,2A|3A|SL,59.7
+12468,Jaipur Bikaner InterCity Express,Jaipur Bikaner InterCity Express,SF,JP,BKN,1111111,SL|3A,57.3
+12472,Jammu Tawi - Mumbai Bandra (T.) SF Swaraj Express,Jammu Tawi - Mumbai Bandra (T.) SF Swaraj Express,SF,JAT,BDTS,1111111,2A|3A|SL,63.2
+12477,Jamnagar - Jammu Tawi SF Sindhu Express,Jamnagar - Jammu Tawi SF Sindhu Express,SF,JAM,JAT,1111111,2A|3A|SL,59.4
+12479,JODHPUR - MUMBAI BANDRA Suryanagari SF Exp,JODHPUR - MUMBAI BANDRA Suryanagari SF Exp,SF,JU,BDTS,1111111,2A|3A|SL,55.0
+12480,MUMBAI BANDRA - JODHPUR Suryanagari SF Exp,MUMBAI BANDRA - JODHPUR Suryanagari SF Exp,SF,BDTS,JU,1111111,2A|3A|SL,55.0
+12491,BARAUNI - JAMMU TAWI Maur Dhwaj Express,BARAUNI - JAMMU TAWI Maur Dhwaj Express,SF,BJU,JAT,1111111,3A|SL,52.4
+12492,JAMMU TAWI - BARAUNI Maur Dhwaj Express,JAMMU TAWI - BARAUNI Maur Dhwaj Express,SF,JAT,BJU,1111111,3A|SL,53.5
+12496,KOLKATA CHITPUR - BIKANER Pratap Exp,KOLKATA CHITPUR - BIKANER Pratap Exp,SF,KOAA,BKN,1111111,2A|3A|SL,60.8
+16359,ERNAKULAM - PATNA Exp,ERNAKULAM - PATNA Exp,Exp,ERS,PNBE,1111111,2A|3A|SL,50.6
+22607,ERNAKULAM - BANGALORE Weekly SF Exp,ERNAKULAM - BANGALORE Weekly SF Exp,SF,ERS,SBC,1111111,2A|3A|SL,55.1
+12449,MADGAON - CHANDIGARH Goa Sampark Kranti Exp,MADGAON - CHANDIGARH Goa Sampark Kranti Exp,SKr,MAO,CDG,1111111,1A|2A|3A|SL,71.0
+12450,CHANDIGARH - MADGAON Goa Sampark Kranti Exp,CHANDIGARH - MADGAON Goa Sampark Kranti Exp,SKr,CDG,MAO,1111111,1A|2A|3A|SL,70.2
+12451,Shram Shakti Express,Shram Shakti Express,SF,CNB,NDLS,1111111,1A|2A|3A|SL,66.8
+12452,Shram Shakti Express,Shram Shakti Express,SF,NDLS,CNB,1111111,1A|2A|3A|SL,70.4
+12453,Ranchi-New Delhi Rajdhani Express,Ranchi-New Delhi Rajdhani Express,Raj,RNC,NDLS,1111111,1A|2A|3A,75.9
+12454,New Delhi-Ranchi Rajdhani Express,New Delhi-Ranchi Rajdhani Express,Raj,NDLS,RNC,1111111,1A|2A|3A,72.5
+12459,NewDelhi-Amritsar SF InterCity,NewDelhi-Amritsar SF InterCity,SF,NDLS,ASR,1111111,CC,56.0
+12460,Amritsar-New Delhi Intercity Express,Amritsar-New Delhi Intercity Express,SF,ASR,NDLS,1111111,CC,56.6
+12461,Mandore Express,Mandore Express,SF,DLI,JU,1111111,1A|2A|3A|SL,58.6
+12462,Mandore Express,Mandore Express,SF,JU,DLI,1111111,1A|2A|3A|SL,59.5
+12464,Rajasthan Sampark Kranti Express,Rajasthan Sampark Kranti Express,SKr,JU,DEE,1111111,1A|2A|SL,58.2
+12465,Indore-Jodhpur Ranthambhore Express,Indore-Jodhpur Ranthambhore Express,SF,INDB,JU,1111111,3A|SL|CC,58.1
+12466,Jodhpur-Indore Ranthambhore Intercity Express,Jodhpur-Indore Ranthambhore Intercity Express,SF,JU,INDB,1111111,3A|SL|CC,55.2
+12469,Kanpur Jammu Express,Kanpur Jammu Express,SF,CNB,JAT,1111111,3A|SL,54.7
+12470,Jammu Kanpur Express,Jammu Kanpur Express,SF,JAT,CNB,1111111,3A|SL,55.2
+12473,Sarvodaya SF Express,Sarvodaya SF Express,SF,ADI,JAT,1111111,2A|3A|SL,61.4
+12474,Sarvodaya SF Express,Sarvodaya SF Express,SF,JAT,ADI,1111111,2A|3A|SL,62.0
+12478,Jammu Tawi - Jamnagar (Weekly) Sindhu SF Express,Jammu Tawi - Jamnagar (Weekly) Sindhu SF Express,SF,JAT,JAM,1111111,2A|3A|SL,59.3
+12493,Bangalore-Hazrat Nizammudin Rajdhani Express,Bangalore-Hazrat Nizammudin Rajdhani Express,Raj,SBC,NZM,1111111,1A|2A|3A,68.5
+12494,Hazrat Nizamuddin-Bangalore Rajdhani Express,Hazrat Nizamuddin-Bangalore Rajdhani Express,Raj,NZM,SBC,1111111,1A|2A|3A,70.4
+12501,GUWAHATI - NEW DELHI Poorvottar Sampark Kranti Exp,GUWAHATI - NEW DELHI Poorvottar Sampark Kranti Exp,SKr,GHY,NDLS,1111111,1A|2A|3A|SL,63.7
+12502,NEW DELHI - GUWAHATI Poorvottar Sampark Kranti Exp,NEW DELHI - GUWAHATI Poorvottar Sampark Kranti Exp,SKr,NDLS,SCL,1111111,1A|2A|3A|SL,60.7
+12507,TRIVANDRUM - GUWAHATI SF Exp,TRIVANDRUM - GUWAHATI SF Exp,SF,TVC,GHY,1111111,2A|3A|SL,56.6
+12508,GUWAHATI - TRIVANDRUM SF Exp,GUWAHATI - TRIVANDRUM SF Exp,SF,GHY,TVC,1111111,2A|3A|SL,55.8
+12511,Rapti Sagar Express,Rapti Sagar Express,SF,GKP,TVC,1111111,2A|3A|SL,55.0
+12512,Rapti Sagar Expres,Rapti Sagar Expres,SF,TVC,GKP,1111111,2A|3A|SL,56.4
+12514,GUWAHATI - SECUNDERABAD Exp,GUWAHATI - SECUNDERABAD Exp,SF,GHY,SC,1111111,2A|3A|SL,55.7
+12519,MUMBAI LTT - KAMAKHYA AC Exp,MUMBAI LTT - KAMAKHYA AC Exp,SF,LTT,KYQ,1111111,2A|3A|SL,67.8
+12520,KAMAKHYA - MUMBAI LTT AC Exp,KAMAKHYA - MUMBAI LTT AC Exp,SF,KYQ,LTT,1111111,2A|3A|SL,68.7
+12522,Raptisagar Express,Raptisagar Express,SF,ERS,BJU,1111111,2A|3A|SL,56.7
+12535,Lucknow-Raipur Garib Rath Express,Lucknow-Raipur Garib Rath Express,GR,LJN,R,1111111,3A,55.3
+12536,Raipur-Lucknow Garib Rath,Raipur-Lucknow Garib Rath,GR,R,LJN,1111111,3A,54.7
+12539,YESVANTPUR - LUCKNOW SF Exp,YESVANTPUR - LUCKNOW SF Exp,SF,YPR,LKO,1111111,2A|3A|SL,55.5
+12540,LUCKNOW - YESVANTPUR SF Exp,LUCKNOW - YESVANTPUR SF Exp,SF,LKO,YPR,1111111,2A|3A|SL,56.7
+12541,Gorakhpur-Mumbai LTT SF Express,Gorakhpur-Mumbai LTT SF Express,SF,GKP,LTT,1111111,2A|3A|SL,55.2
+12543,Yesvantpur-Tirupati Tri Weekly Intercity,Yesvantpur-Tirupati Tri Weekly Intercity,SF,YPR,TPTY,1111111,CC,55.9
+12544,Tirupati-Yesvantpur Tri Weekly SF Intercity,Tirupati-Yesvantpur Tri Weekly SF Intercity,SF,TPTY,YPR,1111111,CC,56.7
+12549,DURG - JAMMU TAWI SF Exp,DURG - JAMMU TAWI SF Exp,SF,DURG,JAT,1111111,1A|2A|3A|SL,56.6
+12550,JAMMU TAWI - DURG SF Exp,JAMMU TAWI - DURG SF Exp,SF,JAT,DURG,1111111,1A|2A|3A|SL,56.2
+12498,Shan-e-Punjab Express,Shan-e-Punjab Express,SF,ASR,NDLS,1111111,CC,59.1
+12506,DELHI ANAND VIHAR - GUWAHATI North East Exp,DELHI ANAND VIHAR - GUWAHATI North East Exp,SF,ANVT,GHY,1111111,2A|3A|SL,55.2
+12510,GUWAHATI - BENGALURU (Kaziranga) SF Express,GUWAHATI - BENGALURU (Kaziranga) SF Express,SF,GHY,SBC,1111111,2A|3A|SL,56.1
+12515,RIVANDRUM - GUWAHATI Exp,RIVANDRUM - GUWAHATI Exp,SF,TVC,GHY,1111111,2A|3A|SL,54.6
+12516,GUWAHATI - TRIVANDRUM CENTRAL EXP,GUWAHATI - TRIVANDRUM CENTRAL EXP,SF,GHY,TVC,1111111,2A|3A|SL,55.1
+12517,KOLKATA - GUWAHATI Garib Rath Exp,KOLKATA - GUWAHATI Garib Rath Exp,GR,KOAA,GHY,1111111,3A,57.1
+12518,GUWAHATI - KOLKATA Garib Rath Exp,GUWAHATI - KOLKATA Garib Rath Exp,GR,GHY,KOAA,1111111,3A,57.1
+12523,New Jalpaiguri-New Delhi Superfast Express,New Jalpaiguri-New Delhi Superfast Express,SF,NJP,NDLS,1111111,2A|3A|SL,53.7
+12524,New Delhi New Jalpaiguri SuperFast Express,New Delhi New Jalpaiguri SuperFast Express,SF,NDLS,NJP,1111111,2A|3A|SL,54.6
+12545,RAXAUL - MUMBAI LTT Karmabhoomi Exp,RAXAUL - MUMBAI LTT Karmabhoomi Exp,SF,RXL,LTT,1111111,SL|3A,58.3
+12557,Sapt Kranti SF Express,Sapt Kranti SF Express,SF,MFP,ANVT,1111111,1A|2A|3A|SL,56.0
+12558,Sapt Kranti SF Express,Sapt Kranti SF Express,SF,ANVT,MFP,1111111,1A|2A|3A|SL,54.1
+12569,Jaynagar-Delhi AnandViharT Garib Rath,Jaynagar-Delhi AnandViharT Garib Rath,GR,JYG,ANVT,1111111,3A,61.8
+12570,Anand Vihar Terminus-Jaynagar Garib Rath Express,Anand Vihar Terminus-Jaynagar Garib Rath Express,GR,ANVT,JYG,1111111,3A,61.1
+12573,SainagarShirdi-Howrah Express,SainagarShirdi-Howrah Express,SF,SNSI,HWH,1111111,2A|3A|SL,60.6
+12578,MYSORE - DARBHANGA BAGMATI SF Exp,MYSORE - DARBHANGA BAGMATI SF Exp,SF,MYS,DBG,1111111,2A|3A|SL,55.9
+12581,Pune Bhubaneshwar Express,Pune Bhubaneshwar Express,SF,PUNE,BBS,1111111,2A|3A|SL,55.7
+12582,Bhubaneshwar-Pune Express,Bhubaneshwar-Pune Express,SF,BBS,PUNE,1111111,2A|3A|SL,54.9
+12583,LUCKNOW - DELHI ANAND VIHAR T DOUBLE DECKER,LUCKNOW - DELHI ANAND VIHAR T DOUBLE DECKER,SF,LJN,ANVT,1111111,2A|3A|SL,53.7
+12584,DELHI ANAND VIHAR T - LUCKNOW DOUBLE DECKER,DELHI ANAND VIHAR T - LUCKNOW DOUBLE DECKER,SF,ANVT,LJN,1111111,2A|3A|SL,53.9
+12592,YESVANTPUR - GORAKHPUR SF Exp,YESVANTPUR - GORAKHPUR SF Exp,SF,YPR,GKP,1111111,2A|3A|SL,54.6
+12593,Lucknow-Bhopal Garib Rath,Lucknow-Bhopal Garib Rath,GR,LJN,BPL,1111111,3A,54.0
+12594,Bhopal-Lucknow Garib Rath Express,Bhopal-Lucknow Garib Rath Express,GR,BPL,LJN,1111111,3A,53.2
+12605,Pallavan Superfast Express,Pallavan Superfast Express,SF,MS,TPJ,1111111,CC,60.2
+12606,Pallavan Superfast Express,Pallavan Superfast Express,SF,TPJ,MS,1111111,CC,60.2
+12609,CHENNAI CENT - BANGALORE SF Intercity Exp,CHENNAI CENT - BANGALORE SF Intercity Exp,SF,MAS,SBC,1111111,CC,55.7
+12587,Amarnath Express,Amarnath Express,SF,GKP,JAT,1111111,2A|3A|SL,56.1
+12588,Amarnath Express,Amarnath Express,SF,JAT,GKP,1111111,2A|3A|SL,56.5
+12589,Gorakhpur-Secunderabad Express,Gorakhpur-Secunderabad Express,SF,GKP,SC,1111111,2A|3A|SL,56.4
+12590,Secunderabad - Gorakhpur Express,Secunderabad - Gorakhpur Express,SF,SC,GKP,1111111,2A|3A|SL,57.4
+12601,Chennai Mangalore Mail,Chennai Mangalore Mail,SF,MAS,MAQ,1111111,2A|3A|SL|FC,55.6
+12602,Chennai Mail,Chennai Mail,SF,MAQ,MAS,1111111,2A|3A|SL|FC,55.0
+12603,Chennai - Hyderabad Express,Chennai - Hyderabad Express,SF,MAS,HYB,1111111,1A|2A|3A|SL,55.0
+12604,Hyderabad - Chennai Express,Hyderabad - Chennai Express,SF,HYB,MAS,1111111,1A|2A|3A|SL,55.0
+12611,Chennai Central-H.Nizamuddin Garib Rath Express,Chennai Central-H.Nizamuddin Garib Rath Express,GR,MAS,NZM,1111111,3A,77.3
+12612,H Nizamuddin-Chennai Garib Rath Express,H Nizamuddin-Chennai Garib Rath Express,GR,NZM,MAS,1111111,3A,77.0
+12613,Tippu Express,Tippu Express,SF,MYS,SBC,1111111,CC,55.6
+12614,Tippu Express,Tippu Express,SF,SBC,MYS,1111111,CC,55.6
+12620,MANGALORE CENT - MUMBAI LTT Matsyagandha Exp,MANGALORE CENT - MUMBAI LTT Matsyagandha Exp,SF,MAQ,LTT,1111111,2A|3A|SL,74.5
+12623,Chennai Tiruvananthapuram SF Mail,Chennai Tiruvananthapuram SF Mail,SF,MAS,TVC,1111111,1A|2A|3A|SL,58.0
+12629,Karnataka Sampark Kranti Express,Karnataka Sampark Kranti Express,SKr,YPR,NZM,1111111,1A|2A|3A|SL,58.8
+12630,Karnataka Sampark Kranti Express,Karnataka Sampark Kranti Express,SKr,NZM,YPR,1111111,1A|2A|3A|SL,57.0
+12643,Swarna Jayanthi Express,Swarna Jayanthi Express,SF,TVC,NZM,1111111,3A|SL,59.4
+12644,Swarna Jayanti Express,Swarna Jayanti Express,SF,NZM,TVC,1111111,3A|SL,56.7
+12649,Karnataka Sampark Kranti Express,Karnataka Sampark Kranti Express,SKr,YPR,NZM,1111111,1A|2A|3A|SL,64.9
+12650,Karnataka Sampark Kranti Express,Karnataka Sampark Kranti Express,SKr,NZM,YPR,1111111,1A|2A|3A|SL,62.8
+12651,MADURAI - DELHI H NIZAMUDDIN Tamil Nadu S Kranti,MADURAI - DELHI H NIZAMUDDIN Tamil Nadu S Kranti,SKr,MDU,NZM,1111111,1A|2A|3A|SL,63.6
+12654,Mangalore Tiruchirappalli Weekly Superfast Express,Mangalore Tiruchirappalli Weekly Superfast Express,SF,MAQ,TPJ,1111111,2A|3A|SL,55.2
+12657,CHENNAI - BANGALORE Mail,CHENNAI - BANGALORE Mail,SF,MAS,SBC,1111111,1A|2A|3A|SL,61.2
+12658,BANGALORE - CHENNAI Mail,BANGALORE - CHENNAI Mail,SF,SBC,MAS,1111111,1A|2A|3A|SL,61.2
+12664,Tiruchirappalli-Howrah Express,Tiruchirappalli-Howrah Express,SF,TPJ,HWH,1111111,2A|3A|SL,57.3
+15605,Jorhat Town InterCity Express,Jorhat Town InterCity Express,Exp,GHY,MXN,1111111,3A|SL,36.8
+12618,NEW DELHI H NIZAMUDDIN - ERNAKULAM Mangala Lakshadweep Exp,NEW DELHI H NIZAMUDDIN - ERNAKULAM Mangala Lakshadweep Exp,SF,NZM,ERS,1111111,2A|3A|SL,63.0
+12634,KANNIYAKUMARI - CHENNAI EGMORE SF Exp,KANNIYAKUMARI - CHENNAI EGMORE SF Exp,SF,CAPE,MS,1111111,1A|2A|3A|SL,55.0
+12642,D H NIZAMUDDIN - KANYAKUMARI Thirukkural Exp,D H NIZAMUDDIN - KANYAKUMARI Thirukkural Exp,SF,NZM,CAPE,1111111,2A|3A|SL,57.5
+12645,Millennium Expres,Millennium Expres,SF,ERS,NZM,1111111,2A|3A|SL,60.8
+12646,Millennium Express,Millennium Express,SF,NZM,ERS,1111111,2A|3A|SL,58.5
+12647,Kongu Express,Kongu Express,SF,CBE,NZM,1111111,2A|3A|SL,56.8
+12648,Kongu Express,Kongu Express,SF,NZM,CBE,1111111,2A|3A|SL,54.7
+12655,Navjeevan Express,Navjeevan Express,SF,ADI,MAS,1111111,1A|2A|3A|SL,56.4
+12656,Navajivan Express,Navajivan Express,SF,MAS,ADI,1111111,1A|2A|3A|SL,56.4
+12659,Gurudev Express,Gurudev Express,SF,NCJ,SHM,1111111,2A|3A|SL,54.7
+12660,Shalimar-Nagercoil Gurudev Express,Shalimar-Nagercoil Gurudev Express,SF,SHM,NCJ,1111111,2A|3A|SL,55.0
+12667,CHENNAI EGMORE - NAGERCOIL SF Exp,CHENNAI EGMORE - NAGERCOIL SF Exp,SF,MS,NCJ,1111111,2A|3A|SL,54.5
+12668,NAGERCOIL - CHENNAI EGMORE SF Exp,NAGERCOIL - CHENNAI EGMORE SF Exp,SF,NCJ,MS,1111111,2A|3A|SL,56.3
+12673,Cheran Express,Cheran Express,SF,MAS,CBE,1111111,1A|2A|3A|SL,62.1
+12674,Cheran Express,Cheran Express,SF,CBE,MAS,1111111,1A|2A|3A|SL,60.2
+12677,Bangalore City - Ernakulam Intercity SF Express,Bangalore City - Ernakulam Intercity SF Express,SF,SBC,ERS,1111111,CC,55.0
+12678,Ernakulam-BangaloreCity Intercity Express,Ernakulam-BangaloreCity Intercity Express,SF,ERS,SBC,1111111,CC,55.0
+12681,Chennai-Coimbatore Express,Chennai-Coimbatore Express,SF,MAS,CBE,1111111,2A|3A|SL,59.6
+12682,Coimbatore-Chennai Express,Coimbatore-Chennai Express,SF,CBE,MAS,1111111,2A|3A|SL,62.1
+12683,ERNAKULAM - BANGALORE SF Exp,ERNAKULAM - BANGALORE SF Exp,SF,ERS,SBC,1111111,2A|3A|SL,55.1
+12695,Chennai-Trivandrum SuperFast Express,Chennai-Trivandrum SuperFast Express,SF,MAS,TVC,1111111,2A|3A|SL|FC,56.7
+12696,Trivandrum-Chennai Superfast Express,Trivandrum-Chennai Superfast Express,SF,TVC,MAS,1111111,2A|3A|SL|FC,55.3
+12697,Chennai-Thiruvananthapuram Express,Chennai-Thiruvananthapuram Express,SF,MAS,TVC,1111111,2A|3A|SL,59.3
+12698,Thiruvananthapuram Central Chennai Central weekly express,Thiruvananthapuram Central Chennai Central weekly express,SF,TVC,MAS,1111111,2A|3A|SL,55.9
+12707,Andhra Pradesh Sampark Kranti Express,Andhra Pradesh Sampark Kranti Express,SKr,TPTY,NZM,1111111,2A|3A|SL,63.5
+12708,Andhra Pradesh Sampark Kranti Express,Andhra Pradesh Sampark Kranti Express,SKr,NZM,TPTY,1111111,2A|3A|SL,60.3
+12711,Pinakini Express,Pinakini Express,SF,BZA,MAS,1111111,CC,61.6
+12712,Pinakini Express,Pinakini Express,SF,MAS,BZA,1111111,CC,60.8
+12714,Satavahana Express,Satavahana Express,SF,SC,BZA,1111111,CC,62.9
+12715,Sachkhand SF Express,Sachkhand SF Express,SF,NED,ASR,1111111,2A|3A|SL,59.9
+15718,Mariani-Guwahati Intercity Express,Mariani-Guwahati Intercity Express,Exp,MXN,GHY,1111111,SL|3A,39.4
+12666,KANYAKUMARI - KOL HOWRAH Weekly Exp,KANYAKUMARI - KOL HOWRAH Weekly Exp,SF,CAPE,HWH,1111111,2A|3A|SL,55.9
+12669,CHENNAI CENTRAL - CHHAPRA Ganga Kaveri Exp,CHENNAI CENTRAL - CHHAPRA Ganga Kaveri Exp,SF,MAS,CPR,1111111,2A|3A|SL,55.7
+12670,CHHAPRA - CHENNAI CENTRAL Ganga Kaveri Exp,CHHAPRA - CHENNAI CENTRAL Ganga Kaveri Exp,SF,CPR,MAS,1111111,2A|3A|SL,56.6
+12685,Chennai - Mangalore Express,Chennai - Mangalore Express,SF,MAS,MAQ,1111111,1A|2A|3A|SL,55.3
+12686,Mangalore - Chennai Express,Mangalore - Chennai Express,SF,MAQ,MAS,1111111,1A|2A|3A|SL,56.1
+12687,Chennai Dehradun Express,Chennai Dehradun Express,SF,MAS,DDN,1111111,2A|3A|SL,57.5
+12688,Dehradun Chennai Express,Dehradun Chennai Express,SF,DDN,MAS,1111111,2A|3A|SL,58.0
+12690,NAGERCOIL - CHENNAI SF Exp,NAGERCOIL - CHENNAI SF Exp,SF,NCJ,MAS,1111111,3A|SL,55.3
+12705,Guntur-Secunderabad SF Intercity,Guntur-Secunderabad SF Intercity,SF,GNT,SC,1111111,CC,56.0
+12706,Secunderabad-Guntur SF Intercity,Secunderabad-Guntur SF Intercity,SF,SC,GNT,1111111,CC,56.7
+12716,Sachkhand SF Express,Sachkhand SF Express,SF,ASR,NED,1111111,2A|3A|SL,60.9
+12719,AJMER - HYDERABAD DECCAN SF Exp,AJMER - HYDERABAD DECCAN SF Exp,SF,AII,HYB,1111111,2A|3A|SL,55.5
+12720,HYDERABAD DECCAN - AJMER SF Exp,HYDERABAD DECCAN - AJMER SF Exp,SF,HYB,AII,1111111,2A|3A|SL,55.9
+12725,Siddhaganga Intercity Express,Siddhaganga Intercity Express,SF,SBC,DWR,1111111,CC,55.5
+12726,Siddhaganga InterCity Express,Siddhaganga InterCity Express,SF,DWR,SBC,1111111,CC,55.5
+12731,Tirupati-Secunderabad Express,Tirupati-Secunderabad Express,SF,TPTY,SC,1111111,2A|3A|SL,56.2
+12732,Secunderabad-Tirupati Express,Secunderabad-Tirupati Express,SF,SC,TPTY,1111111,2A|3A|SL,55.2
+12733,Narayanadri Express,Narayanadri Express,SF,TPTY,SC,1111111,1A|2A|3A|SL,55.1
+12734,Narayanadri Express,Narayanadri Express,SF,SC,TPTY,1111111,1A|2A|3A|SL,55.1
+12740,Secunderabad-Visakhapatnam Garib Rath,Secunderabad-Visakhapatnam Garib Rath,GR,SC,VSKP,1111111,3A,62.3
+12741,VASCO DA GAMA - PATNA SF Exp,VASCO DA GAMA - PATNA SF Exp,SF,VSG,PNBE,1111111,2A|3A|SL,59.0
+12750,Mumbai LTT-Visakhapatnam SF Express,Mumbai LTT-Visakhapatnam SF Express,SF,LTT,VSKP,1111111,1A|2A|3A|SL,57.0
+12753,Chennai-NewJalpaiguri SF Express,Chennai-NewJalpaiguri SF Express,SF,MAS,NJP,1111111,2A|3A|SL,55.4
+12754,New Jalpaiguri-Chennai SF Express,New Jalpaiguri-Chennai SF Express,SF,NJP,MAS,1111111,2A|3A|SL,55.2
+12763,Padmavati Express,Padmavati Express,SF,TPTY,SC,1111111,2A|3A|SL,57.4
+12764,Padmavati Express,Padmavati Express,SF,SC,TPTY,1111111,2A|3A|SL,59.0
+12717,Ratnachal SF Express,Ratnachal SF Express,SF,VSKP,BZA,1111111,CC,57.7
+12718,Ratnachal SF Express,Ratnachal SF Express,SF,BZA,VSKP,1111111,CC,58.5
+12721,Dakshin SF Express,Dakshin SF Express,SF,HYB,NZM,1111111,2A|3A|SL,56.5
+12722,Dakshin SF Express,Dakshin SF Express,SF,NZM,HYB,1111111,2A|3A|SL,55.4
+12729,Pune-Nanded Express,Pune-Nanded Express,SF,PUNE,NED,1111111,2A|3A|SL,55.2
+12730,Nanded-Pune SuperFast Express,Nanded-Pune SuperFast Express,SF,NED,PUNE,1111111,2A|3A|SL,55.2
+12785,Kacheguda-Bangalore SF Express,Kacheguda-Bangalore SF Express,SF,KCG,SBC,1111111,1A|2A|3A|SL,55.1
+12789,Rameswaram Kanyakumari SF Express,Rameswaram Kanyakumari SF Express,SF,RMM,CAPE,1111111,3A|SL,55.5
+12790,Kanyakumari Rameswaram SF Express,Kanyakumari Rameswaram SF Express,SF,CAPE,RMM,1111111,3A|SL,55.5
+12791,SECUNDERABAD - DANAPUR SF EXP,SECUNDERABAD - DANAPUR SF EXP,SF,SC,DNR,1111111,2A|3A|SL,55.5
+12793,Chennai Egmore Madurai BI-Weekly Superfast Express,Chennai Egmore Madurai BI-Weekly Superfast Express,SF,MS,MDU,1111111,1A|2A|3A|SL,55.6
+12794,Madurai Chennai Egmore BI-Weekly Superfast Express,Madurai Chennai Egmore BI-Weekly Superfast Express,SF,MDU,MS,1111111,1A|2A|3A|SL,55.2
+12805,Janmabhoomi Express,Janmabhoomi Express,SF,VSKP,SC,1111111,CC,55.5
+12806,Janmabhoomi Express,Janmabhoomi Express,SF,SC,VSKP,1111111,CC,55.1
+12813,Steel Express,Steel Express,SF,HWH,TATA,1111111,1A|3A|CC,63.8
+12814,Steel Express,Steel Express,SF,TATA,HWH,1111111,1A|3A|CC,61.2
+12816,New Delhi-Puri Superfast Express,New Delhi-Puri Superfast Express,SF,NDLS,PURI,1111111,2A|3A|SL,60.0
+12819,Orissa Sampark Kranti Express,Orissa Sampark Kranti Express,SKr,BBS,NDLS,1111111,2A|3A|SL,61.7
+12820,Orissa Sampark Kranti Express,Orissa Sampark Kranti Express,SKr,NDLS,BBS,1111111,2A|3A|SL,62.0
+12821,Dhauli Express,Dhauli Express,SF,HWH,PURI,1111111,CC,59.1
+12822,Dhauli Express,Dhauli Express,SF,PURI,HWH,1111111,CC,59.6
+12829,Chennai Bhubaneswar SF Express,Chennai Bhubaneswar SF Express,SF,MAS,BBS,1111111,2A|3A|SL,59.9
+12830,Bhubaneswar Chennai Superfast Express,Bhubaneswar Chennai Superfast Express,SF,BBS,MAS,1111111,2A|3A|SL,58.5
+12831,DHANBAD - BHUBANESWAR Garib Rath Exp,DHANBAD - BHUBANESWAR Garib Rath Exp,GR,DHN,BBS,1111111,3A,48.0
+12832,BHUBANESWAR - DHANBAD Garib Rath Exp,BHUBANESWAR - DHANBAD Garib Rath Exp,GR,BBS,DHN,1111111,3A,53.5
+12833,AHMEDABAD - HOWRAH SF EXP,AHMEDABAD - HOWRAH SF EXP,SF,ADI,HWH,1111111,2A|3A|SL,55.5
+12834,HOWRAH - AHMEDABAD SF EXP,HOWRAH - AHMEDABAD SF EXP,SF,HWH,ADI,1111111,2A|3A|SL,55.7
+12781,Mysore-Nizamuddin Swarna Jayanti Express,Mysore-Nizamuddin Swarna Jayanti Express,SF,MYS,NZM,1111111,2A|3A|SL,58.3
+12787,Bilaspur Tirunelveli SF Express,Bilaspur Tirunelveli SF Express,SF,BSP,TEN,1111111,2A|3A|SL,55.5
+12788,Tirunelveli Bilaspur SF Express,Tirunelveli Bilaspur SF Express,SF,TEN,BSP,1111111,2A|3A|SL,55.9
+12804,Swarna Jayanti Express,Swarna Jayanti Express,SF,NZM,VSKP,1111111,2A|3A|SL,59.2
+12807,Samata Express,Samata Express,SF,VSKP,NZM,1111111,2A|3A|SL,55.7
+12808,Samata Express,Samata Express,SF,NZM,VSKP,1111111,2A|3A|SL,56.5
+12815,Puri New Delhi Superfast Express,Puri New Delhi Superfast Express,SF,PURI,NDLS,1111111,2A|3A|SL,60.0
+12823,Chhattisgarh Sampark Kranti Express,Chhattisgarh Sampark Kranti Express,SKr,DURG,NZM,1111111,1A|2A|3A|SL,60.8
+12824,Chhattisgarh Sampark Kranti Express,Chhattisgarh Sampark Kranti Express,SKr,NZM,DURG,1111111,1A|2A|3A|SL,59.0
+12825,Jharkhand Sampark Kranti Express,Jharkhand Sampark Kranti Express,SKr,RNC,NDLS,1111111,2A|3A|SL,61.7
+12839,Howrah Chennai Superfast Mail,Howrah Chennai Superfast Mail,SF,HWH,MAS,1111111,1A|2A|3A|SL,59.2
+12887,Howrah-Puri Express,Howrah-Puri Express,SF,HWH,PURI,1111111,2A|3A|SL,55.8
+12882,Puri Howrah Garib Rath,Puri Howrah Garib Rath,GR,PURI,HWH,1111111,3A,56.8
+12881,Howrah Puri Garib Rath,Howrah Puri Garib Rath,GR,HWH,PURI,1111111,3A,55.8
+12875,PURI - NEW DELHI Neelanchal SF Exp,PURI - NEW DELHI Neelanchal SF Exp,SF,PURI,NDLS,1111111,2A|3A|SL,55.0
+12876,NEW DELHI - PURI Neelanchal SF Exp,NEW DELHI - PURI Neelanchal SF Exp,SF,NDLS,PURI,1111111,2A|3A|SL,55.1
+12877,Ranchi-New Delhi Garib Rath,Ranchi-New Delhi Garib Rath,GR,RNC,NDLS,1111111,3A,75.9
+12780,DELHI H NIZAMUDDIN - VASCO DA GAMA Goa Exp,DELHI H NIZAMUDDIN - VASCO DA GAMA Goa Exp,SF,NZM,VSG,1111111,2A|3A|SL,55.9
+12843,Puri Ahmedabad Superfast Express,Puri Ahmedabad Superfast Express,SF,PURI,ADI,1111111,2A|3A|SL,56.2
+12844,Ahmedabad Puri Superfast Express,Ahmedabad Puri Superfast Express,SF,ADI,PURI,1111111,2A|3A|SL,54.8
+12879,MUMBAI LTT - BHUBANESWAR SF Exp,MUMBAI LTT - BHUBANESWAR SF Exp,SF,LTT,BBS,1111111,2A|3A|SL,57.1
+12880,BHUBANESWAR - MUMBAI LTT SF Exp,BHUBANESWAR - MUMBAI LTT SF Exp,SF,BBS,LTT,1111111,2A|3A|SL,58.8
+12888,Howrah Express,Howrah Express,SF,PURI,HWH,1111111,2A|3A|SL,56.8
+12895,Kolkata-Puri Express,Kolkata-Puri Express,SF,HWH,PURI,1111111,2A|3A|SL,55.8
+12896,Puri-Howrah Express,Puri-Howrah Express,SF,PURI,HWH,1111111,2A|3A|SL,56.8
+12908,Maharashtra Sampark Kranti Express,Maharashtra Sampark Kranti Express,SKr,NZM,BDTS,1111111,2A|3A|SL,67.5
+12911,Valsad-Haridwar Exp,Valsad-Haridwar Exp,SF,BL,HW,1111111,2A|3A|SL,58.3
+12913,Indore-Nagpur Weekly Express,Indore-Nagpur Weekly Express,SF,INDB,NGP,1111111,2A|3A|SL,55.1
+12912,Haridwar Valsad Superfast Express,Haridwar Valsad Superfast Express,SF,HW,BL,1111111,2A|3A|SL,60.8
+12919,Malwa Express,Malwa Express,SF,INDB,JAT,1111111,2A|3A|SL,56.0
+12914,Nagpur-Indore Weekly Express,Nagpur-Indore Weekly Express,SF,NGP,INDB,1111111,2A|3A|SL,56.3
+12921,Flying Rani Express,Flying Rani Express,SF,BCT,ST,1111111,CC,56.4
+12920,Malwa Express,Malwa Express,SF,JAT,INDB,1111111,2A|3A|SL,55.3
+12923,Indore Nagpur Express,Indore Nagpur Express,SF,INDB,NGP,1111111,2A|3A|SL,55.2
+12922,Flying Rani Express,Flying Rani Express,SF,ST,BCT,1111111,CC|FC,55.4
+12924,Indore Express,Indore Express,SF,NGP,INDB,1111111,2A|3A|SL,58.3
+12927,Mumbai Central -Vadodara Express,Mumbai Central -Vadodara Express,SF,BCT,BRC,1111111,1A|2A|3A|SL,61.1
+12928,Vadodara - Mumbai Central Express,Vadodara - Mumbai Central Express,SF,BRC,BCT,1111111,1A|2A|3A|SL,62.7
+12929,Valsad Dahod InterCity Express,Valsad Dahod InterCity Express,SF,BL,DHD,1111111,SL|3A,57.3
+12930,Dahod Valsad InterCity Express,Dahod Valsad InterCity Express,SF,DHD,BL,1111111,FC,55.8
+12935,Bandra Surat InterCity Express,Bandra Surat InterCity Express,SF,BDTS,ST,1111111,CC|FC,58.2
+12936,Surat Bandra InterCity Express,Surat Bandra InterCity Express,SF,ST,BDTS,1111111,CC|FC,58.2
+12937,GANDHIDHAM - HOWRAH Garbha Exp,GANDHIDHAM - HOWRAH Garbha Exp,SF,GIMB,HWH,1111111,2A|3A|SL,56.9
+12938,HOWRAH - GANDHIDHAM Garbha Exp,HOWRAH - GANDHIDHAM Garbha Exp,SF,HWH,GIMB,1111111,2A|3A|SL,59.4
+12939,Pune-Jaipur SF Express,Pune-Jaipur SF Express,SF,PUNE,JP,1111111,2A|3A|SL,58.3
+12940,Jaipur-Pune SF Express,Jaipur-Pune SF Express,SF,JP,PUNE,1111111,2A|3A|SL,57.0
+12901,Gujarat Mail,Gujarat Mail,SF,BCT,ADI,1111111,1A|2A|3A|SL,56.7
+12902,Gujarat Mail,Gujarat Mail,SF,ADI,BCT,1111111,1A|2A|3A|SL,56.1
+12907,Maharashtra Sampark Kranti Express,Maharashtra Sampark Kranti Express,SKr,BDTS,NZM,1111111,2A|3A|SL,65.3
+12917,Gujarat Sampark Kranti Express,Gujarat Sampark Kranti Express,SKr,ADI,NZM,1111111,2A|3A|SL,62.6
+12943,Valsad-Kanpur Udyogkarmi Express,Valsad-Kanpur Udyogkarmi Express,SF,BL,CNB,1111111,2A|3A|SL,54.8
+12944,Kanpur-Valsad Udyogkarmi Express,Kanpur-Valsad Udyogkarmi Express,SF,CNB,BL,1111111,2A|3A|SL,55.3
+12947,Azimabad Express,Azimabad Express,SF,ADI,PNBE,1111111,3A|SL,57.2
+12965,Gwalior Udaipur Express,Gwalior Udaipur Express,SF,GWL,UDZ,1111111,1A|2A|3A|SL,55.4
+12966,Udaipur Gwalior Express,Udaipur Gwalior Express,SF,UDZ,GWL,1111111,1A|2A|3A|SL,55.1
+12967,Chennai-Jaipur SF Express,Chennai-Jaipur SF Express,SF,MAS,JP,1111111,1A|2A|3A|SL,60.1
+12968,Jaipur-Chennai SF Express,Jaipur-Chennai SF Express,SF,JP,MAS,1111111,1A|2A|3A|SL,57.4
+12969,Coimbatore-Jaipur Express,Coimbatore-Jaipur Express,SF,CBE,JP,1111111,1A|2A|3A|SL,60.0
+12970,Jaipur-Coimbatore Express,Jaipur-Coimbatore Express,SF,JP,CBE,1111111,1A|2A|3A|SL,57.9
+12971,Bhavnagar Express,Bhavnagar Express,SF,BDTS,BVC,1111111,2A|3A|SL,55.2
+12973,Indore-Jaipur SF Express,Indore-Jaipur SF Express,SF,INDB,JP,1111111,2A|3A|SL,63.1
+12974,Jaipur Indore SF Express,Jaipur Indore SF Express,SF,JP,INDB,1111111,2A|3A|SL,59.9
+12975,Mysore-Jaipur SF Express,Mysore-Jaipur SF Express,SF,MYS,JP,1111111,1A|2A|3A|SL,56.8
+12976,Jaipur-Mysore SF Express,Jaipur-Mysore SF Express,SF,JP,MYS,1111111,1A|2A|3A|SL,55.5
+12977,ERNAKULAM - AJMER Marusagar Exp,ERNAKULAM - AJMER Marusagar Exp,SF,ERS,AII,1111111,1A|2A|3A|SL,64.4
+12978,AJMER - ERNAKULAM Marusagar Exp,AJMER - ERNAKULAM Marusagar Exp,SF,AII,ERS,1111111,1A|2A|3A|SL,64.0
+12979,Mumbai Bandra (T.) - Jaipur (Tri-weekly) SF Exp,Mumbai Bandra (T.) - Jaipur (Tri-weekly) SF Exp,SF,BDTS,JP,1111111,1A|2A|3A|SL,61.2
+12981,Chetak Express,Chetak Express,SF,DEE,UDZ,1111111,2A|3A|SL,55.3
+12982,Chetak Express,Chetak Express,SF,UDZ,DEE,1111111,2A|3A|SL,56.9
+12983,Ajmer-Chandigarh GaribRath Express,Ajmer-Chandigarh GaribRath Express,GR,AII,CDG,1111111,3A,58.0
+12984,Chandigarh-Ajmer GaribRath,Chandigarh-Ajmer GaribRath,GR,CDG,AII,1111111,3A,57.7
+12988,Ajmer Sealdah Express,Ajmer Sealdah Express,SF,AII,SDAH,1111111,2A|3A|SL,60.4
+12991,Udaipur-Ajmer Express,Udaipur-Ajmer Express,SF,UDZ,AII,1111111,CC,55.6
+12992,Ajmer Udaipur Express,Ajmer Udaipur Express,SF,AII,UDZ,1111111,CC,57.3
+12941,Ahmedabad-Asansol (Weekly) SF Parasnath Express,Ahmedabad-Asansol (Weekly) SF Parasnath Express,SF,ADI,ASN,1111111,3A|SL,57.9
+12942,Asansol Ahmedabad (Weekly) SF Express,Asansol Ahmedabad (Weekly) SF Express,SF,ASN,ADI,1111111,3A|SL,59.4
+12963,Mewar Express,Mewar Express,SF,NZM,UDZ,1111111,1A|2A|3A|SL,60.7
+12964,Mewar Express,Mewar Express,SF,UDZ,NZM,1111111,1A|2A|3A|SL,60.7
+12995,Bandra-Udaipur SF Express,Bandra-Udaipur SF Express,SF,BDTS,UDZ,1111111,2A|3A|SL,55.0
+12996,Udaipur Bandra SF Express Slip,Udaipur Bandra SF Express Slip,SF,UDZ,BDTS,1111111,2A|3A|SL,55.9
+13005,Howrah-Amritsar Mail,Howrah-Amritsar Mail,Mail,HWH,ASR,1111111,1A|2A|3A|SL,50.6
+13009,Doon Express,Doon Express,Exp,HWH,DDN,1111111,2A|3A|SL,45.0
+13010,Doon Express,Doon Express,Exp,DDN,HWH,1111111,2A|3A|SL,45.1
+13011,InterCity Express,InterCity Express,Exp,HWH,MLDT,1111111,CC,45.8
+13012,InterCity Express,InterCity Express,Exp,MLDT,HWH,1111111,CC,49.2
+13015,Howrah Bolpur KaviGuru Express,Howrah Bolpur KaviGuru Express,Exp,HWH,BHP,1111111,CC,52.7
+13020,Bagh Express,Bagh Express,Exp,KGM,HWH,1111111,2A|3A|SL,39.3
+13021,Mithila Express,Mithila Express,Exp,HWH,RXL,1111111,2A|3A|SL,41.4
+13022,Mithila Express,Mithila Express,Exp,RXL,HWH,1111111,2A|3A|SL,38.5
+13023,Howrah-Gaya Express,Howrah-Gaya Express,Exp,HWH,GAYA,1111111,SL,43.4
+13025,Howrah-Bhopal Express,Howrah-Bhopal Express,Exp,HWH,BPL,1111111,2A|3A|SL,50.2
+13026,Bhopal-Howrah Express,Bhopal-Howrah Express,Exp,BPL,HWH,1111111,2A|3A|SL,46.4
+13040,Janata Express,Janata Express,Exp,DLI,HWH,1111111,SL|3A,40.1
+13049,Howrah-Amritsar Express,Howrah-Amritsar Express,Exp,HWH,ASR,1111111,3A|SL,43.5
+13050,Amritsar Howrah Express,Amritsar Howrah Express,Exp,ASR,HWH,1111111,3A|SL,42.2
+13072,Howrah Express,Howrah Express,Exp,JMP,HWH,1111111,1A|2A|3A|SL,46.7
+13105,Sealdah-Ballia Express,Sealdah-Ballia Express,Exp,SDAH,BUI,1111111,3A|SL,40.5
+13111,Lal Quila Express,Lal Quila Express,Exp,KOAA,DLI,1111111,3A|SL,49.4
+13013,Barddhaman Rampurhat Tri-Weekly Express,Barddhaman Rampurhat Tri-Weekly Express,Exp,BWN,RPH,1111111,SL|3A,48.0
+13014,Rampurhat-Barddhaman Tri-Weekly Express,Rampurhat-Barddhaman Tri-Weekly Express,Exp,RPH,BWN,1111111,CC,42.0
+13016,Bolpur-Howrah Kavi Guru Express,Bolpur-Howrah Kavi Guru Express,Exp,BHP,HWH,1111111,CC,51.2
+13024,Gaya-Howrah Express,Gaya-Howrah Express,Exp,GAYA,HWH,1111111,SL,42.2
+13112,Lal Quila Express,Lal Quila Express,Exp,DLI,KOAA,1111111,3A|SL,44.8
+13133,Sealdah-Varanasi Express,Sealdah-Varanasi Express,Exp,SDAH,BSB,1111111,SL,35.7
+13134,Varanasi- Sealdah Express,Varanasi- Sealdah Express,Exp,BSB,SDAH,1111111,SL,33.2
+13147,Uttar Banga Express,Uttar Banga Express,Exp,SDAH,NCB,1111111,2A|3A|SL,50.1
+13148,Uttar Banga Express,Uttar Banga Express,Exp,NCB,SDAH,1111111,2A|3A|SL,49.8
+13149,Kanchan Kanya Express,Kanchan Kanya Express,Exp,SDAH,APDJ,1111111,2A|3A|SL,46.9
+13150,Kanchan Kanya Express,Kanchan Kanya Express,Exp,APDJ,SDAH,1111111,2A|3A|SL,47.4
+13152,JammuTawi-Kolkata Chitpur Express,JammuTawi-Kolkata Chitpur Express,Exp,JAT,KOAA,1111111,2A|3A|SL,44.2
+13154,Malda Town-Sealdah Gour Express,Malda Town-Sealdah Gour Express,Exp,MLDT,SDAH,1111111,1A|2A|3A|SL,44.8
+13163,Hatey Bazare Express,Hatey Bazare Express,Exp,SDAH,SHC,1111111,2A|3A|SL,36.6
+13164,Hatey Bazare Express,Hatey Bazare Express,Exp,SHC,SDAH,1111111,2A|3A|SL,34.8
+13185,Ganga Sagar Express,Ganga Sagar Express,Exp,SDAH,JYG,1111111,2A|3A|SL,38.4
+13186,Ganga Sagar Express,Ganga Sagar Express,Exp,JYG,SDAH,1111111,2A|3A|SL,42.1
+13188,Rampurhat- Sealdah Express,Rampurhat- Sealdah Express,Exp,RPH,SDAH,1111111,CC,48.4
+13202,MUMBAI LTT - RAJENDRA NAGAR PATNA Janta Exp,MUMBAI LTT - RAJENDRA NAGAR PATNA Janta Exp,Exp,LTT,RJPB,1111111,2A|3A|SL,48.1
+13225,Jaynagar-Danapur Intercity,Jaynagar-Danapur Intercity,Exp,JYG,DNR,1111111,CC,27.9
+13226,Danapur-Jaynagar Intercity,Danapur-Jaynagar Intercity,Exp,DNR,JYG,1111111,CC,33.6
+13238,Mathura Patna Express,Mathura Patna Express,Exp,MTJ,PNBE,1111111,2A|3A|SL,48.4
+13239,Patna Mathura Express,Patna Mathura Express,Exp,PNBE,MTJ,1111111,2A|3A|SL,45.9
+13240,Mathura Patna Express,Mathura Patna Express,Exp,MTJ,PNBE,1111111,2A|3A|SL,46.3
+13248,RAJENDRA NAGAR - GUWAHATI Capital Exp,RAJENDRA NAGAR - GUWAHATI Capital Exp,Exp,RJPB,GHY,1111111,2A|3A|SL,42.9
+19321,Indore-Rajendranagar Express,Indore-Rajendranagar Express,Exp,INDB,RJPB,1111111,2A|3A|SL,52.0
+13246,Capital Express,Capital Express,Exp,DNR,NJP,1111111,2A|3A|SL,35.6
+13247,GUWAHATI - RAJENDRA NAGAR Capital Exp,GUWAHATI - RAJENDRA NAGAR Capital Exp,Exp,GHY,RJPB,1111111,2A|3A|SL,41.1
+13287,DURG - RAJENDRA NAGAR South Bihar Exp,DURG - RAJENDRA NAGAR South Bihar Exp,Exp,DURG,RJPB,1111111,2A|3A|SL,45.5
+13301,Suvarna Rekha Express,Suvarna Rekha Express,Exp,DHN,TATA,1111111,CC,34.1
+13302,Suvarna Rekha Express,Suvarna Rekha Express,Exp,TATA,DHN,1111111,CC,35.6
+13304,Dhanbad InterCity Express,Dhanbad InterCity Express,Exp,RNC,DHN,1111111,SL|3A,38.9
+13305,Dhanbad-Gaya InterCity,Dhanbad-Gaya InterCity,Exp,DHN,GAYA,1111111,SL|3A,58.2
+13306,Gaya-Dhanbad InterCity,Gaya-Dhanbad InterCity,Exp,GAYA,DHN,1111111,SL|3A,55.5
+13307,Ganga Sutlej Express,Ganga Sutlej Express,Exp,DHN,FZR,1111111,2A|3A|SL,43.2
+13308,Ganga Sutlej Express,Ganga Sutlej Express,Exp,FZR,DHN,1111111,2A|3A|SL,46.3
+13317,Black Diamond Express,Black Diamond Express,Exp,HWH,DHN,1111111,CC,55.1
+13329,Ganga Damodar Express,Ganga Damodar Express,Exp,DHN,PNBE,1111111,2A|3A|SL,47.8
+13330,Ganga Damodar Express,Ganga Damodar Express,Exp,PNBE,DHN,1111111,2A|3A|SL,49.9
+13331,Dhanbad Patna Express,Dhanbad Patna Express,Exp,DHN,PNBE,1111111,2A|3A|SL,43.0
+13332,Patna Dhanbad Express,Patna Dhanbad Express,Exp,PNBE,DHN,1111111,2A|3A|SL,47.6
+13352,ALAPPUZHA - DHANBAD (Bokaro) Express,ALAPPUZHA - DHANBAD (Bokaro) Express,Exp,ALLP,DHN,1111111,2A|3A|SL,45.9
+13404,Vananchal Express,Vananchal Express,Exp,BGP,RNC,1111111,3A|SL,40.8
+13413,Farakka Express,Farakka Express,Exp,MLDT,DLI,1111111,2A|3A|SL,42.5
+13414,Farakka Express,Farakka Express,Exp,DLI,MLDT,1111111,2A|3A|SL,42.3
+13415,Malda Patna Express,Malda Patna Express,Exp,MLDT,PNBE,1111111,2A|3A|SL,44.3
+13416,Patna-Malda Express,Patna-Malda Express,Exp,PNBE,MLDT,1111111,2A|3A|SL,37.7
+13419,Jan Sewa Express,Jan Sewa Express,Exp,BGP,MFP,1111111,SL,35.6
+13465,InterCity Express,InterCity Express,Exp,HWH,MLDT,1111111,CC,46.7
+13466,InterCity Express,InterCity Express,Exp,MLDT,HWH,1111111,CC,49.6
+13483,Farakka Express,Farakka Express,Exp,MLDT,DLI,1111111,2A|3A|SL,43.7
+13484,Farakka Express,Farakka Express,Exp,DLI,MLDT,1111111,2A|3A|SL,43.5
+56842,Erode Tiruchchirapalli Passenger,Erode Tiruchchirapalli Passenger,Pass,ED,TPJ,1111111,SL|3A,37.6
+56860,Villupuram Tambaram Passenger,Villupuram Tambaram Passenger,Pass,VM,TBM,1111111,SL|3A,44.3
+12259,Sealdah-New Delhi AC Duronto Express,Sealdah-New Delhi AC Duronto Express,Drnt,SDAH,NDLS,1111111,1A|2A|3A,89.0
+13504,Asansol-Sealdah InterCity Express,Asansol-Sealdah InterCity Express,Exp,ASN,SDAH,1111111,SL|3A,52.8
+13507,Asansol-Gorakhpur Express,Asansol-Gorakhpur Express,Exp,ASN,GKP,1111111,3A|SL,46.6
+14007,Muzaffarpur-Old Delhi Sadbhavna Express,Muzaffarpur-Old Delhi Sadbhavna Express,Exp,MFP,DLI,1111111,3A|SL,45.0
+14008,Old Delhi-Muzaffarpur Sadbhavana Express,Old Delhi-Muzaffarpur Sadbhavana Express,Exp,DLI,MFP,1111111,3A|SL,43.1
+14011,Kathgodam-Anand Vihar AC Express,Kathgodam-Anand Vihar AC Express,Exp,KGM,ANVT,1111111,1A|2A|3A,48.5
+14012,Anand Vihar-Kathgodam AC Express,Anand Vihar-Kathgodam AC Express,Exp,ANVT,KGM,1111111,1A|2A|3A,45.8
+14013,Sadbhavna Express,Sadbhavna Express,Exp,SLN,DLI,1111111,2A|3A|SL,48.4
+14014,Sadbhavna Express,Sadbhavna Express,Exp,DLI,SLN,1111111,2A|3A|SL,46.6
+14015,Sadbhavna Express,Sadbhavna Express,Exp,RXL,DLI,1111111,3A|SL,43.8
+14016,Sadbhavana Express,Sadbhavana Express,Exp,DLI,RXL,1111111,3A|SL,42.4
+14017,Sadbhavna Express,Sadbhavna Express,Exp,MFP,DLI,1111111,2A|3A|SL,46.7
+14018,Sadbhavana Expres,Sadbhavana Expres,Exp,DLI,MFP,1111111,2A|3A|SL,44.7
+14042,DEHRADUN - DELHI SARAI ROHILLA Mussoorie Exp,DEHRADUN - DELHI SARAI ROHILLA Mussoorie Exp,Exp,DDN,DEE,1111111,1A|2A|3A|SL,30.1
+14056,OLD DELHI - DIBRUGARH Brahmaputra Exp,OLD DELHI - DIBRUGARH Brahmaputra Exp,Mail,DLI,DBRG,1111111,2A|3A|SL,49.3
+14083,Sikkim Mahananda Express,Sikkim Mahananda Express,Exp,APDJ,DLI,1111111,2A|3A|SL,47.3
+14084,Sikkim Mahananda Express,Sikkim Mahananda Express,Exp,DLI,APDJ,1111111,2A|3A|SL,46.8
+14095,Himalayan Queen,Himalayan Queen,Exp,DEE,KLK,1111111,CC,56.3
+14096,Himalayan Queen,Himalayan Queen,Exp,KLK,DEE,1111111,CC,52.3
+51672,KATNI - ITARSI Fast Passenger,KATNI - ITARSI Fast Passenger,Pass,KTE,ET,1111111,SL|3A,52.9
+12343,Darjeeling Mail,Darjeeling Mail,SF,SDAH,NJP,1111111,1A|2A|3A|SL,57.2
+14119,Kathgodam Dehradun Express,Kathgodam Dehradun Express,Exp,KGM,DDN,1111111,1A|2A|SL,39.0
+14120,Dehradun Kathgodam Express,Dehradun Kathgodam Express,Exp,DDN,KGM,1111111,1A|2A|SL,40.2
+14123,Pratapgarh Kanpur InterCity Express,Pratapgarh Kanpur InterCity Express,Exp,PBH,CNB,1111111,SL|3A,49.8
+14124,Kanpur Pratapgarh InterCity Express,Kanpur Pratapgarh InterCity Express,Exp,CNB,PBH,1111111,SL|3A,46.7
+14201,Jaunpur-Rae Bareliy Express,Jaunpur-Rae Bareliy Express,Exp,JNU,RBL,1111111,SL|3A,36.9
+14203,Varanasi Lucknow InterCity Express,Varanasi Lucknow InterCity Express,Exp,BSB,LKO,1111111,CC,51.8
+14204,Lucknow Varanasi InterCity Express,Lucknow Varanasi InterCity Express,Exp,LKO,BSB,1111111,CC,46.5
+14207,Padmavat Express,Padmavat Express,Exp,PBH,DLI,1111111,2A|3A|SL,46.6
+14208,Padmavat Express,Padmavat Express,Exp,DLI,PBH,1111111,2A|3A|SL,52.8
+14211,Agra-New Delhi Intercity Express,Agra-New Delhi Intercity Express,Exp,AGC,NDLS,1111111,1A|2A|CC,45.0
+14212,NewDelhi-Agra InterCity Express,NewDelhi-Agra InterCity Express,Exp,NDLS,AGC,1111111,1A|2A|CC,46.8
+14227,Varuna Express,Varuna Express,Exp,BSB,LKO,1111111,CC,57.8
+14228,Varuna Express,Varuna Express,Exp,LKO,BSB,1111111,CC,51.6
+14235,Varanasi Bareilly Express,Varanasi Bareilly Express,Exp,BSB,BE,1111111,3A|SL|FC,39.7
+14236,Bareilly Varanasi Express,Bareilly Varanasi Express,Exp,BE,BSB,1111111,3A|SL|FC,36.5
+14257,Kashi Vishwanath Express,Kashi Vishwanath Express,Exp,BSB,NDLS,1111111,1A|2A|3A|SL,48.4
+14258,Kashi Vishwanath Express,Kashi Vishwanath Express,Exp,NDLS,BSB,1111111,1A|2A|3A|SL,46.5
+14265,Varanasi Dehradun Janata Express,Varanasi Dehradun Janata Express,Exp,BSB,DDN,1111111,2A|3A|SL,38.2
+14266,Dehradun Varanasi Janata Express,Dehradun Varanasi Janata Express,Exp,DDN,BSB,1111111,2A|3A|SL,39.3
+14309,Ujjaini Express,Ujjaini Express,Exp,UJN,DDN,1111111,2A|3A|SL,44.3
+14310,Ujjaini Express,Ujjaini Express,Exp,DDN,UJN,1111111,2A|3A|SL,46.0
+14311,BAREILLY - BHUJ Ala Hazrat Exp,BAREILLY - BHUJ Ala Hazrat Exp,Exp,BE,BHUJ,1111111,2A|3A|SL,48.3
+14314,BAREILLY - MUMBAI LTT Weekly Exp,BAREILLY - MUMBAI LTT Weekly Exp,Exp,BE,LTT,1111111,2A|3A|SL,48.4
+14315,Bareilly-NewDelhi InterCity,Bareilly-NewDelhi InterCity,Exp,BE,NDLS,1111111,CC,49.9
+14316,NewDelhi-Bareilly InterCity,NewDelhi-Bareilly InterCity,Exp,NDLS,BE,1111111,CC,48.4
+14317,INDORE - DEHRADUN Exp,INDORE - DEHRADUN Exp,Exp,INDB,DDN,1111111,2A|3A|SL,42.4
+14318,DEHRADUN - INDORE Exp,DEHRADUN - INDORE Exp,Exp,DDN,INDB,1111111,2A|3A|SL,48.0
+14321,BAREILLY - BHUJ Ala Hazrat Exp,BAREILLY - BHUJ Ala Hazrat Exp,Exp,BE,BHUJ,1111111,2A|3A|SL,50.7
+19131,MUMBAI BANDRA - BHUJ Kutch Exp,MUMBAI BANDRA - BHUJ Kutch Exp,Exp,BDTS,BHUJ,1111111,2A|3A|SL,51.4
+14322,BHUJ - BAREILLY Ala Hazrat Exp,BHUJ - BAREILLY Ala Hazrat Exp,Exp,BHUJ,BE,1111111,2A|3A|SL,50.4
+14323,New Delhi-Rohtak Express,New Delhi-Rohtak Express,Exp,NDLS,ROK,1111111,CC,33.2
+14324,New Delhi Express,New Delhi Express,Exp,ROK,NDLS,1111111,CC,41.1
+14519,Kissan Express,Kissan Express,Exp,DLI,BTI,1111111,CC,45.4
+14520,Kisan Express,Kisan Express,Exp,BTI,DLI,1111111,CC,45.4
+14524,Harihar Express,Harihar Express,Exp,UMB,MFP,1111111,3A|SL,47.6
+14555,Bareilly-Delhi Express,Bareilly-Delhi Express,Exp,BE,DLI,1111111,2A|3A,39.6
+14556,Delhi-Bareilly Express,Delhi-Bareilly Express,Exp,DLI,BE,1111111,2A|3A,39.6
+14603,SAHARSA - AMRITSAR Jan Sadharan Exp,SAHARSA - AMRITSAR Jan Sadharan Exp,Exp,SHC,ASR,1111111,SL|3A,45.8
+14629,Ludhiana Firozpur Sutlej Express,Ludhiana Firozpur Sutlej Express,Exp,LDH,FZR,1111111,SL|3A,51.3
+14630,Firozpur Ludhiana Sutlej Express,Firozpur Ludhiana Sutlej Express,Exp,FZR,LDH,1111111,SL|3A,48.0
+14631,Dehradun Amritsar Express,Dehradun Amritsar Express,Exp,DDN,ASR,1111111,3A|SL|FC,39.1
+14632,Amritsar Dehradun Express,Amritsar Dehradun Express,Exp,ASR,DDN,1111111,3A|SL|FC,39.1
+14645,Shalimar Express,Shalimar Express,Exp,DLI,JAT,1111111,1A|2A|3A|SL,47.7
+14646,Shalimar Express,Shalimar Express,Exp,JAT,DLI,1111111,1A|2A|3A|SL,46.0
+14650,Saryu Yamuna Express,Saryu Yamuna Express,Exp,ASR,JYG,1111111,2A|3A|SL,43.9
+14660,Jaisalmer Delhi Express,Jaisalmer Delhi Express,Exp,JSM,DLI,1111111,1A|2A|3A|SL,51.2
+14674,Shaheed Express,Shaheed Express,Exp,ASR,JYG,1111111,2A|3A|SL,43.4
+14681,New Delhi-Jalandhar Express,New Delhi-Jalandhar Express,Exp,NDLS,JUC,1111111,CC,50.7
+14682,Jalandhar NDLS Express,Jalandhar NDLS Express,Exp,JUC,NDLS,1111111,CC,51.6
+14701,Jaisalmer-Bikaner Express,Jaisalmer-Bikaner Express,Exp,JSM,BKN,1111111,SL,55.3
+14702,Bikaner-Jaisalmer Express,Bikaner-Jaisalmer Express,Exp,BKN,JSM,1111111,SL,55.3
+15011,LUCKNOW - CHANDIGARH Exp,LUCKNOW - CHANDIGARH Exp,Exp,LJN,CDG,1111111,2A|SL,45.5
+15012,CHANDIGARH - LUCKNOW Exp,CHANDIGARH - LUCKNOW Exp,Exp,CDG,LJN,1111111,2A|SL,45.5
+13245,Capital Express,Capital Express,Exp,NJP,DNR,1111111,2A|3A|SL,35.4
+14708,MUMBAI BANDRA - BIKANER Ranakpur Exp,MUMBAI BANDRA - BIKANER Ranakpur Exp,Exp,BDTS,BKN,1111111,2A|3A|SL,49.3
+14731,Delhi Bhatinda Intercity Express,Delhi Bhatinda Intercity Express,Exp,DLI,BTI,1111111,CC,49.9
+14732,Bhatinda Delhi Express,Bhatinda Delhi Express,Exp,BTI,DLI,1111111,CC,52.0
+14801,Jodhpur Gandhidham Express,Jodhpur Gandhidham Express,Exp,JU,GIMB,1111111,3A|SL,57.3
+14802,Gandhidham Jodhpur Express,Gandhidham Jodhpur Express,Exp,GIMB,JU,1111111,3A|SL,61.0
+14809,Jaisalmer Jodhpur Express,Jaisalmer Jodhpur Express,Exp,JSM,JU,1111111,3A|SL,52.3
+14810,Jaisalmer Express,Jaisalmer Express,Exp,JU,JSM,1111111,3A|SL,52.3
+14853,Marudhar Express,Marudhar Express,Exp,BSB,JU,1111111,2A|3A|SL,50.7
+14854,Marudhar Express,Marudhar Express,Exp,JU,BSB,1111111,2A|3A|SL,48.7
+14863,Marudhar Express,Marudhar Express,Exp,BSB,JU,1111111,2A|3A|SL,51.0
+14864,Marudhar Express,Marudhar Express,Exp,JU,BSB,1111111,2A|3A|SL,51.0
+14865,Marudhar Express,Marudhar Express,Exp,BSB,JU,1111111,2A|3A|SL,50.7
+14866,Marudhar Express,Marudhar Express,Exp,JU,BSB,1111111,2A|3A|SL,49.8
+15001,Rapti Ganga Express,Rapti Ganga Express,Exp,MFP,DDN,1111111,2A|3A|SL,46.8
+15002,Rapti Ganga Express,Rapti Ganga Express,Exp,DDN,MFP,1111111,2A|3A|SL,46.2
+15005,Rapti Ganga Express,Rapti Ganga Express,Exp,GKP,DDN,1111111,2A|3A|SL,48.4
+15006,Rapti Ganga Express,Rapti Ganga Express,Exp,DDN,GKP,1111111,2A|3A|SL,49.4
+15009,Chitrakoot Express,Chitrakoot Express,Exp,LJN,JBP,1111111,2A|3A|SL,41.1
+15010,Chitrakoot Express,Chitrakoot Express,Exp,JBP,LJN,1111111,2A|3A|SL,45.4
+15013,Ranikhet Express,Ranikhet Express,Exp,DLI,KGM,1111111,1A|2A|3A|SL,42.8
+15014,Ranikhet Express,Ranikhet Express,Exp,KGM,DLI,1111111,1A|2A|3A|SL,38.3
+15016,YESVANTPUR - GORAKHPUR Exp,YESVANTPUR - GORAKHPUR Exp,Exp,YPR,GKP,1111111,2A|3A|SL,46.0
+15018,GORAKHPUR - MUMBAI LTT Kashi Exp,GORAKHPUR - MUMBAI LTT Kashi Exp,Exp,GKP,LTT,1111111,2A|3A|SL,46.1
+15021,Kolkata Shalimar-Gorakhpur Bhojpuri Express,Kolkata Shalimar-Gorakhpur Bhojpuri Express,Exp,SHM,GKP,1111111,2A|3A|SL,52.7
+15022,Bhojpuri Express,Bhojpuri Express,Exp,GKP,SHM,1111111,2A|3A|SL,51.9
+15023,GORAKHPUR - YESVANTPUR Exp,GORAKHPUR - YESVANTPUR Exp,Exp,GKP,YPR,1111111,2A|3A|SL,48.3
+15035,Uttarakhand Sampark Kranti Express,Uttarakhand Sampark Kranti Express,SKr,DLI,KGM,1111111,3A|CC,41.7
+15236,Darbhanga-Howrah Express,Darbhanga-Howrah Express,Exp,DBG,HWH,1111111,2A|3A|SL,49.5
+14649,Saryu Yamuna Express,Saryu Yamuna Express,Exp,JYG,ASR,1111111,2A|3A|SL,41.3
+15047,Purvanchal Express,Purvanchal Express,Exp,KOAA,GKP,1111111,2A|3A|SL,49.3
+15048,Purvanchal Express,Purvanchal Express,Exp,GKP,KOAA,1111111,2A|3A|SL,51.3
+15049,Poorvanchal Express,Poorvanchal Express,Exp,KOAA,GKP,1111111,2A|3A|SL,46.1
+15050,Poorvanchal Express,Poorvanchal Express,Exp,GKP,KOAA,1111111,2A|3A|SL,43.6
+15051,Poorvanchal Express,Poorvanchal Express,Exp,KOAA,GKP,1111111,2A|3A|SL,49.5
+15052,Gorakhpur Kolkata Express,Gorakhpur Kolkata Express,Exp,GKP,KOAA,1111111,2A|3A|SL,48.4
+15097,Barauni-Jammu Amarnath Express,Barauni-Jammu Amarnath Express,Exp,BJU,JAT,1111111,2A|3A|SL,52.6
+15098,Jammu-Barauni Amarnath Express,Jammu-Barauni Amarnath Express,Exp,JAT,BJU,1111111,2A|3A|SL,53.2
+15105,Chhapra Gorakhpur InterCity Express,Chhapra Gorakhpur InterCity Express,Exp,CPR,GKP,1111111,3A,45.0
+15106,Gorakhpur Chhapra InterCity Express,Gorakhpur Chhapra InterCity Express,Exp,GKP,CPR,1111111,3A,42.4
+15107,Chhapra Mathura Express,Chhapra Mathura Express,Exp,CPR,MTJ,1111111,3A|SL,51.7
+15108,Mathura Chhapra Express,Mathura Chhapra Express,Exp,MTJ,CPR,1111111,3A|SL,49.0
+15159,Sarnath Express,Sarnath Express,Exp,CPR,DURG,1111111,2A|3A|SL,44.8
+15160,Sarnath Express,Sarnath Express,Exp,DURG,CPR,1111111,2A|3A|SL,43.2
+15203,Barauni-Lucknow Express,Barauni-Lucknow Express,Exp,BJU,LJN,1111111,3A|SL,41.5
+15209,SAHARSA - AMRITSAR Jan Seva Exp,SAHARSA - AMRITSAR Jan Seva Exp,Exp,SHC,ASR,1111111,SL|3A,46.0
+15210,AMRITSAR - SAHARSA Jan Seva Exp,AMRITSAR - SAHARSA Jan Seva Exp,Exp,ASR,SHC,1111111,SL|3A,46.7
+15228,MUZAFFARPUR - YESVANTPUR Weekly Exp,MUZAFFARPUR - YESVANTPUR Weekly Exp,Exp,MFP,YPR,1111111,2A|3A|SL,52.6
+15267,RAXAUL - MUMBAI LTT Jan Sadharan Exp,RAXAUL - MUMBAI LTT Jan Sadharan Exp,Exp,RXL,LTT,1111111,SL|3A,53.0
+15273,Satyagraha Express,Satyagraha Express,Exp,RXL,DLI,1111111,3A|SL,39.3
+15274,Satyagraha Express,Satyagraha Express,Exp,DLI,RXL,1111111,3A|SL,40.9
+15283,Janaki Express,Janaki Express,Exp,SHC,JYG,1111111,3A|SL,40.3
+15284,Janaki Express,Janaki Express,Exp,JYG,SHC,1111111,3A|SL,39.7
+15902,DIBRUGARH - BENGALURU CITY Weekly Exp,DIBRUGARH - BENGALURU CITY Weekly Exp,Exp,DBRG,SBC,1111111,2A|3A|SL,54.5
+15204,Lucknow-Barauni Express,Lucknow-Barauni Express,Exp,LJN,BJU,1111111,3A|SL,38.5
+15269,MUZAFFARPUR - AHMEDABAD Jan Sadharan Exp,MUZAFFARPUR - AHMEDABAD Jan Sadharan Exp,Exp,MFP,ADI,1111111,SL|3A,46.7
+15272,Muzzafarpur-Howrah JanSadharan Express,Muzzafarpur-Howrah JanSadharan Express,Exp,MFP,HWH,1111111,SL|3A,47.1
+15275,Saharsa-Barauni Express,Saharsa-Barauni Express,Exp,SHC,BJU,1111111,SL|3A,32.9
+15276,Barauni-Saharsa Express,Barauni-Saharsa Express,Exp,BJU,SHC,1111111,SL|3A,34.7
+15281,Kosi Express,Kosi Express,Exp,SHC,PNBE,1111111,CC,42.7
+15282,Kosi Express,Kosi Express,Exp,PNBE,SHC,1111111,CC,40.1
+15606,Guwahati InterCity Express,Guwahati InterCity Express,Exp,MXN,GHY,1111111,3A|SL,40.2
+15611,Lokmanya Tilak (T)-Kamakhya Karmabhoomi Express,Lokmanya Tilak (T)-Kamakhya Karmabhoomi Express,Exp,LTT,KYQ,1111111,SL|3A,52.7
+15612,Kamakhya-Mumbai LTT Karmabhoomi Express,Kamakhya-Mumbai LTT Karmabhoomi Express,Exp,KYQ,LTT,1111111,SL|3A,56.0
+15620,KAMAKHYA - GAYA Weekly Exp,KAMAKHYA - GAYA Weekly Exp,Exp,KYQ,GAYA,1111111,3A|SL,48.3
+15629,CHENNAI EGMORE - GUWAHATI Exp,CHENNAI EGMORE - GUWAHATI Exp,Exp,MS,GHY,1111111,2A|3A|SL,51.4
+15630,GUWAHATI - CHENNAI EGMORE Exp,GUWAHATI - CHENNAI EGMORE Exp,Exp,GHY,MS,1111111,2A|3A|SL,52.5
+15639,PURI - GUWAHATI Exp,PURI - GUWAHATI Exp,Exp,PURI,GHY,1111111,2A|3A|SL,47.9
+15643,PURI - KAMAKHYA Weekly Express,PURI - KAMAKHYA Weekly Express,Exp,PURI,KYQ,1111111,3A|SL,52.3
+15644,KAMAKHYA - PURI Weekly Spl,KAMAKHYA - PURI Weekly Spl,Exp,KYQ,PURI,1111111,3A|SL,49.1
+15669,Nagaland Express,Nagaland Express,Exp,KYQ,DMV,1111111,2A|3A|SL,41.5
+15670,Nagaland Express,Nagaland Express,Exp,DMV,KYQ,1111111,2A|3A|SL,46.5
+15691,Cachar Express,Cachar Express,Exp,LMG,SCL,1111111,2A|SL,19.8
+15714,InterCity Express,InterCity Express,Exp,PNBE,KIR,1111111,CC,39.5
+15743,InterCity Express,InterCity Express,Exp,APDJ,KYQ,1111111,SL,48.2
+15771,AlipurDuar-Kamakhya Intercity Express,AlipurDuar-Kamakhya Intercity Express,Exp,APDJ,KYQ,1111111,SL|3A,45.7
+15772,Kamakhya-AlipurDuar Intercity Express,Kamakhya-AlipurDuar Intercity Express,Exp,KYQ,APDJ,1111111,SL|3A,47.5
+22602,SAINAGAR SHIRDI - CHENNAI CENT SF Exp,SAINAGAR SHIRDI - CHENNAI CENT SF Exp,SF,SNSI,MAS,1111111,2A|3A|SL,55.1
+51631,Bhopal Bina Passenger,Bhopal Bina Passenger,Pass,BPL,BINA,1111111,SL|3A,37.1
+13508,Gorakhpur-Asansol Express,Gorakhpur-Asansol Express,Exp,GKP,ASN,1111111,3A|SL,44.9
+15645,MUMBAI LTT - GUWAHATI Exp,MUMBAI LTT - GUWAHATI Exp,Exp,LTT,GHY,1111111,2A|3A|SL,50.5
+15646,GUWAHATI - MUMBAI LTT Exp,GUWAHATI - MUMBAI LTT Exp,Exp,GHY,LTT,1111111,2A|3A|SL,50.6
+15647,MUMBAI LTT - GUWAHATI Exp,MUMBAI LTT - GUWAHATI Exp,Exp,LTT,GHY,1111111,2A|3A|SL,51.7
+15648,GUWAHATI - MUMBAI LTT Exp,GUWAHATI - MUMBAI LTT Exp,Exp,GHY,LTT,1111111,2A|3A|SL,51.6
+15652,JAMMU TAWI - GUWAHATI Lohit Exp,JAMMU TAWI - GUWAHATI Lohit Exp,Exp,JAT,GHY,1111111,2A|3A|SL,48.8
+15654,JAMMU TAWI - GUWAHATI Amarnath Exp,JAMMU TAWI - GUWAHATI Amarnath Exp,Exp,JAT,GHY,1111111,2A|3A|SL,50.5
+15661,RANCHI - KAMAKHYA Exp,RANCHI - KAMAKHYA Exp,Exp,RNC,KYQ,1111111,3A|SL,48.0
+15662,KAMAKHYA - RANCHI Exp,KAMAKHYA - RANCHI Exp,Exp,KYQ,RNC,1111111,3A|SL,47.2
+15665,Guwahati-Dimapur Express,Guwahati-Dimapur Express,Exp,GHY,DMV,1111111,2A|3A|SL,46.2
+15666,Dimapur-Guwahati Express,Dimapur-Guwahati Express,Exp,DMV,GHY,1111111,2A|3A|SL,41.7
+15667,GANDHIDHAM - KAMAKHYA Exp,GANDHIDHAM - KAMAKHYA Exp,Exp,GIMB,KYQ,1111111,2A|3A|SL,48.8
+15668,KAMAKHYA - GANDHIDHAM Exp,KAMAKHYA - GANDHIDHAM Exp,Exp,KYQ,GIMB,1111111,2A|3A|SL,48.6
+15692,Cachar Express,Cachar Express,Exp,SCL,LMG,1111111,2A|SL,19.3
+15693,Barak Valley Express,Barak Valley Express,Exp,LMG,SCL,1111111,SL,17.2
+15694,Barak Valley Express,Barak Valley Express,Exp,SCL,LMG,1111111,SL,18.7
+15695,Lumding Agartala Express,Lumding Agartala Express,Exp,LMG,AGTL,1111111,2A|SL,25.2
+15696,Agartala Lumding Express,Agartala Lumding Express,Exp,AGTL,LMG,1111111,2A|SL,22.5
+15713,InterCity Express,InterCity Express,Exp,KIR,PNBE,1111111,CC,44.6
+15715,Garib Nawaz Express,Garib Nawaz Express,Exp,KNE,AII,1111111,1A|3A|SL,46.1
+15716,Garib Nawaz Express Slip,Garib Nawaz Express Slip,Exp,AII,KNE,1111111,3A|SL,45.2
+15717,Guwahati Mariani Intercity Express,Guwahati Mariani Intercity Express,Exp,GHY,MXN,1111111,SL|3A,37.6
+15723,NewJalpaiguri-Darbhanga Weekly Express,NewJalpaiguri-Darbhanga Weekly Express,Exp,NJP,DBG,1111111,1A|3A|SL,44.7
+15724,Darbhanga-NewJalpaiguri Weekly Express,Darbhanga-NewJalpaiguri Weekly Express,Exp,DBG,NJP,1111111,1A|3A|SL,43.3
+15765,New Jalpaiguri Alipur Duar Intercity Express,New Jalpaiguri Alipur Duar Intercity Express,Exp,NJP,APDJ,1111111,SL|3A,45.1
+15766,Alipur Duar-New Jalpaiguri Intercity Express,Alipur Duar-New Jalpaiguri Intercity Express,Exp,APDJ,NJP,1111111,SL|3A,41.4
+15767,New Jalpaiguri-Alipur Duar Intercity Express,New Jalpaiguri-Alipur Duar Intercity Express,Exp,NJP,APDJ,1111111,SL|3A,39.0
+15768,Alipurduar Jn-New Jalpaiguri InterCity Express,Alipurduar Jn-New Jalpaiguri InterCity Express,Exp,APDJ,NJP,1111111,SL|3A,40.6
+15769,Alipurduar Lumding Express,Alipurduar Lumding Express,Exp,APDJ,LMG,1111111,SL|3A,45.8
+15770,Lumding Alipurduar Express,Lumding Alipurduar Express,Exp,LMG,APDJ,1111111,SL|3A,46.2
+15903,Dibrugarh-Chandigarh Weekly Express,Dibrugarh-Chandigarh Weekly Express,Exp,DBRG,CDG,1111111,2A|3A|SL,50.1
+16053,Tirupati Express,Tirupati Express,Exp,MAS,TPTY,1111111,CC,47.7
+16054,Chennai Express,Chennai Express,Exp,TPTY,MAS,1111111,CC,45.3
+16057,Saptagiri Express,Saptagiri Express,Exp,MAS,TPTY,1111111,CC,49.0
+16058,Saptagiri Express,Saptagiri Express,Exp,TPTY,MAS,1111111,CC,46.5
+16093,Chennai Lucknow Express,Chennai Lucknow Express,Exp,MAS,LKO,1111111,3A|SL,53.1
+16094,Lucknow Chennai Express,Lucknow Chennai Express,Exp,LJN,MAS,1111111,3A|SL,49.9
+16203,Garudadri Express,Garudadri Express,Exp,MAS,TPTY,1111111,FC,43.1
+16204,Garudadri Express,Garudadri Express,Exp,TPTY,MAS,1111111,FC,36.2
+15640,GUWAHATI - PURI Exp,GUWAHATI - PURI Exp,Exp,GHY,PURI,1111111,2A|3A|SL,46.9
+15905,KANNIYAKUMARI - DIBRUGARH Vivek Exp,KANNIYAKUMARI - DIBRUGARH Vivek Exp,Exp,CAPE,DBRG,1111111,2A|3A|SL,50.0
+15906,DIBRUGARH - KANNIYAKUMARI Vivek Exp,DIBRUGARH - KANNIYAKUMARI Vivek Exp,Exp,DBRG,CAPE,1111111,2A|3A|SL,51.8
+15927,Kamakhya Dibrugarh Express,Kamakhya Dibrugarh Express,Exp,KYQ,DBRG,1111111,SL|3A,44.8
+15928,Dibrugarh Kamakhya Express,Dibrugarh Kamakhya Express,Exp,DBRG,KYQ,1111111,SL|3A,44.2
+15929,CHENNAI EGMORE - DIBRUGARH Weekly Exp,CHENNAI EGMORE - DIBRUGARH Weekly Exp,Exp,MS,DBRG,1111111,2A|3A|SL,49.7
+15930,DIBRUGARH - CHENNAI EGMORE Weekly Exp,DIBRUGARH - CHENNAI EGMORE Weekly Exp,Exp,DBRG,MS,1111111,2A|3A|SL,48.9
+15933,Dibrugarh-Amritsar Weekly Express,Dibrugarh-Amritsar Weekly Express,Exp,DBRG,ASR,1111111,2A|3A|SL,46.5
+15960,DIBRUGARH - HOWRAH Kamrup Exp,DIBRUGARH - HOWRAH Kamrup Exp,Exp,DBRG,HWH,1111111,2A|3A|SL,43.5
+16031,Andaman Express,Andaman Express,Exp,MAS,JAT,1111111,3A|SL,50.1
+16032,Andaman Express,Andaman Express,Exp,JAT,MAS,1111111,3A|SL,47.9
+16041,Chennai- Alapuzha Alleppey Express,Chennai- Alapuzha Alleppey Express,Exp,MAS,ALLP,1111111,2A|3A|SL|FC,55.3
+16085,Arakkonam-Jolarpettai Express,Arakkonam-Jolarpettai Express,Exp,AJJ,JTJ,1111111,SL|3A,47.0
+16086,Arakkonam Express,Arakkonam Express,Exp,JTJ,AJJ,1111111,SL|3A,51.2
+16108,Mangalore Chennai Egmore Express,Mangalore Chennai Egmore Express,Exp,MAQ,MS,1111111,1A|2A|3A|SL,44.2
+16125,CHENNAI EGMORE - JODHPUR Exp,CHENNAI EGMORE - JODHPUR Exp,Exp,MS,JU,1111111,2A|3A|SL,53.9
+16209,Ajmer-Mysore Express,Ajmer-Mysore Express,Exp,AII,MYS,1111111,2A|3A|SL,46.2
+16210,Mysore-Ajmer Express,Mysore-Ajmer Express,Exp,MYS,AII,1111111,2A|3A|SL,48.5
+16215,Chamundi Express,Chamundi Express,Exp,MYS,SBC,1111111,CC,47.7
+16216,Chamundi Express,Chamundi Express,Exp,SBC,MYS,1111111,CC,47.7
+16305,Ernakulam Kannur InterCity Express,Ernakulam Kannur InterCity Express,Exp,ERS,CAN,1111111,SL|CC,49.2
+16309,Ernakulam-Patna Express,Ernakulam-Patna Express,Exp,ERS,PNBE,1111111,2A|3A|SL,54.1
+16310,Patna - Ernakulam Express,Patna - Ernakulam Express,Exp,PNBE,ERS,1111111,2A|3A|SL,54.2
+16322,Tiruvananthapuram Bangalore Weekly Express,Tiruvananthapuram Bangalore Weekly Express,Exp,TVC,SBC,1111111,2A|3A|SL,51.1
+16323,Trivandrum Shalimar Biweekly Express,Trivandrum Shalimar Biweekly Express,Exp,TVC,SHM,1111111,2A|3A|SL,56.7
+16326,Ahilyanagari Express,Ahilyanagari Express,Exp,TVC,INDB,1111111,2A|3A|SL,55.9
+11271,ITARSI - BHOPAL Vindhyachal Exp,ITARSI - BHOPAL Vindhyachal Exp,Exp,ET,BPL,1111111,SL,43.2
+16221,Kaveri Express,Kaveri Express,Exp,MYS,MAS,1111111,2A|3A|SL,45.8
+16303,Vanchinad Express,Vanchinad Express,Exp,ERS,TVC,1111111,CC,47.1
+16304,Vanchinad Express,Vanchinad Express,Exp,TVC,ERS,1111111,CC,47.1
+16306,Kannur Ernakulam InterCity Express,Kannur Ernakulam InterCity Express,Exp,CAN,ERS,1111111,CC,47.2
+16308,Executive Express,Executive Express,Exp,CAN,ALLP,1111111,CC,42.4
+16313,Executive Express,Executive Express,Exp,ERS,CAN,1111111,CC,42.4
+16314,Executive Express,Executive Express,Exp,CAN,ERS,1111111,CC,43.5
+16317,Himsagar Express,Himsagar Express,Exp,CAPE,JAT,1111111,3A|SL,52.2
+16318,Himsagar Express,Himsagar Express,Exp,JAT,CAPE,1111111,2A|3A|SL,52.9
+16324,Shalimar Tiruvananthapuram Express,Shalimar Tiruvananthapuram Express,Exp,SHM,TVC,1111111,2A|3A|SL,53.7
+16325,Ahilyanagari Express,Ahilyanagari Express,Exp,INDB,TVC,1111111,2A|3A|SL,53.3
+16327,Korba Tiruvananthapuram Express,Korba Tiruvananthapuram Express,Exp,KRBA,TVC,1111111,2A|3A|SL,54.8
+16328,Trivandrum-Korba Express,Trivandrum-Korba Express,Exp,TVC,KRBA,1111111,2A|3A|SL,54.1
+16333,VERAVAL - TRIVANDRUM Exp,VERAVAL - TRIVANDRUM Exp,Exp,VRL,TVC,1111111,2A|3A|SL,56.2
+16334,TRIVANDRUM - VERAVAL Exp,TRIVANDRUM - VERAVAL Exp,Exp,TVC,VRL,1111111,2A|3A|SL,54.8
+16335,GANDHIDHAM - NAGERCOIL Weekly Exp,GANDHIDHAM - NAGERCOIL Weekly Exp,Exp,GIMB,NCJ,1111111,2A|3A|SL,55.9
+16336,NAGERCOIL - GANDHIDHAM Weekly Exp,NAGERCOIL - GANDHIDHAM Weekly Exp,Exp,NCJ,GIMB,1111111,2A|3A|SL,55.6
+16347,Trivandrum Mangalore Express,Trivandrum Mangalore Express,Exp,TVC,MAQ,1111111,2A|3A|SL,43.7
+16348,Trivandrum Express,Trivandrum Express,Exp,MAQ,TVC,1111111,2A|3A|SL,44.2
+16517,Yeshvantapur-Kannur Express,Yeshvantapur-Kannur Express,Exp,YPR,CAN,1111111,2A|3A|SL,42.7
+16527,Yesvantpur - Kannur Express,Yesvantpur - Kannur Express,Exp,YPR,CAN,1111111,2A|3A|SL,51.9
+16532,Garib Nawaz Express,Garib Nawaz Express,Exp,YPR,AII,1111111,2A|3A|SL,46.0
+16560,Yeshvantapur-Mysore Express,Yeshvantapur-Mysore Express,Exp,YPR,MYS,1111111,SL|3A,39.0
+16345,MUMBAI LTT - TRIVANDRUM Netravati Exp,MUMBAI LTT - TRIVANDRUM Netravati Exp,Exp,LTT,TVC,1111111,2A|3A|SL,58.2
+16346,TRIVANDRUM - MUMBAI LTT Netravati Exp,TRIVANDRUM - MUMBAI LTT Netravati Exp,Exp,TVC,LTT,1111111,2A|3A|SL,58.5
+16360,PATNA - ERNAKULAM Express,PATNA - ERNAKULAM Express,Exp,PNBE,ERS,1111111,2A|3A|SL,54.8
+16501,Ahmedabad Bangalore Express,Ahmedabad Bangalore Express,Exp,ADI,SBC,1111111,2A|3A|SL,51.7
+16502,Bangalore - Ahmedabad (Weekly) Express,Bangalore - Ahmedabad (Weekly) Express,Exp,SBC,ADI,1111111,2A|3A|SL,47.1
+16505,GANDHIDHAM - BANGALORE Exp,GANDHIDHAM - BANGALORE Exp,Exp,GIMB,SBC,1111111,2A|3A|SL,45.6
+16506,BANGALORE - GANDHIDHAM Exp,BANGALORE - GANDHIDHAM Exp,Exp,SBC,GIMB,1111111,2A|3A|SL,49.6
+16508,BANGALORE - BHAGAT KI KOTHI Exp,BANGALORE - BHAGAT KI KOTHI Exp,Exp,SBC,JU,1111111,2A|3A|SL,49.7
+16516,Karwar-Yeshvantpur Express,Karwar-Yeshvantpur Express,Exp,KAWR,YPR,1111111,CC,46.9
+16518,Kannur-Yesvantpur Express,Kannur-Yesvantpur Express,Exp,CAN,YPR,1111111,2A|3A|SL,42.9
+16520,BANGALORE - JOLARPETTAI Exp,BANGALORE - JOLARPETTAI Exp,Exp,SBC,JTJ,1111111,SL|3A,43.5
+16521,Bangarpet-Bangalore Express,Bangarpet-Bangalore Express,Exp,BWT,SBC,1111111,SL|3A,40.0
+16522,Bangalore Bangarpet Express,Bangalore Bangarpet Express,Exp,SBC,BWT,1111111,SL|3A,44.2
+16525,KANNIYAKUMARI - BANGALORE Island Exp,KANNIYAKUMARI - BANGALORE Island Exp,Exp,CAPE,SBC,1111111,2A|3A|SL,46.2
+16528,Kannur - Yeshvantpur Express,Kannur - Yeshvantpur Express,Exp,CAN,YPR,1111111,2A|3A|SL,50.2
+16531,Garib Nawaz Express,Garib Nawaz Express,Exp,AII,YPR,1111111,2A|3A|SL,47.7
+16534,BANGALORE CITY - JODHPUR Exp,BANGALORE CITY - JODHPUR Exp,Exp,SBC,JU,1111111,2A|3A|SL,46.2
+16535,Gol Gumbaz Express,Gol Gumbaz Express,Exp,YPR,SUR,1111111,1A|2A|3A|SL,46.5
+16536,Gol Gumbaz Express,Gol Gumbaz Express,Exp,SUR,YPR,1111111,1A|2A|3A|SL,46.5
+16537,Bangalore-Nagercoil Weekly Express,Bangalore-Nagercoil Weekly Express,Exp,SBC,NCJ,1111111,2A|3A|SL,48.5
+16538,Nagercoil-Bangalore Express,Nagercoil-Bangalore Express,Exp,NCJ,SBC,1111111,2A|3A|SL,47.4
+16557,Rajya Rani Express,Rajya Rani Express,Exp,MYS,SBC,1111111,SL|3A,40.1
+16559,Mysore-Yeshvantapur Express,Mysore-Yeshvantapur Express,Exp,MYS,YPR,1111111,SL|3A,38.1
+16589,Rani Chennamma Express,Rani Chennamma Express,Exp,SBC,KOP,1111111,1A|2A|3A|SL,48.4
+16590,Rani Chennamma Express,Rani Chennamma Express,Exp,KOP,SBC,1111111,1A|2A|3A|SL,46.1
+16591,Hampi Express,Hampi Express,Exp,UBL,SBC,1111111,1A|2A|3A|SL,46.6
+16592,Hampi Express,Hampi Express,Exp,SBC,UBL,1111111,1A|2A|3A|SL,43.6
+16593,Nanded-Bangalore Express,Nanded-Bangalore Express,Exp,NED,SBC,1111111,1A|3A|SL,43.1
+16594,Bangalore-Nanded Express,Bangalore-Nanded Express,Exp,SBC,NED,1111111,1A|3A|SL,43.1
+16605,Eranad Express,Eranad Express,Exp,MAQ,NCJ,1111111,CC,42.7
+16606,Eranad Express,Eranad Express,Exp,NCJ,MAQ,1111111,CC,44.5
+16609,Nagercoil-Coimbatore Express,Nagercoil-Coimbatore Express,Exp,NCJ,CBE,1111111,3A|SL,48.7
+16610,Coimbatore-Nagercoil Express,Coimbatore-Nagercoil Express,Exp,CBE,NCJ,1111111,3A|SL,51.5
+16687,Navyug Express,Navyug Express,Exp,MAQ,JAT,1111111,2A|3A|SL,53.0
+16688,Navyug Express,Navyug Express,Exp,JAT,MAQ,1111111,2A|3A|SL,54.3
+16702,Rameswaram-Chennai Egmore Express,Rameswaram-Chennai Egmore Express,Exp,RMM,MS,1111111,1A|2A|3A|SL,49.3
+16713,Setu Express,Setu Express,Exp,MS,RMM,1111111,2A|3A|SL,51.1
+16714,Setu Express,Setu Express,Exp,RMM,MS,1111111,2A|3A|SL,48.6
+16853,Cholan Express (Day Express),Cholan Express (Day Express),Exp,MS,TPJ,1111111,1A|2A|3A|SL,48.6
+17001,Sainagar Shirdi Secunderabad Express,Sainagar Shirdi Secunderabad Express,Exp,SNSI,SC,1111111,2A|3A|SL,48.0
+17015,Visakha Express,Visakha Express,Exp,BBS,SC,1111111,2A|3A|SL,49.5
+15653,GUWAHATI - JAMMU TAWI Amarnath Exp,GUWAHATI - JAMMU TAWI Amarnath Exp,Exp,GHY,JAT,1111111,2A|3A|SL,51.6
+16603,Maveli Express,Maveli Express,Exp,MAQ,TVC,1111111,2A|3A|SL|FC,45.9
+16604,Maveli Express,Maveli Express,Exp,TVC,MAQ,1111111,2A|3A|SL|FC,46.1
+16613,RAJKOT - COIMBATORE Exp,RAJKOT - COIMBATORE Exp,Exp,RJT,CBE,1111111,2A|3A|SL,49.7
+16614,COIMBATORE - RAJKOT Exp,COIMBATORE - RAJKOT Exp,Exp,CBE,RJT,1111111,2A|3A|SL,50.5
+16628,West Coast Express,West Coast Express,Exp,MAQ,MAS,1111111,2A|3A|SL|FC,51.5
+16629,Malabar Express,Malabar Express,Exp,TVC,MAQ,1111111,2A|3A|SL|FC,40.7
+16630,Malabar Express,Malabar Express,Exp,MAQ,TVC,1111111,2A|3A|SL|FC,43.2
+16649,Parasuram Express,Parasuram Express,Exp,MAQ,TVC,1111111,CC,45.8
+16650,Parasuram Express,Parasuram Express,Exp,TVC,MAQ,1111111,CC,45.6
+16669,Yercaud Express,Yercaud Express,Exp,MAS,ED,1111111,1A|2A|3A|SL,51.1
+16670,Yercaud Express,Yercaud Express,Exp,ED,MAS,1111111,1A|2A|3A|SL,52.8
+16724,TRIVANDRUM - CHENNAI EGMORE Anantapuri Exp,TRIVANDRUM - CHENNAI EGMORE Anantapuri Exp,Exp,TVC,MS,1111111,1A|2A|3A|SL,48.9
+16779,TIRUPATI - RAMESWARAM Exp,TIRUPATI - RAMESWARAM Exp,Exp,TPTY,RMM,1111111,3A|SL|FC,40.6
+16780,RAMESWARAM - TIRUPATI Exp,RAMESWARAM - TIRUPATI Exp,Exp,RMM,TPTY,1111111,3A|SL|FC,44.2
+16787,TIRUNELVELI - KATRA Exp,TIRUNELVELI - KATRA Exp,Exp,TEN,SVDK,1111111,2A|SL,51.3
+16788,JAMMU ERODE - TIRUNELVELI Link Exp,JAMMU ERODE - TIRUNELVELI Link Exp,Exp,ED,TEN,1111111,2A|SL,48.2
+16854,Cholan Express( Day Express),Cholan Express( Day Express),Exp,TPJ,MS,1111111,1A|2A|3A|SL,47.6
+17003,Hyderabad-Kolhapur BiWeekly Express,Hyderabad-Kolhapur BiWeekly Express,Exp,HYB,KOP,1111111,2A|3A|SL,42.3
+17004,Kolhapur-Hyderabad BiWeekly Express,Kolhapur-Hyderabad BiWeekly Express,Exp,KOP,HYB,1111111,2A|3A|SL,42.9
+17005,HYDERABAD DECCAN - RAXAUL  Exp,HYDERABAD DECCAN - RAXAUL  Exp,Exp,HYB,RXL,1111111,2A|3A|SL,51.0
+17006,RAXAUL - HYDERABAD Deccan Exp,RAXAUL - HYDERABAD Deccan Exp,Exp,RXL,HYB,1111111,2A|3A|SL,50.2
+17013,Pune-Hyderabad Express,Pune-Hyderabad Express,Exp,PUNE,HYB,1111111,2A|3A|SL,45.5
+17014,Hyderabad-Pune Express,Hyderabad-Pune Express,Exp,HYB,PUNE,1111111,2A|3A|SL,44.8
+17037,SECUNDERABAD - BIKANER Express,SECUNDERABAD - BIKANER Express,Exp,SC,BKN,1111111,2A|3A|SL,50.6
+17229,Sabari Express,Sabari Express,Exp,TVC,HYB,1111111,2A|3A|SL,51.6
+17230,Sabari Express,Sabari Express,Exp,HYB,TVC,1111111,2A|3A|SL,50.7
+17304,Malgudi Express,Malgudi Express,Exp,YPR,MYS,1111111,SL|3A,44.0
+17309,YESVANTPUR - VASCO DA GAMA Exp,YESVANTPUR - VASCO DA GAMA Exp,Exp,YPR,VSG,1111111,2A|3A|SL,47.5
+15227,YESVANTPUR - MUZAFFARPUR Weekly Exp,YESVANTPUR - MUZAFFARPUR Weekly Exp,Exp,YPR,MFP,1111111,2A|3A|SL,52.5
+16042,Alappuzha-Chennai Express,Alappuzha-Chennai Express,Exp,ALLP,MAS,1111111,2A|3A|SL|FC,53.3
+16307,Executive Express,Executive Express,Exp,ALLP,CAN,1111111,CC,42.4
+17017,Rajkot Secunderabad Express,Rajkot Secunderabad Express,Exp,RJT,SC,1111111,2A|3A|SL,50.1
+17063,Ajanta Express,Ajanta Express,Exp,MMR,SC,1111111,2A|3A|SL,52.1
+17064,Ajanta Express,Ajanta Express,Exp,SC,MMR,1111111,2A|3A|SL,49.4
+17201,Golconda Express,Golconda Express,Exp,GNT,SC,1111111,CC,47.9
+17202,Golconda Express,Golconda Express,Exp,SC,GNT,1111111,CC,46.4
+17207,Sainagar Shiridi Vijayawada Express,Sainagar Shiridi Vijayawada Express,Exp,SNSI,BZA,1111111,2A|3A|SL,50.7
+17208,Vijayawada Sainagar Shirdi Express,Vijayawada Sainagar Shirdi Express,Exp,BZA,SNSI,1111111,2A|3A|SL,49.5
+17225,Amaravati Express,Amaravati Express,Exp,BZA,UBL,1111111,2A|3A|SL,47.0
+17226,Amaravati Express,Amaravati Express,Exp,UBL,BZA,1111111,2A|3A|SL,47.5
+17233,Bhagyanagar Express,Bhagyanagar Express,Exp,SC,BPQ,1111111,CC,38.3
+17234,Bhagyanagar Express,Bhagyanagar Express,Exp,BPQ,SC,1111111,CC,41.9
+17239,Simhadri Express,Simhadri Express,Exp,GNT,VSKP,1111111,CC,38.9
+17240,Simhadri Express,Simhadri Express,Exp,VSKP,GNT,1111111,CC,46.0
+17301,Mysore Dharwad Express,Mysore Dharwad Express,Exp,MYS,DWR,1111111,2A|3A|SL,49.1
+17302,Dharwad Mysore Express,Dharwad Mysore Express,Exp,DWR,MYS,1111111,2A|3A|SL,47.9
+17303,Malgudi Express,Malgudi Express,Exp,MYS,YPR,1111111,SL|3A,42.9
+17305,Hubli-H.Nizamuddin Goa Express,Hubli-H.Nizamuddin Goa Express,Exp,UBL,NZM,1111111,2A|SL,56.5
+17312,VASCO DA GAMA - CHENNAI CENT Exp,VASCO DA GAMA - CHENNAI CENT Exp,Exp,VSG,MAS,1111111,2A|3A|SL,50.0
+17313,CHENNAI CENT - HUBLI Weekly Exp,CHENNAI CENT - HUBLI Weekly Exp,Exp,MAS,UBL,1111111,2A|3A|SL,50.3
+17314,HUBLI - CHENNAI CENT Weekly Exp,HUBLI - CHENNAI CENT Weekly Exp,Exp,UBL,MAS,1111111,2A|3A|SL,53.5
+17480,Tirupati-Puri Express,Tirupati-Puri Express,Exp,TPTY,PURI,1111111,3A|SL,42.9
+17610,PURNA - PATNA Exp,PURNA - PATNA Exp,Exp,PAU,PNBE,1111111,2A|3A|SL,54.6
+18207,Durg Jaipur Express,Durg Jaipur Express,Exp,DURG,JP,1111111,2A|3A|SL,53.6
+56261,ARAKKONAM - BANGALORE Passenger,ARAKKONAM - BANGALORE Passenger,Pass,AJJ,SBC,1111111,SL|3A,27.0
+12175,Chambal Express,Chambal Express,SF,HWH,GWL,1111111,2A|3A|SL,55.3
+12574,Howrah-SainagarShirdi Express,Howrah-SainagarShirdi Express,SF,HWH,SNSI,1111111,2A|3A|SL,59.9
+12713,Satavahana Express,Satavahana Express,SF,BZA,SC,1111111,CC,62.9
+17415,Haripriya Express,Haripriya Express,Exp,TPTY,KOP,1111111,2A|3A|SL,45.0
+17416,Haripriya Express,Haripriya Express,Exp,KOP,TPTY,1111111,2A|3A|SL,43.2
+17429,Rayalaseema Express,Rayalaseema Express,Exp,HYB,TPTY,1111111,2A|3A|SL,49.6
+17430,Rayalaseema Express,Rayalaseema Express,Exp,TPTY,HYB,1111111,2A|3A|SL,45.8
+17479,Puri-Tirupati Express,Puri-Tirupati Express,Exp,PURI,TPTY,1111111,3A|SL,45.2
+17481,Bilaspur-Tirupati Express,Bilaspur-Tirupati Express,Exp,BSP,TPTY,1111111,3A|SL,46.5
+17482,Tirupati-Bilaspur Express,Tirupati-Bilaspur Express,Exp,TPTY,BSP,1111111,3A|SL,45.0
+17487,Tirumala Express,Tirumala Express,Exp,TPTY,VSKP,1111111,2A|3A|SL,52.3
+17603,Prasanti Nilayam Express,Prasanti Nilayam Express,Exp,KCG,YPR,1111111,1A|2A|3A|SL,49.2
+17613,Pune Nanded Exp,Pune Nanded Exp,Exp,PUNE,NED,1111111,3A|SL,46.4
+17614,Nanded Pune Express,Nanded Pune Express,Exp,NED,PUNE,1111111,2A|3A|SL,46.4
+18048,VASCO-DA-GAMA - HOWRAH Amaravati Exp,VASCO-DA-GAMA - HOWRAH Amaravati Exp,Exp,VSG,HWH,1111111,2A|3A|SL,54.7
+18102,Jammu-Rourkela Express,Jammu-Rourkela Express,Exp,JAT,ROU,1111111,2A|3A|SL,45.4
+18105,Rourkela-Bhubaneswar InterCity,Rourkela-Bhubaneswar InterCity,Exp,ROU,BBS,1111111,3A|CC,55.9
+18106,Bhubaneswar-Rourkela InterCity,Bhubaneswar-Rourkela InterCity,Exp,BBS,ROU,1111111,3A|CC,52.9
+18190,Allapuzha Dhanbad Slip Express,Allapuzha Dhanbad Slip Express,Exp,ROU,TATA,1111111,2A|3A|SL,55.9
+18208,Jaipur Durg Express,Jaipur Durg Express,Exp,JP,DURG,1111111,2A|3A|SL,51.4
+18236,Bilaspur Express Cum Passenger,Bilaspur Express Cum Passenger,Exp,BSP,BPL,1111111,SL|FC,32.8
+18240,Nagpur Bilaspur Express,Nagpur Bilaspur Express,Exp,NGP,BSP,1111111,2A|3A|SL,53.7
+18301,Rayagada Express,Rayagada Express,Exp,SBP,RGDA,1111111,CC,47.1
+12380,Amritsar - Sealdah Superfast Express,Amritsar - Sealdah Superfast Express,SF,ASR,SDAH,1111111,2A|3A|SL,61.9
+12663,Howrah-Tiruchirappalli Express,Howrah-Tiruchirappalli Express,SF,HWH,TPJ,1111111,2A|3A|SL,55.9
+15901,BENGALURU - NEW TINSUKIA Weekly Exp,BENGALURU - NEW TINSUKIA Weekly Exp,Exp,SBC,NTSK,1111111,2A|3A|SL,52.4
+16515,Yesvantpur - Karwar Express,Yesvantpur - Karwar Express,Exp,YPR,KAWR,1111111,CC,51.2
+17038,BIKANER - SECUNDERABAD Express,BIKANER - SECUNDERABAD Express,Exp,BKN,SC,1111111,2A|3A|SL,51.3
+17310,VASCO DA GAMA - YESVANTPUR Exp,VASCO DA GAMA - YESVANTPUR Exp,Exp,VSG,YPR,1111111,2A|3A|SL,47.7
+17609,PATNA - PURNA Exp,PATNA - PURNA Exp,Exp,PNBE,PAU,1111111,2A|3A|SL,57.0
+18029,MUMBAI LTT [Kurla] - KOLKATA SALIMAR Exp,MUMBAI LTT [Kurla] - KOLKATA SALIMAR Exp,Exp,LTT,SHM,1111111,2A|3A|SL,50.8
+18101,Tatanagar Jammu Tawi Express,Tatanagar Jammu Tawi Express,Exp,TATA,JAT,1111111,2A|3A|SL,43.3
+18103,Jallianwalabagh Express,Jallianwalabagh Express,Exp,TATA,ASR,1111111,2A|3A|SL,52.6
+18181,Tata-Chapra Express,Tata-Chapra Express,Exp,TATA,CPR,1111111,3A|SL,33.9
+18182,Chhapra-Tata Express,Chhapra-Tata Express,Exp,CPR,TATA,1111111,3A|SL,35.7
+18183,Tata-Danapur Express,Tata-Danapur Express,Exp,TATA,DNR,1111111,CC,44.7
+18189,Tatanagar- Alappuzha (Alleppey) Express,Tatanagar- Alappuzha (Alleppey) Express,Exp,TATA,ALLP,1111111,2A|3A|SL,44.8
+18203,Betwa Express,Betwa Express,Exp,DURG,CNB,1111111,2A|3A|SL,50.8
+18204,Betwa Express,Betwa Express,Exp,CNB,DURG,1111111,2A|3A|SL,47.0
+18233,INDORE - BILASPUR Narmada Exp,INDORE - BILASPUR Narmada Exp,Exp,INDB,BSP,1111111,1A|2A|3A|SL,41.1
+18234,BILASPUR - INDORE Narmada Exp,BILASPUR - INDORE Narmada Exp,Exp,BSP,INDB,1111111,1A|2A|3A|SL,40.8
+18237,Chhattisgarh Express,Chhattisgarh Express,Exp,BSP,ASR,1111111,1A|2A|3A|SL,47.9
+18238,Chhattisgarh Express,Chhattisgarh Express,Exp,ASR,BSP,1111111,1A|2A|3A|SL,45.9
+18410,Sri Jagannath Express,Sri Jagannath Express,Exp,PURI,HWH,1111111,2A|3A|SL,53.8
+18417,Jharsuguda-Bhubaneswar Rajya Rani Express,Jharsuguda-Bhubaneswar Rajya Rani Express,Exp,JSG,BBS,1111111,2A|3A|SL,40.1
+18418,Bhubaneswar-Jharsuguda Rajya Rani Express,Bhubaneswar-Jharsuguda Rajya Rani Express,Exp,BBS,JSG,1111111,2A|3A|SL,46.0
+18449,Baidyanathdham Express,Baidyanathdham Express,Exp,PURI,PNBE,1111111,2A|3A|SL,47.0
+18450,Baidyanathdham Express,Baidyanathdham Express,Exp,PNBE,PURI,1111111,2A|3A|SL,50.4
+18463,Prasanti Express,Prasanti Express,Exp,BBS,SBC,1111111,2A|3A|SL,51.0
+18464,Prasanti Express,Prasanti Express,Exp,SBC,BBS,1111111,2A|3A|SL,50.3
+18495,Rameswaram-Bhubaneswar Express,Rameswaram-Bhubaneswar Express,Exp,RMM,BBS,1111111,2A|3A|SL,54.4
+18496,Bhubaneswar-Rameswaram Weekly Express,Bhubaneswar-Rameswaram Weekly Express,Exp,BBS,RMM,1111111,2A|3A|SL,52.7
+18604,Bhagalpur Ranchi Express,Bhagalpur Ranchi Express,Exp,BGP,RNC,1111111,3A|SL,40.0
+18605,Ranchi-Jaynagar Express,Ranchi-Jaynagar Express,Exp,RNC,JYG,1111111,2A|3A|SL,41.0
+12610,BANGALORE - CHENNAI CENT SF Intercity Exp,BANGALORE - CHENNAI CENT SF Intercity Exp,SF,SBC,MAS,1111111,CC,55.7
+13303,Dhanbad Ranchi InterCity Express,Dhanbad Ranchi InterCity Express,Exp,DHN,RNC,1111111,SL|3A,36.7
+18309,Nagavali Express,Nagavali Express,Exp,SBP,NED,1111111,2A|3A|SL,50.0
+18405,PURI - AHMEDABAD Exp,PURI - AHMEDABAD Exp,Exp,PURI,ADI,1111111,2A|3A|SL,53.5
+18406,AHMEDABAD - PURI Exp,AHMEDABAD - PURI Exp,Exp,ADI,PURI,1111111,2A|3A|SL,50.3
+18420,Darbhanga-Puri Weekly Express,Darbhanga-Puri Weekly Express,Exp,DBG,PURI,1111111,2A|3A|SL,46.3
+18425,PURI - DURG Exp,PURI - DURG Exp,Exp,PURI,DURG,1111111,2A|3A|SL,49.1
+18426,DURG - PURI Exp,DURG - PURI Exp,Exp,DURG,PURI,1111111,2A|3A|SL,46.7
+18473,PURI - JODHPUR Express,PURI - JODHPUR Express,Exp,PURI,JU,1111111,1A|2A|3A|SL,52.3
+18477,Utkal Express,Utkal Express,Exp,PURI,HW,1111111,2A|3A|SL,50.1
+18478,Utkal Express,Utkal Express,Exp,HW,PURI,1111111,2A|3A|SL,48.9
+18507,VISAKHAPATNAM - AMRITSAR Hirakud Exp,VISAKHAPATNAM - AMRITSAR Hirakud Exp,Exp,VSKP,ASR,1111111,2A|3A|SL,53.5
+18509,Visakhapatnam-Nanded Express,Visakhapatnam-Nanded Express,Exp,VSKP,NED,1111111,2A|3A|SL,51.4
+18510,Nanded-Visakhapatnam Express,Nanded-Visakhapatnam Express,Exp,NED,VSKP,1111111,2A|3A|SL,54.1
+18517,Korba Visakhapatnam Express,Korba Visakhapatnam Express,Exp,KRBA,VSKP,1111111,2A|3A|SL,47.7
+18518,Visakhapatnam-Korba Express,Visakhapatnam-Korba Express,Exp,VSKP,KRBA,1111111,2A|3A|SL,48.0
+18601,Rourkela-JammuTawi Express,Rourkela-JammuTawi Express,Exp,ROU,JAT,1111111,2A|3A|SL,42.8
+18603,Ranchi-Bhagalpur Tri-Weekly Express,Ranchi-Bhagalpur Tri-Weekly Express,Exp,RNC,BGP,1111111,3A|SL,40.1
+18606,Jaynagar-Ranchi Express,Jaynagar-Ranchi Express,Exp,JYG,RNC,1111111,2A|3A|SL,42.2
+18617,Howrah-Ranchi Intercity,Howrah-Ranchi Intercity,Exp,HWH,RNC,1111111,CC,58.4
+18627,Howrah-Ranchi InterCity Express,Howrah-Ranchi InterCity Express,Exp,HWH,RNC,1111111,CC,52.9
+18628,Ranchi-Howrah InterCity Express,Ranchi-Howrah InterCity Express,Exp,RNC,HWH,1111111,CC,53.4
+18646,East Coast Express,East Coast Express,Exp,HYB,HWH,1111111,2A|3A|SL,52.8
+19017,Saurashtra Janata Express,Saurashtra Janata Express,Exp,BDTS,JAM,1111111,2A|3A|SL,51.0
+19039,Awadh Express,Awadh Express,Exp,BDTS,MFP,1111111,2A|3A|SL,45.6
+19040,Awadh Express,Awadh Express,Exp,MFP,BDTS,1111111,2A|3A|SL,46.4
+19049,MUMBAI BANDRA T - PATNA Exp,MUMBAI BANDRA T - PATNA Exp,Exp,BDTS,PNBE,1111111,2A|3A|SL,51.6
+19050,PATNA - MUMBAI BANDRA T Exp,PATNA - MUMBAI BANDRA T Exp,Exp,PNBE,BDTS,1111111,2A|3A|SL,54.0
+19051,VALSAD - MUZAFFARPUR Shramik Exp,VALSAD - MUZAFFARPUR Shramik Exp,Exp,BL,MFP,1111111,2A|3A|SL,51.1
+19052,MUZAFFARPUR - VALSAD Shramik Exp,MUZAFFARPUR - VALSAD Shramik Exp,Exp,MFP,BL,1111111,2A|3A|SL,53.2
+19053,SURAT - MUZAFFARPUR Exp,SURAT - MUZAFFARPUR Exp,Exp,ST,MFP,1111111,3A|SL,45.4
+19054,MUZAFFARPUR - SURAT Exp,MUZAFFARPUR - SURAT Exp,Exp,MFP,ST,1111111,3A|SL,46.8
+13006,Amritsar Howrah Mail,Amritsar Howrah Mail,Mail,ASR,HWH,1111111,1A|2A|3A|SL,52.2
+18609,RANCHI - MUMBAI LTT Exp,RANCHI - MUMBAI LTT Exp,Exp,RNC,LTT,1111111,2A|3A|SL,51.6
+18610,MUMBAI LTT - RANCHI Exp,MUMBAI LTT - RANCHI Exp,Exp,LTT,RNC,1111111,2A|3A|SL,50.8
+18611,Ranchi-Varanasi Express,Ranchi-Varanasi Express,Exp,RNC,BSB,1111111,SL,44.9
+18631,Ranchi Garib Nawaz Express,Ranchi Garib Nawaz Express,Exp,RNC,AII,1111111,3A|SL,50.4
+18632,Garib Nawaz Express,Garib Nawaz Express,Exp,AII,RNC,1111111,3A|SL,51.0
+19011,Gujarat Express,Gujarat Express,Exp,BCT,ADI,1111111,CC|FC,52.6
+19012,Gujarat Express,Gujarat Express,Exp,ADI,BCT,1111111,CC|FC,51.7
+19018,Saurashtra Janata Express,Saurashtra Janata Express,Exp,JAM,BDTS,1111111,2A|3A|SL,50.5
+19019,Bandra T - Dehradun Express,Bandra T - Dehradun Express,Exp,BDTS,DDN,1111111,2A|3A|SL,40.1
+19020,Dehradun - Bandra Terminus Express,Dehradun - Bandra Terminus Express,Exp,DDN,BDTS,1111111,2A|3A|SL,40.3
+19023,Mumbai Firozpur Janata Express,Mumbai Firozpur Janata Express,Exp,BCT,FZR,1111111,SL,45.5
+19024,Firozpur Mumbai Janata Express,Firozpur Mumbai Janata Express,Exp,FZR,BCT,1111111,SL,44.6
+19037,Awadh Express,Awadh Express,Exp,BDTS,GKP,1111111,2A|3A|SL,47.3
+19048,BHAGALPUR - SURAT Tapti Ganga Exp,BHAGALPUR - SURAT Tapti Ganga Exp,Exp,BGP,ST,1111111,3A|SL,54.4
+19059,Surat-Jamnagar InterCity Express,Surat-Jamnagar InterCity Express,Exp,ST,JAM,1111111,CC|FC,53.9
+19060,Jamnagar-Surat InterCity Express,Jamnagar-Surat InterCity Express,Exp,JAM,ST,1111111,CC|FC,55.2
+19116,BHUJ - MUMBAI BANDRA Sayaji Nagari Exp,BHUJ - MUMBAI BANDRA Sayaji Nagari Exp,Exp,BHUJ,BDTS,1111111,2A|3A|SL,53.6
+19132,BHUJ - MUMBAI BANDRA Kutch Exp,BHUJ - MUMBAI BANDRA Kutch Exp,Exp,BHUJ,BDTS,1111111,2A|3A|SL,53.6
+19151,PALANPUR - GANDHIDHAM Exp,PALANPUR - GANDHIDHAM Exp,Exp,PNU,GIMB,1111111,SL|3A,46.3
+19152,GANDHIDHAM - PALANPUR Exp,GANDHIDHAM - PALANPUR Exp,Exp,GIMB,PNU,1111111,SL|3A,43.0
+19223,AHMEDABAD - JAMMU TAWI Exp,AHMEDABAD - JAMMU TAWI Exp,Exp,ADI,JAT,1111111,2A|3A|SL,45.8
+19224,JAMMU TAWI - AHMEDABAD Exp,JAMMU TAWI - AHMEDABAD Exp,Exp,JAT,ADI,1111111,2A|3A|SL,47.1
+19225,Bhatinda Jammu Tawi Express,Bhatinda Jammu Tawi Express,Exp,BTI,JAT,1111111,2A|3A|SL,42.3
+19226,Jammu Tawi Bhatinda Express,Jammu Tawi Bhatinda Express,Exp,JAT,BTI,1111111,2A|3A|SL,40.6
+19305,Shipra Express,Shipra Express,Exp,INDB,HWH,1111111,2A|3A|SL,56.1
+19309,Shanti Express,Shanti Express,Exp,GNC,INDB,1111111,2A|3A|SL,48.9
+19310,Shanti Express,Shanti Express,Exp,INDB,GNC,1111111,2A|3A|SL,50.8
+19313,Indore-Patna Express,Indore-Patna Express,Exp,INDB,PNBE,1111111,2A|3A|SL,51.5
+14604,AMRITSAR - SAHARSA Jan Sadharan Exp,AMRITSAR - SAHARSA Jan Sadharan Exp,Exp,ASR,SHC,1111111,SL|3A,51.1
+15708,Amrapali Express,Amrapali Express,Exp,ASR,KIR,1111111,2A|3A|SL,48.9
+19105,Ahmedabad-Haridwar Mail,Ahmedabad-Haridwar Mail,Mail,ADI,HW,1111111,1A|2A|3A|SL,46.2
+19109,Gujarat Queen Express,Gujarat Queen Express,Exp,BL,ADI,1111111,CC|FC,48.3
+19110,Gujarat Queen Express,Gujarat Queen Express,Exp,ADI,BL,1111111,CC|FC,47.1
+19119,Ahmedabad Somnath Intercity Express,Ahmedabad Somnath Intercity Express,Exp,ADI,VRL,1111111,SL|3A,47.8
+19129,Baroda Ahmedabad Express,Baroda Ahmedabad Express,Exp,BRC,ADI,1111111,SL|3A,44.4
+19130,Ahmedabad Baroda Express,Ahmedabad Baroda Express,Exp,ADI,BRC,1111111,SL|3A,38.7
+19143,Lokshakti Express,Lokshakti Express,Exp,BDTS,ADI,1111111,2A|3A|SL,52.5
+19144,Lokshakti Express,Lokshakti Express,Exp,ADI,BDTS,1111111,2A|3A|SL,53.4
+19165,Sabarmati Express,Sabarmati Express,Exp,ADI,DBG,1111111,2A|SL,41.9
+19166,Sabarmati Express,Sabarmati Express,Exp,DBG,ADI,1111111,2A|SL,41.0
+19167,Sabarmati Express,Sabarmati Express,Exp,ADI,BSB,1111111,2A|SL,43.2
+19168,Sabarmati Express,Sabarmati Express,Exp,BSB,ADI,1111111,2A|SL,42.0
+19221,Ahmedabad-Veraval Somnath Express,Ahmedabad-Veraval Somnath Express,Exp,ADI,VRL,1111111,2A|3A|SL,51.8
+19222,Veraval-Ahmedabad Somnath Express,Veraval-Ahmedabad Somnath Express,Exp,VRL,ADI,1111111,2A|3A|SL,51.8
+19311,Pune Indore Express,Pune Indore Express,Exp,PUNE,INDB,1111111,2A|3A|SL,53.5
+19312,Indore Pune Express,Indore Pune Express,Exp,INDB,PUNE,1111111,2A|3A|SL,53.5
+19322,Patna-Indore Express,Patna-Indore Express,Exp,RJPB,INDB,1111111,2A|3A|SL,49.7
+19601,Ajmer New Jalpaiguri Weekly Express,Ajmer New Jalpaiguri Weekly Express,Exp,AII,NJP,1111111,2A|3A|SL,53.7
+19603,Ajmer-Sultanpur Weekly Express,Ajmer-Sultanpur Weekly Express,Exp,AII,SLN,1111111,2A|3A|SL,52.1
+19604,Sultanpur Ajmer Express,Sultanpur Ajmer Express,Exp,SLN,AII,1111111,2A|3A|SL,52.1
+19657,Indore Jn - Udaipur Express,Indore Jn - Udaipur Express,Exp,INDB,UDZ,1111111,2A|3A|SL,43.9
+19658,Udaipur Indore Express,Udaipur Indore Express,Exp,UDZ,INDB,1111111,2A|3A|SL,39.9
+19707,Aravalli Express,Aravalli Express,Exp,BDTS,JP,1111111,2A|3A|SL,50.9
+19708,Aravalli Express,Aravalli Express,Exp,JP,BDTS,1111111,2A|3A|SL,50.9
+19709,JAIPUR - KAMAKHYA Kavi Guru Exp,JAIPUR - KAMAKHYA Kavi Guru Exp,Exp,JP,KYQ,1111111,2A|3A|SL,46.0
+19710,KAMAKHYA - JAIPUR Kavi Guru Exp,KAMAKHYA - JAIPUR Kavi Guru Exp,Exp,KYQ,JP,1111111,2A|3A|SL,47.4
+19711,Jaipur-Bhopal Express,Jaipur-Bhopal Express,Exp,JP,BPL,1111111,2A|3A|SL,44.3
+19712,Bhopal Jaipur Express,Bhopal Jaipur Express,Exp,BPL,JP,1111111,2A|3A|SL,47.6
+19771,Jaipur - Amritsar Express,Jaipur - Amritsar Express,Exp,JP,ASR,1111111,3A|SL,46.9
+19781,Jaipur-Amritsar Express,Jaipur-Amritsar Express,Exp,JP,ASR,1111111,3A|SL,49.7
+19801,Kota-Indore Intercity Express,Kota-Indore Intercity Express,Exp,KOTA,INDB,1111111,SL|3A,55.3
+19802,Indore-Kota InterCity Express,Indore-Kota InterCity Express,Exp,INDB,KOTA,1111111,CC,50.4
+19943,UDAIPUR - AHMEDABAD Exp,UDAIPUR - AHMEDABAD Exp,Exp,UDZ,ADI,1111111,2A|SL,33.1
+22112,Nagpur-Bhusaval SF Express,Nagpur-Bhusaval SF Express,SF,NGP,BSL,1111111,SL|3A,58.0
+18104,Jallianwalabagh Express,Jallianwalabagh Express,Exp,ASR,TATA,1111111,2A|3A|SL,53.0
+18302,Sambalpur Express,Sambalpur Express,Exp,RGDA,SBP,1111111,CC,49.5
+18303,SAMBALPUR - PURI Intercity Exp,SAMBALPUR - PURI Intercity Exp,Exp,SBP,PURI,1111111,3A|CC,51.8
+19325,Indore Amritsar (Weekly) Express,Indore Amritsar (Weekly) Express,Exp,INDB,ASR,1111111,2A|3A|SL,49.3
+19326,Amritsar Indore Express,Amritsar Indore Express,Exp,ASR,INDB,1111111,2A|3A|SL,54.2
+19327,Ratlam Chittaurgarh Express,Ratlam Chittaurgarh Express,Exp,RTM,COR,1111111,SL,45.4
+19328,Chittaurgarh Ratlam Express,Chittaurgarh Ratlam Express,Exp,COR,RTM,1111111,SL,48.3
+19653,Ratlam-Ajmer Express,Ratlam-Ajmer Express,Exp,RTM,AII,1111111,3A|SL,50.0
+19654,Ajmer-Ratlam Express,Ajmer-Ratlam Express,Exp,AII,RTM,1111111,3A|SL,50.0
+19772,Amritsar - Jaipur Express,Amritsar - Jaipur Express,Exp,ASR,JP,1111111,3A|SL,51.3
+19782,Amritsar-Jaipur Express,Amritsar-Jaipur Express,Exp,ASR,JP,1111111,3A|SL,52.2
+19911,Mahesana Ahmedabad InterCity Express,Mahesana Ahmedabad InterCity Express,Exp,MSH,ADI,1111111,SL|3A,33.1
+19915,Mahesana Ahmedabad InterCity,Mahesana Ahmedabad InterCity,Exp,MSH,ADI,1111111,SL|3A,33.1
+21028,Solapur-Gondia Slip Exp.,Solapur-Gondia Slip Exp.,Mail,SUR,G,1111111,SL,43.7
+22162,Damoh Bhopal Rajya Rani Express,Damoh Bhopal Rajya Rani Express,Exp,DMO,BPL,1111111,CC,57.2
+22410,Anand ViharT Delhi-Sasaram GaribRath Express,Anand ViharT Delhi-Sasaram GaribRath Express,GR,ANVT,SSM,1111111,3A,67.2
+22424,New Delhi-Guwahati Rajdhani Express,New Delhi-Guwahati Rajdhani Express,Raj,NDLS,GHY,1111111,1A|2A|3A,68.7
+22471,Bikaner - Delhi Sarai Rohilla SF Intercity Express,Bikaner - Delhi Sarai Rohilla SF Intercity Express,SF,BKN,DEE,1111111,2A|3A|SL,56.1
+22472,Delhi Sarai Rohilla - Bikaner SF Intercity Express,Delhi Sarai Rohilla - Bikaner SF Intercity Express,SF,DEE,BKN,1111111,2A|3A|SL,56.1
+22601,CHENNAI CENT - SAINAGAR SHIRDI SF Exp,CHENNAI CENT - SAINAGAR SHIRDI SF Exp,SF,MAS,SNSI,1111111,2A|3A|SL,54.9
+22608,BANGALORE - ERNAKULAM Weekly SF Exp,BANGALORE - ERNAKULAM Weekly SF Exp,SF,SBC,ERS,1111111,2A|3A|SL,56.4
+22681,MYSORE - CHENNAI Weekly SF Exp,MYSORE - CHENNAI Weekly SF Exp,SF,MYS,MAS,1111111,2A|3A|SL,55.0
+22682,CHENNAI - MYSORE Weekly SF Exp,CHENNAI - MYSORE Weekly SF Exp,SF,MAS,MYS,1111111,2A|3A|SL,55.0
+22811,Bhubaneshwar-New Delhi Rajdhani Express,Bhubaneshwar-New Delhi Rajdhani Express,Raj,BBS,NDLS,1111111,1A|2A|3A,74.7
+22812,New Delhi-Bhubaneswar Rajdhani Express,New Delhi-Bhubaneswar Rajdhani Express,Raj,NDLS,BBS,1111111,1A|2A|3A,76.1
+22835,Shalimar-Puri Express,Shalimar-Puri Express,SF,SHM,PURI,1111111,2A|3A|SL,56.1
+22836,Puri-Shalimar weekly superfast express,Puri-Shalimar weekly superfast express,SF,PURI,SHM,1111111,2A|3A|SL,55.0
+58126,Sambalpur Jharsuguda Passenger,Sambalpur Jharsuguda Passenger,Pass,SBP,JSG,1111111,SL|3A,37.5
+18310,Nagavali Express,Nagavali Express,Exp,NED,SBP,1111111,2A|3A|SL,52.8
+22405,Bhagalpur - Delhi AnandVihar T. Garib Rath Express,Bhagalpur - Delhi AnandVihar T. Garib Rath Express,GR,BGP,ANVT,1111111,3A|CC,63.8
+22407,Varanasi-Delhi Anand Vihar Terminus Garib Rath,Varanasi-Delhi Anand Vihar Terminus Garib Rath,GR,BSB,ANVT,1111111,3A,53.9
+22408,Delhi Anand Vihar Terminus-Varanasi Garib Rath,Delhi Anand Vihar Terminus-Varanasi Garib Rath,GR,ANVT,BSB,1111111,3A,56.1
+22409,Sasaram-Anand ViharT Delhi GariRath Express,Sasaram-Anand ViharT Delhi GariRath Express,GR,SSM,ANVT,1111111,3A,59.9
+22423,Guwahati-New Delhi Rajdhani Express,Guwahati-New Delhi Rajdhani Express,Raj,GHY,NDLS,1111111,1A|2A|3A,69.4
+22481,Jodhpur-Delhi Sarai Rohilla Express,Jodhpur-Delhi Sarai Rohilla Express,SF,JU,DEE,1111111,2A|3A|SL,58.8
+22482,Delhi Sarai Rohilla-Jodhpur Express,Delhi Sarai Rohilla-Jodhpur Express,SF,DEE,JU,1111111,2A|3A|SL,57.9
+22609,Mangalore - Palghat Intercity Express,Mangalore - Palghat Intercity Express,SF,MAQ,PGT,1111111,CC,56.3
+22610,Palghat Mangalore Intercity,Palghat Mangalore Intercity,Exp,PGT,MAQ,1111111,CC,56.3
+22688,Chandigarh Chennai Express,Chandigarh Chennai Express,SF,CDG,MAS,1111111,3A|SL,59.0
+22815,Bilaspur-Ernakulam Express,Bilaspur-Ernakulam Express,SF,BSP,ERS,1111111,2A|3A|SL,57.6
+22816,Ernakulam-Bilaspur Express,Ernakulam-Bilaspur Express,SF,ERS,BSP,1111111,2A|3A|SL,58.1
+22853,Kolkata Shalimar-Visakhapatnam Superfast express,Kolkata Shalimar-Visakhapatnam Superfast express,SF,SHM,VSKP,1111111,2A|3A|SL,62.5
+22854,Visakhapatnam-Shalimar Express,Visakhapatnam-Shalimar Express,SF,VSKP,SHM,1111111,2A|3A|SL,64.0
+22926,Paschim Express,Paschim Express,SF,KLK,BDTS,1111111,3A|SL,58.0
+22996,Ajmer Bandra SF Express,Ajmer Bandra SF Express,SF,AII,BDTS,1111111,3A|SL,56.5
+25610,Jivachh Link Express,Jivachh Link Express,Exp,DBG,GHY,1111111,3A|SL,39.0
+15657,KOLKATA SEALDAH - GUWAHATI KanchanJungha Exp,KOLKATA SEALDAH - GUWAHATI KanchanJungha Exp,Exp,SDAH,GHY,1111111,2A|3A|SL,44.5
+23225,InterCity Link Express,InterCity Link Express,Exp,SHC,DNR,1111111,CC,29.2
+23226,InterCity Link Express,InterCity Link Express,Exp,DNR,SHC,1111111,CC,32.7
+24227,Varuna Express,Varuna Express,Exp,BSB,CNB,1111111,CC,53.2
+24228,Varuna Express,Varuna Express,Exp,CNB,BSB,1111111,CC,48.4
+28181,Barauni-Katihar Slip Express,Barauni-Katihar Slip Express,Exp,BJU,KIR,1111111,SL,35.4
+28182,Katihar-Tatanagar Link Express,Katihar-Tatanagar Link Express,Exp,KIR,TATA,1111111,SL,38.3
+37857,Howrah-Barddhaman Non-Stop Local,Howrah-Barddhaman Non-Stop Local,MEMU,HWH,BWN,1111111,SL|3A,51.4
+58124,Jharsuguda Sambalpur Passenger,Jharsuguda Sambalpur Passenger,Pass,JSG,SBP,1111111,SL|3A,35.3
+18304,PURI - SAMBALPUR Intercity Exp,PURI - SAMBALPUR Intercity Exp,Exp,PURI,SBP,1111111,CC,52.5
+18312,VARANASI - SAMBALPUR Exp,VARANASI - SAMBALPUR Exp,Exp,BSB,SBP,1111111,2A|3A|SL,43.9
+38633,Howrah Kharagpur Ladies Special,Howrah Kharagpur Ladies Special,Klkt,HWH,KGP,1111111,SL|3A,41.8
+54056,Delhi Moradabad Passenger,Delhi Moradabad Passenger,Pass,DLI,MB,1111111,SL|3A,35.6
+54307,Moradabad Delhi Passenger,Moradabad Delhi Passenger,Pass,MB,DLI,1111111,SL|3A,32.3
+54315,Moradabad Sahranpur Passenger,Moradabad Sahranpur Passenger,Pass,MB,SRE,1111111,SL|3A,38.2
+58127,Jharsuguda Sambalpur Passenger,Jharsuguda Sambalpur Passenger,Pass,JSG,SBP,1111111,SL|3A,31.6
+58135,Jharsuguda Sambalpur Passenger,Jharsuguda Sambalpur Passenger,Pass,JSG,SBP,1111111,SL|3A,35.3
+58137,Jharsuguda Sambalpur Passenger,Jharsuguda Sambalpur Passenger,Pass,JSG,SBP,1111111,SL|3A,35.3
+12665,HOWRAH - KANNIYAKUMARI SF Exp,HOWRAH - KANNIYAKUMARI SF Exp,SF,HWH,CAPE,1111111,2A|3A|SL,55.9
+14707,BIKANER - MUMBAI BANDRA Ranakpur Exp,BIKANER - MUMBAI BANDRA Ranakpur Exp,Exp,BKN,BDTS,1111111,2A|3A|SL,47.7
+16723,CHENNAI EGMORE - TRIVANDRUM Anantapuri Exp,CHENNAI EGMORE - TRIVANDRUM Anantapuri Exp,Exp,MS,TVC,1111111,1A|2A|3A|SL,50.4
+55303,MORADABAD - KATHGODAM Pass,MORADABAD - KATHGODAM Pass,Pass,MB,KGM,1111111,SL|3A,28.1
+54308,Delhi Moradabad Passenger,Delhi Moradabad Passenger,Pass,DLI,MB,1111111,SL|3A,30.4
+43401,Chennai Central Arakkonam Fast,Chennai Central Arakkonam Fast,MEMU,MAS,AJJ,1111111,SL|3A,48.0
+43408,Arakkonam chennai Central Fast,Arakkonam chennai Central Fast,MEMU,AJJ,MAS,1111111,SL|3A,42.9
+47196,Secunderabad Hyderabad MMTS,Secunderabad Hyderabad MMTS,Hyd,SC,HYB,1111111,SL|3A,19.2
+50104,Ratnagiri Dadar Passenger,Ratnagiri Dadar Passenger,Pass,RN,DR,1111111,SL|3A,47.8
+15235,Howrah-Darbhanga Express,Howrah-Darbhanga Express,Exp,HWH,DBG,1111111,2A|3A|SL,48.0
+18612,Varanasi-Ranchi Express,Varanasi-Ranchi Express,Exp,BSB,RNC,1111111,SL,42.9
+19303,InterCity Express,InterCity Express,Exp,RTM,BPL,1111111,SL|3A,51.7
+50107,Sawantwadi Madgaon Passenger,Sawantwadi Madgaon Passenger,Pass,SWV,MAO,1111111,SL|3A,48.9
+50108,Madgaon Sawantwadi Passenger,Madgaon Sawantwadi Passenger,Pass,MAO,SWV,1111111,SL|3A,52.8
+51135,Badnera Amravati Passenger,Badnera Amravati Passenger,Pass,BD,AMI,1111111,SL|3A,24.0
+51136,Amravati Badnera Passenger,Amravati Badnera Passenger,Pass,AMI,BD,1111111,SL|3A,24.0
+51137,Badnera Amravati Passenger,Badnera Amravati Passenger,Pass,BD,AMI,1111111,SL|3A,36.0
+51138,Amravati Badnera Passenger,Amravati Badnera Passenger,Pass,AMI,BD,1111111,SL|3A,24.0
+51139,Badnera Amravati Passenger,Badnera Amravati Passenger,Pass,BD,AMI,1111111,SL|3A,24.0
+51140,Amravati Badnera Passenger,Amravati Badnera Passenger,Pass,AMI,BD,1111111,SL|3A,24.0
+51141,Badnera Amravati Passenger,Badnera Amravati Passenger,Pass,BD,AMI,1111111,SL|3A,24.0
+51142,Amravati Badnera Passenger,Amravati Badnera Passenger,Pass,AMI,BD,1111111,SL|3A,24.0
+51145,Badnera Amravati Mix Passenger,Badnera Amravati Mix Passenger,Pass,BD,AMI,1111111,SL|3A,24.0
+51146,Amravati Badnera Passenger,Amravati Badnera Passenger,Pass,AMI,BD,1111111,SL|3A,24.0
+51147,Badnera Amravati Passenger,Badnera Amravati Passenger,Pass,BD,AMI,1111111,SL|3A,24.0
+51148,Amravati Badnera Passenger,Amravati Badnera Passenger,Pass,AMI,BD,1111111,SL|3A,24.0
+51149,Badnera Amravati Passenger,Badnera Amravati Passenger,Pass,BD,AMI,1111111,SL|3A,24.0
+51150,Amravati Badnera Passenger,Amravati Badnera Passenger,Pass,AMI,BD,1111111,SL|3A,24.0
+51187,BHUSAVAL - KATNI Passenger,BHUSAVAL - KATNI Passenger,Pass,BSL,KTE,1111111,SL,36.7
+51188,KATNI - BHUSAVAL Passenger,KATNI - BHUSAVAL Passenger,Pass,KTE,BSL,1111111,SL|3A,35.2
+51197,Bhusaval Wardha Passenger,Bhusaval Wardha Passenger,Pass,BSL,WR,1111111,SL|3A,44.3
+51198,Wardha Bhusaval Passenger,Wardha Bhusaval Passenger,Pass,WR,BSL,1111111,SL|3A,34.9
+54316,Saharanpur Moradabad Passenger,Saharanpur Moradabad Passenger,Pass,SRE,MB,1111111,SL|3A,34.7
+54391,ALIGARH -  MORADABAD PASSENGER,ALIGARH -  MORADABAD PASSENGER,Pass,ALJN,MB,1111111,SL|3A,27.5
+12434,Delhi H.Nizamuddin-Chennai Central Rajdhani Expres,Delhi H.Nizamuddin-Chennai Central Rajdhani Expres,Raj,NZM,MAS,1111111,1A|2A|3A,77.0
+51157,Bhusaval Itarsi Passenger,Bhusaval Itarsi Passenger,Pass,BSL,ET,1111111,SL|3A,34.2
+51183,Bhusaval Amravati Passenger,Bhusaval Amravati Passenger,Pass,BSL,AMI,1111111,SL|3A,37.5
+51195,Wardha Balharshah Passenger,Wardha Balharshah Passenger,Pass,WR,BPQ,1111111,SL|3A,40.6
+51259,Wardha Nagpur Passenger,Wardha Nagpur Passenger,Pass,WR,NGP,1111111,SL|3A,36.9
+51260,Nagpur Wardha Passenger,Nagpur Wardha Passenger,Pass,NGP,WR,1111111,SL|3A,49.3
+51262,Wardha Amravati Passenger,Wardha Amravati Passenger,Pass,WR,AMI,1111111,SL|3A,19.5
+51286,Nagpur Bhusaval Passenger,Nagpur Bhusaval Passenger,Pass,NGP,BSL,1111111,SL|3A,38.9
+51325,Pune-Daund Shuttle,Pune-Daund Shuttle,Pass,PUNE,DD,1111111,SL|3A,41.5
+51350,Daund-Pune Fast Shuttle,Daund-Pune Fast Shuttle,Pass,DD,PUNE,1111111,SL|3A,43.4
+51353,Pune -Daund Shuttle.,Pune -Daund Shuttle.,Pass,PUNE,DD,1111111,SL|3A,42.2
+51401,Pune Manmad Passenger(Via Daund),Pune Manmad Passenger(Via Daund),Pass,PUNE,MMR,1111111,SL,33.5
+51402,Manmad-Pune Passenger(Via Daund),Manmad-Pune Passenger(Via Daund),Pass,MMR,PUNE,1111111,SL,32.4
+51407,Miraj-Kolhapur Passenger,Miraj-Kolhapur Passenger,Pass,MRJ,KOP,1111111,SL|3A,37.6
+51408,Kolhapur Miraj Passenger,Kolhapur Miraj Passenger,Pass,KOP,MRJ,1111111,SL|3A,33.2
+51417,Karjat Pune Passenger,Karjat Pune Passenger,Pass,KJT,PUNE,1111111,SL|3A,32.1
+51418,Pune Karjat Passenger,Pune Karjat Passenger,Pass,PUNE,KJT,1111111,SL|3A,28.7
+51419,Miraj Hubli Passenger,Miraj Hubli Passenger,Pass,MRJ,UBL,1111111,SL|3A,37.3
+51420,Hubli Miraj Passenger,Hubli Miraj Passenger,Pass,UBL,MRJ,1111111,SL|3A,38.6
+51423,Igatpuri Manmad Shuttle,Igatpuri Manmad Shuttle,Pass,IGP,MMR,1111111,SL|3A,50.9
+51424,Manmad Igatpuri Shuttle,Manmad Igatpuri Shuttle,Pass,MMR,IGP,1111111,SL|3A,38.8
+51427,Miraj C Shahu Maharaj Passenger,Miraj C Shahu Maharaj Passenger,Pass,MRJ,KOP,1111111,SL|3A,35.2
+51428,C Shahu Maharaj Miraj Passenger,C Shahu Maharaj Miraj Passenger,Pass,KOP,MRJ,1111111,SL|3A,37.6
+51429,Sangli-Kolhapur Passenger,Sangli-Kolhapur Passenger,Pass,SLI,KOP,1111111,SL|3A,30.9
+51430,C Shahu Maharaj Sangli Passenger,C Shahu Maharaj Sangli Passenger,Pass,KOP,SLI,1111111,SL|3A,32.4
+55302,KGM-MB PASS.,KGM-MB PASS.,Pass,KGM,MB,1111111,SL|3A,24.0
+55304,KATHGODAM - MORADABAD Pass,KATHGODAM - MORADABAD Pass,Pass,KGM,MB,1111111,SL|3A,20.7
+51284,Amravati Bhusaval Passenger,Amravati Bhusaval Passenger,Pass,AMI,BSL,1111111,SL|3A,37.5
+51409,Pune -Shree Chatrapati Shahu M(T) Kolhapur Pass,Pune -Shree Chatrapati Shahu M(T) Kolhapur Pass,Pass,PUNE,KOP,1111111,SL|3A,31.0
+51410,Shree Chatrapati Shahu M(T) Kolhapur- Pune Passenger,Shree Chatrapati Shahu M(T) Kolhapur- Pune Passenger,Pass,KOP,PUNE,1111111,SL|3A,27.3
+51441,Satara C Shahu Maharaj Passenger,Satara C Shahu Maharaj Passenger,Pass,STR,KOP,1111111,SL|3A,40.2
+51442,C Shahu Maharaj Pune Passenger,C Shahu Maharaj Pune Passenger,Pass,KOP,STR,1111111,SL|3A,36.2
+51449,Pune Solapur Passenger,Pune Solapur Passenger,Pass,PUNE,SUR,1111111,SL|3A,35.5
+51450,Solapur Pune Passenger,Solapur Pune Passenger,Pass,SUR,PUNE,1111111,SL,36.4
+51455,Pune Solapur Passenger,Pune Solapur Passenger,Pass,PUNE,SUR,1111111,SL,31.1
+51456,Sholapur Pune Passenger,Sholapur Pune Passenger,Pass,SUR,PUNE,1111111,SL|3A,38.0
+51458,Dharwad hubli Passenger,Dharwad hubli Passenger,Pass,DWR,UBL,1111111,SL|3A,28.0
+51461,Miraj Belgaum Passenger,Miraj Belgaum Passenger,Pass,MRJ,BGM,1111111,SL|3A,40.1
+51462,Belgaum Miraj Passenger,Belgaum Miraj Passenger,Pass,BGM,MRJ,1111111,SL|3A,47.0
+51463,Miraj Belgaum Passenger,Miraj Belgaum Passenger,Pass,MRJ,BGM,1111111,SL|3A,39.1
+51464,Belgaum Miraj Passenger,Belgaum Miraj Passenger,Pass,BGM,MRJ,1111111,SL|3A,39.1
+51601,Bina Katni Passenger,Bina Katni Passenger,Pass,BINA,KTE,1111111,SL|3A,33.6
+51602,Katni Bina Passenger,Katni Bina Passenger,Pass,KTE,BINA,1111111,SL|3A,31.2
+51607,Bina Guna Passenger,Bina Guna Passenger,Pass,BINA,GUNA,1111111,SL|3A,38.3
+51608,Guna Bina Passenger,Guna Bina Passenger,Pass,GUNA,BINA,1111111,SL|3A,34.5
+51609,Bina Guna Passenger,Bina Guna Passenger,Pass,BINA,GUNA,1111111,SL|3A,39.3
+51610,Guna Bina Passenger,Guna Bina Passenger,Pass,GUNA,BINA,1111111,SL|3A,39.3
+51611,KOTA - BINA Passenger,KOTA - BINA Passenger,Pass,KOTA,BINA,1111111,SL|3A,32.8
+51612,BINA - KOTA Passenger,BINA - KOTA Passenger,Pass,BINA,KOTA,1111111,SL|3A,35.3
+51632,Bina Bhopal Passenger,Bina Bhopal Passenger,Pass,BINA,BPL,1111111,SL|3A,33.8
+51674,SATNA - ITARSI Passenger,SATNA - ITARSI Passenger,Pass,STA,ET,1111111,SL|3A,44.5
+51701,JABALPUR - REWA Passenger,JABALPUR - REWA Passenger,Pass,JBP,REWA,1111111,SL|3A,42.0
+51435,Pune Satara Passenger,Pune Satara Passenger,Pass,PUNE,STR,1111111,SL|3A,29.9
+51436,Satara Pune Passenger,Satara Pune Passenger,Pass,STR,PUNE,1111111,SL|3A,29.4
+51603,Sagar Katni Passenger,Sagar Katni Passenger,Pass,SGO,KTE,1111111,SL|3A,40.3
+51751,Rewa Bilaspur Fast Passenger,Rewa Bilaspur Fast Passenger,Pass,REWA,BSP,1111111,SL,35.2
+51752,Bilaspur Rewa Fast Passenger,Bilaspur Rewa Fast Passenger,Pass,BSP,REWA,1111111,SL,36.1
+51763,Satna Manikpur Passenger,Satna Manikpur Passenger,Pass,STA,MKP,1111111,SL|3A,37.0
+51764,Manikpur Satna Passenger,Manikpur Satna Passenger,Pass,MKP,STA,1111111,SL|3A,40.2
+51765,Satna Manikpur Passenger,Satna Manikpur Passenger,Pass,STA,MKP,1111111,SL|3A,33.0
+51766,Manikpur Satna Passenger,Manikpur Satna Passenger,Pass,MKP,STA,1111111,SL|3A,37.0
+51767,Katni Satna Passenger,Katni Satna Passenger,Pass,KTE,STA,1111111,SL|3A,54.0
+51768,Satna Katni Passenger,Satna Katni Passenger,Pass,STA,KTE,1111111,SL|3A,42.4
+51807,Banda Manikpur Passenger,Banda Manikpur Passenger,Pass,BNDA,MKP,1111111,SL|3A,39.6
+51808,Manikpur Banda Passenger,Manikpur Banda Passenger,Pass,MKP,BNDA,1111111,SL|3A,34.9
+51809,Kanpur Tundla Passenger,Kanpur Tundla Passenger,Pass,CNB,TDL,1111111,SL|3A,38.1
+51810,Tundla Kanpur Passenger,Tundla Kanpur Passenger,Pass,TDL,CNB,1111111,SL|3A,32.4
+51829,Nagpur Itarsi Passenger,Nagpur Itarsi Passenger,Pass,NGP,ET,1111111,SL|3A,32.8
+51830,Itarsi Nagpur Passenger,Itarsi Nagpur Passenger,Pass,ET,NGP,1111111,SL|3A,34.7
+51901,Agra Delhi Passenger,Agra Delhi Passenger,Pass,AGC,DLI,1111111,SL|3A,25.5
+51902,Delhi Agra Passenger,Delhi Agra Passenger,Pass,DLI,AGC,1111111,SL|3A,29.5
+51903,Delhi Rohtak Passenger,Delhi Rohtak Passenger,Pass,DLI,ROK,1111111,SL|3A,31.1
+51904,Rohtak Delhi Passenger,Rohtak Delhi Passenger,Pass,ROK,DLI,1111111,SL|3A,26.2
+51910,Saharanpur Delhi Passenger,Saharanpur Delhi Passenger,Pass,SRE,DLI,1111111,SL|3A,30.3
+51911,Delhi Shamli Saharanpur Passenger,Delhi Shamli Saharanpur Passenger,Pass,DLI,SRE,1111111,SL|3A,32.8
+51912,Saharanpur Delhi Passenger,Saharanpur Delhi Passenger,Pass,SRE,DLI,1111111,SL|3A,31.2
+51913,DELHI - SAHARANPUR Passenger,DELHI - SAHARANPUR Passenger,Pass,DLI,SRE,1111111,SL|3A,33.4
+51914,SAHARANPUR - DELHI Passenger,SAHARANPUR - DELHI Passenger,Pass,SRE,DLI,1111111,SL|3A,34.5
+51971,Mathura Alwar Passenger,Mathura Alwar Passenger,Pass,MTJ,AWR,1111111,SL|3A,41.8
+51972,Alwar Mathura Passenger,Alwar Mathura Passenger,Pass,AWR,MTJ,1111111,SL|3A,40.7
+51881,Gwalior Agra Fast Passenger,Gwalior Agra Fast Passenger,Pass,GWL,AGC,1111111,SL|3A,40.5
+51883,Bina Gwalior Passenger,Bina Gwalior Passenger,Pass,BINA,GWL,1111111,SL|3A,32.9
+51884,Gwalior Bina Passenger,Gwalior Bina Passenger,Pass,GWL,BINA,1111111,SL|3A,36.6
+14055,DIBRUGARH - OLD DELHI Brahmaputra Exp,DIBRUGARH - OLD DELHI Brahmaputra Exp,Mail,DBRG,DLI,1111111,2A|3A|SL,47.1
+15959,HOWRAH - DIBRUGARH Kamrup Exp,HOWRAH - DIBRUGARH Kamrup Exp,Exp,HWH,DBRG,1111111,2A|3A|SL,42.2
+54311,Bareilly Moradabad Passenger,Bareilly Moradabad Passenger,Pass,BE,MB,1111111,SL|3A,33.1
+52563,Agartala Silchar Passenger,Agartala Silchar Passenger,Pass,AGTL,SCL,1111111,CC,25.1
+52564,Silchar Agartala Passenger,Silchar Agartala Passenger,Pass,SCL,AGTL,1111111,CC,27.8
+52901,Mahesana Ahmedabad Passenger,Mahesana Ahmedabad Passenger,Pass,MSH,ADI,1111111,SL|3A,23.6
+52903,Mahesana Ahmedabad Passenger,Mahesana Ahmedabad Passenger,Pass,MSH,ADI,1111111,SL|3A,27.6
+52904,Ahmedabad Mahesana Passenger,Ahmedabad Mahesana Passenger,Pass,ADI,MSH,1111111,SL|3A,25.9
+52906,Ahmedabad Mahesana Passenger,Ahmedabad Mahesana Passenger,Pass,ADI,MSH,1111111,SL|3A,24.4
+52907,Mahesana Ahmedabad Passenger,Mahesana Ahmedabad Passenger,Pass,MSH,ADI,1111111,SL|3A,25.1
+52908,Ahmedabad Mahesana Passenger,Ahmedabad Mahesana Passenger,Pass,ADI,MSH,1111111,SL|3A,25.9
+52909,Mahesana Ahmedabad Passenger,Mahesana Ahmedabad Passenger,Pass,MSH,ADI,1111111,SL|3A,26.7
+52910,Ahmedabad Mahesana Fast Passenger,Ahmedabad Mahesana Fast Passenger,Pass,ADI,MSH,1111111,SL|3A,25.1
+52927,Udaipur Ahmedabad Fast Passenger,Udaipur Ahmedabad Fast Passenger,Pass,UDZ,ADI,1111111,SL,25.9
+52928,Mewar Fast Passenger,Mewar Fast Passenger,Pass,ADI,UDZ,1111111,SL|3A,28.2
+22464,Rajasthan Sampark Kranti Express,Rajasthan Sampark Kranti Express,SKr,BKN,DEE,1111111,2A|3A|SL,55.5
+52973,Ratlam Akola Passenger,Ratlam Akola Passenger,Pass,RTM,AK,1111111,SL,24.6
+52975,Ratlam Akola Passenger,Ratlam Akola Passenger,Pass,RTM,AK,1111111,SL,26.1
+52976,Akola Ratlam Fast Pass,Akola Ratlam Fast Pass,Pass,AK,RTM,1111111,SL,28.0
+14202,Rai Bareli Jaunpur Express,Rai Bareli Jaunpur Express,Exp,RBL,JNU,1111111,SL|3A,37.5
+18508,AMRITSAR - VISAKHAPATNAM Hirakud Exp,AMRITSAR - VISAKHAPATNAM Hirakud Exp,Exp,ASR,VSKP,1111111,2A|3A|SL,53.5
+25631,Bikaner Guwahati Express,Bikaner Guwahati Express,Exp,BKN,GHY,1111111,3A|SL,49.1
+52991,Ujjain Khandwa Passenger,Ujjain Khandwa Passenger,Pass,UJN,KNW,1111111,SL|3A,25.8
+52992,Khandwa Ujjain Passenger Express,Khandwa Ujjain Passenger Express,Pass,KNW,UJN,1111111,SL|3A,31.4
+53003,Howrah Malda Town Fast Passenger,Howrah Malda Town Fast Passenger,Pass,HWH,MLDT,1111111,SL,32.5
+53004,Malda Howrah Fast Passenger,Malda Howrah Fast Passenger,Pass,MLDT,HWH,1111111,SL|3A,30.1
+53045,Mayurakshi Fast Passenger,Mayurakshi Fast Passenger,Pass,HWH,RPH,1111111,SL|3A,49.4
+53046,Mayurakshi Fast Passenger,Mayurakshi Fast Passenger,Pass,RPH,HWH,1111111,SL|3A,47.3
+53047,Viswabharati Fast Passenger,Viswabharati Fast Passenger,Pass,HWH,RPH,1111111,CC,44.5
+53048,Viswabharati Fast Passenger,Viswabharati Fast Passenger,Pass,RPH,HWH,1111111,CC,43.8
+53050,Mokameh Howrah Passenger,Mokameh Howrah Passenger,Pass,MKA,HWH,1111111,SL|3A,30.7
+53065,Barddhaman Rampurhat Passenger,Barddhaman Rampurhat Passenger,Pass,BWN,RPH,1111111,SL|3A,43.4
+53066,Rampurhat Barddhaman Passenger,Rampurhat Barddhaman Passenger,Pass,RPH,BWN,1111111,SL|3A,43.4
+53067,Barddhaman Rampurhat Passenger,Barddhaman Rampurhat Passenger,Pass,BWN,RPH,1111111,SL|3A,42.0
+18047,HOWRAH - VASCO DA GAMA Amravati Exp,HOWRAH - VASCO DA GAMA Amravati Exp,Exp,HWH,VSG,1111111,2A|3A|SL,54.4
+53068,Rampurhat Barddhaman Passenger,Rampurhat Barddhaman Passenger,Pass,RPH,BWN,1111111,SL|3A,40.7
+53070,Rampurhat Barddhaman Passenger,Rampurhat Barddhaman Passenger,Pass,RPH,BWN,1111111,SL|3A,44.2
+53132,Muzaffarpur Sealdah Passenger,Muzaffarpur Sealdah Passenger,Pass,MFP,SDAH,1111111,SL|3A,28.9
+53135,Sealdah Rampurhat Passenger,Sealdah Rampurhat Passenger,Pass,SDAH,RPH,1111111,SL|3A,35.4
+53136,Rampurhat Sealdah Passenger,Rampurhat Sealdah Passenger,Pass,RPH,SDAH,1111111,SL|3A,32.8
+53203,Patna Buxar Passenger,Patna Buxar Passenger,Pass,PNBE,BXR,1111111,SL|3A,36.0
+53204,Buxar Patna Passenger,Buxar Patna Passenger,Pass,BXR,PNBE,1111111,SL|3A,24.6
+53205,Patna Buxar Passenger,Patna Buxar Passenger,Pass,PNBE,BXR,1111111,SL|3A,25.5
+53206,Buxar Patna Passenger,Buxar Patna Passenger,Pass,BXR,PNBE,1111111,SL|3A,23.8
+53227,Darbhanga-Patna Kamala Ganga Fast Passenger,Darbhanga-Patna Kamala Ganga Fast Passenger,Pass,DBG,PNBE,1111111,SL|3A,30.2
+53228,Kamla Ganga Fast Passenger,Kamla Ganga Fast Passenger,Pass,PNBE,DBG,1111111,SL|3A,26.3
+53321,ASANSOL DHANBAD PASS,ASANSOL DHANBAD PASS,Pass,ASN,DHN,1111111,SL|3A,39.3
+53322,Dhanbad-Asansol Passenger MEMU,Dhanbad-Asansol Passenger MEMU,Pass,DHN,ASN,1111111,SL|3A,41.6
+13071,Jamalpur Express,Jamalpur Express,Exp,HWH,JMP,1111111,1A|2A|3A|SL,48.7
+18235,Bilaspur Express Cum Passenger,Bilaspur Express Cum Passenger,Exp,BPL,BSP,1111111,SL|FC,32.5
+18409,Sri Jagannath Express,Sri Jagannath Express,Exp,HWH,PURI,1111111,2A|3A|SL,51.9
+18645,East Coast Express,East Coast Express,Exp,HWH,HYB,1111111,2A|3A|SL,51.8
+19306,Shipra Express,Shipra Express,Exp,HWH,INDB,1111111,2A|3A|SL,55.0
+22308,Bikaner-Howrah SF Express,Bikaner-Howrah SF Express,SF,BKN,HWH,1111111,3A|SL,56.6
+53049,Howrah Mokameh Passenger,Howrah Mokameh Passenger,Pass,HWH,MKA,1111111,SL,36.9
+53336,Ranchi Dhanbad Passenger,Ranchi Dhanbad Passenger,Pass,RNC,DHN,1111111,SL|3A,28.4
+53403,Rampurhat Gaya Passenger,Rampurhat Gaya Passenger,Pass,RPH,GAYA,1111111,SL|3A,25.1
+53417,Barddhaman MaldaTown Passenger,Barddhaman MaldaTown Passenger,Pass,BWN,MLDT,1111111,SL|3A,38.8
+53418,Malda Town Barddhaman Passenger,Malda Town Barddhaman Passenger,Pass,MLDT,BWN,1111111,SL|3A,34.9
+11055,MUMBAI LTT - GORAKHPUR Exp,MUMBAI LTT - GORAKHPUR Exp,Exp,LTT,GKP,1111111,2A|3A|SL,52.0
+11107,Gwalior-Varanasi Bundelkhand Express,Gwalior-Varanasi Bundelkhand Express,Exp,GWL,BSB,1111111,1A|2A|3A|SL,44.0
+15270,AHMEDABAD - MUZAFFARPUR Jan Sadharan Exp,AHMEDABAD - MUZAFFARPUR Jan Sadharan Exp,Exp,ADI,MFP,1111111,SL|3A,49.0
+16519,JOLARPETTAI - BANGALORE Exp,JOLARPETTAI - BANGALORE Exp,Exp,JTJ,SBC,1111111,SL|3A,40.5
+51882,Agra Gwalior Fast Passenger,Agra Gwalior Fast Passenger,Pass,AGC,GWL,1111111,SL|3A,44.2
+19916,Ahmedabad Mahesana InterCity,Ahmedabad Mahesana InterCity,Exp,ADI,MSH,1111111,SL|3A,33.1
+53616,GAYA JAMALPUR PASS,GAYA JAMALPUR PASS,Pass,GAYA,JMP,1111111,SL|3A,28.5
+53625,Kiul Gaya Passenger,Kiul Gaya Passenger,Pass,KIUL,GAYA,1111111,SL|3A,25.0
+53626,Gaya Kiul Passenger,Gaya Kiul Passenger,Pass,GAYA,KIUL,1111111,SL|3A,26.7
+53627,Kiul Gaya Passenger,Kiul Gaya Passenger,Pass,KIUL,GAYA,1111111,SL|3A,29.2
+53628,Gaya Kiul Passenger,Gaya Kiul Passenger,Pass,GAYA,KIUL,1111111,SL|3A,22.4
+53629,Kiul Gaya Passenger,Kiul Gaya Passenger,Pass,KIUL,GAYA,1111111,SL|3A,27.2
+53630,Gaya Kiul Passenger,Gaya Kiul Passenger,Pass,GAYA,KIUL,1111111,SL|3A,27.3
+53631,Kiul Gaya Passenger,Kiul Gaya Passenger,Pass,KIUL,GAYA,1111111,SL|3A,31.6
+53632,Gaya Kiul Passenger,Gaya Kiul Passenger,Pass,GAYA,KIUL,1111111,SL|3A,28.1
+53653,Patna Gaya Passenger,Patna Gaya Passenger,Pass,PNBE,GAYA,1111111,SL|3A,28.3
+53654,Gaya Patna Passenger MEMU,Gaya Patna Passenger MEMU,Pass,GAYA,PNBE,1111111,SL|3A,28.3
+53659,Patna-Sasaram Passenger,Patna-Sasaram Passenger,Pass,PNBE,SSM,1111111,SL|3A,30.2
+54051,Ludhiana Firozpur Passenger,Ludhiana Firozpur Passenger,Pass,LDH,FZR,1111111,SL|3A,42.5
+54052,Ludhiana Firozpur Passenger,Ludhiana Firozpur Passenger,Pass,FZR,LDH,1111111,SL|3A,43.8
+54077,Bareilly Delhi Passenger,Bareilly Delhi Passenger,Pass,BE,DLI,1111111,SL,27.6
+54078,Shajahanpur Passenger Slip Ex Bareilly,Shajahanpur Passenger Slip Ex Bareilly,Pass,DLI,BE,1111111,SL,29.6
+54055,Moradabad Delhi Passenger,Moradabad Delhi Passenger,Pass,MB,DLI,1111111,SL|3A,34.5
+54085,Delhi Rewari Pass,Delhi Rewari Pass,Pass,DLI,RE,1111111,SL|3A,31.7
+54086,Rewari Delhi Pass,Rewari Delhi Pass,Pass,RE,DLI,1111111,SL|3A,25.2
+54251,Lucknow Saharanpur Passenger,Lucknow Saharanpur Passenger,Pass,LKO,SRE,1111111,SL,27.9
+54153,Rae Bareli Kanpur Passenger,Rae Bareli Kanpur Passenger,Pass,RBL,CNB,1111111,SL|3A,28.6
+54154,Kanpur Rae Bareli Passenger,Kanpur Rae Bareli Passenger,Pass,CNB,RBL,1111111,SL|3A,27.2
+54155,Manikpur Kanpur Passenger,Manikpur Kanpur Passenger,Pass,MKP,CNB,1111111,SL|3A,40.6
+54156,Kanpur Manikpur Passenger,Kanpur Manikpur Passenger,Pass,CNB,MKP,1111111,SL|3A,40.5
+54211,Rae Bareli Kanpur Passenger,Rae Bareli Kanpur Passenger,Pass,RBL,CNB,1111111,SL|3A,23.4
+54212,Kanpur Rae Bareli Passenger,Kanpur Rae Bareli Passenger,Pass,CNB,RBL,1111111,SL|3A,42.8
+54252,Saharanpur Lucknow Passenger,Saharanpur Lucknow Passenger,Pass,SRE,LKO,1111111,SL|3A,26.3
+54255,VARANASI - LUCKNOW PASSENGER,VARANASI - LUCKNOW PASSENGER,Pass,BSB,LKO,1111111,SL|3A,17.2
+54256,LUCKNOW - VARANASI PASSENGER,LUCKNOW - VARANASI PASSENGER,Pass,LKO,BSB,1111111,SL|3A,31.7
+54262,Mughal Sarai Jaunpur Passenger,Mughal Sarai Jaunpur Passenger,Pass,JNU,BSB,1111111,SL|3A,28.5
+54263,Varanasi Sultanpur Passenger,Varanasi Sultanpur Passenger,Pass,BSB,SLN,1111111,SL|3A,38.8
+54264,Sultanpur Varanasi Passenger,Sultanpur Varanasi Passenger,Pass,SLN,BSB,1111111,SL|3A,42.3
+54265,Varanasi Sultanpur Passenger,Varanasi Sultanpur Passenger,Pass,BSB,SLN,1111111,SL|3A,38.0
+54266,Sultanpur Varanasi Passenger,Sultanpur Varanasi Passenger,Pass,SLN,BSB,1111111,SL|3A,33.2
+54273,Arrah Sasaram Passenger,Arrah Sasaram Passenger,Pass,ARA,SSM,1111111,SL|3A,28.0
+54274,Sasaram Arrah Passenger,Sasaram Arrah Passenger,Pass,SSM,ARA,1111111,SL|3A,28.0
+54293,Partapgarh Lucknow Passenger,Partapgarh Lucknow Passenger,Pass,PBH,LKO,1111111,SL|3A,28.4
+54294,Lucknow Partapgarh Passenger,Lucknow Partapgarh Passenger,Pass,LKO,PBH,1111111,SL|3A,27.3
+54303,Delhi Kalka Passenger,Delhi Kalka Passenger,Pass,DLI,KLK,1111111,SL|3A,37.0
+54304,Kalka Delhi Passenger,Kalka Delhi Passenger,Pass,KLK,DLI,1111111,SL|3A,27.1
+54310,Rewari Delhi Passenger,Rewari Delhi Passenger,Pass,RE,DLI,1111111,SL|3A,28.9
+54334,Lucknow Varanasi Passenger,Lucknow Varanasi Passenger,Pass,LKO,BSB,1111111,SL|3A,34.1
+54351,Aligarh Bareilly Passenger,Aligarh Bareilly Passenger,Pass,ALJN,BE,1111111,SL|3A,25.7
+54352,Bareilly Aligarh Passenger,Bareilly Aligarh Passenger,Pass,BE,ALJN,1111111,SL|3A,28.2
+12285,Secunderabad- Hazrat Nizamuddin Duronto Express,Secunderabad- Hazrat Nizamuddin Duronto Express,Drnt,SC,NZM,1111111,1A|2A|3A|SL,78.7
+12918,Gujarat Sampark Kranti Express,Gujarat Sampark Kranti Express,SKr,NZM,ADI,1111111,2A|3A|SL,65.8
+17002,Secunderabad Sainagar Shirdi Express,Secunderabad Sainagar Shirdi Express,Exp,SC,SNSI,1111111,2A|3A|SL,46.8
+22111,Bhusaval Nagpur (Triweekly) Express,Bhusaval Nagpur (Triweekly) Express,SF,BSL,NGP,1111111,CC,58.0
+54281,Sultanpur Lucknow Passenger,Sultanpur Lucknow Passenger,Pass,SLN,LKO,1111111,SL|3A,31.7
+54282,Lucknow Sultanpur Passenger,Lucknow Sultanpur Passenger,Pass,LKO,SLN,1111111,SL|3A,35.7
+54283,Sultanpur Lucknow Passenger,Sultanpur Lucknow Passenger,Pass,SLN,LKO,1111111,SL|3A,30.5
+54284,Lucknow Sultanpur Passenger,Lucknow Sultanpur Passenger,Pass,LKO,SLN,1111111,SL|3A,34.3
+54291,Varanasi Partapgarh Passenger,Varanasi Partapgarh Passenger,Pass,BSB,PBH,1111111,SL|3A,30.7
+54292,Partapgarh Varanasi Passenger,Partapgarh Varanasi Passenger,Pass,PBH,BSB,1111111,SL|3A,34.1
+54312,Moradabad Bareilly Passenger,Moradabad Bareilly Passenger,Pass,MB,BE,1111111,SL|3A,32.3
+54333,Varanasi Lucknow Passenger,Varanasi Lucknow Passenger,Pass,BSB,LKO,1111111,SL|3A,27.8
+54341,Sharanpur Dehradun Passenger,Sharanpur Dehradun Passenger,Pass,SRE,DDN,1111111,SL|3A,26.0
+54342,Dehradun Saharanpur Passenger,Dehradun Saharanpur Passenger,Pass,DDN,SRE,1111111,SL|3A,26.8
+54354,BAREILLY - ALIGARH PASSENGER,BAREILLY - ALIGARH PASSENGER,Pass,BE,ALJN,1111111,SL|3A,27.4
+54392,MORADABAD  -  ALIGARH PASSENGER,MORADABAD  -  ALIGARH PASSENGER,Pass,MB,ALJN,1111111,SL|3A,29.5
+54413,Delhi Rewari Passenger,Delhi Rewari Passenger,Pass,DLI,RE,1111111,SL|3A,27.3
+54414,Rewari Delhi Passenger,Rewari Delhi Passenger,Pass,RE,DLI,1111111,SL|3A,31.7
+54416,Rewari Delhi Sarai Rohilla Passenger,Rewari Delhi Sarai Rohilla Passenger,Pass,RE,DLI,1111111,SL|3A,31.7
+54417,Delhi Rewari Passenger,Delhi Rewari Passenger,Pass,DLI,RE,1111111,SL|3A,31.7
+54418,Rewari Delhi Passenger,Rewari Delhi Passenger,Pass,RE,DLI,1111111,SL|3A,31.7
+54419,Delhi Sarai Rohilla Rewari Passenger,Delhi Sarai Rohilla Rewari Passenger,Pass,DLI,RE,1111111,SL|3A,31.7
+54420,Rewari Delhi Passenger,Rewari Delhi Passenger,Pass,RE,DLI,1111111,SL|3A,31.7
+54421,Rewari Delhi Sarai Rohilla Passenger,Rewari Delhi Sarai Rohilla Passenger,Pass,DEE,RE,1111111,SL|3A,34.7
+54422,Rewari Delhi Sarai Rohilla Passenger,Rewari Delhi Sarai Rohilla Passenger,Pass,RE,DEE,1111111,SL|3A,31.2
+54474,Saharanpur Delhi Passenger,Saharanpur Delhi Passenger,Pass,SRE,DLI,1111111,SL|3A,39.9
+54475,Haridwar Passenger,Haridwar Passenger,Pass,DLI,HW,1111111,SL|3A,22.2
+54476,Haridwar Delhi Passenger,Haridwar Delhi Passenger,Pass,HW,DLI,1111111,SL|3A,22.4
+54506,Ambala Delhi Passenger,Ambala Delhi Passenger,Pass,UMB,DLI,1111111,SL|3A,28.2
+54531,Ambala Kalka Shuttle,Ambala Kalka Shuttle,Pass,UMB,KLK,1111111,SL|3A,37.6
+54542,AMBALA MEERUT PASS,AMBALA MEERUT PASS,Pass,UMB,MTC,1111111,SL|3A,28.4
+54551,Ambala Bhatinda Passenger,Ambala Bhatinda Passenger,Pass,UMB,BTI,1111111,SL|3A,34.3
+54572,Ludhiana Ferozpur Passenger,Ludhiana Ferozpur Passenger,Pass,FZR,LDH,1111111,SL|3A,37.2
+54473,Delhi Saharanpur Passenger,Delhi Saharanpur Passenger,Pass,DLI,SRE,1111111,SL|3A,33.4
+54505,Delhi Ambala Passenger,Delhi Ambala Passenger,Pass,DLI,UMB,1111111,SL|3A,26.6
+54521,Delhi Saharanpur Passenger,Delhi Saharanpur Passenger,Pass,DLI,SRE,1111111,SL|3A,30.3
+54522,Saharanpur Delhi Passenger,Saharanpur Delhi Passenger,Pass,SRE,DLI,1111111,SL|3A,37.4
+54532,Ambala Kalka Passenger,Ambala Kalka Passenger,Pass,KLK,UMB,1111111,SL|3A,37.6
+54539,Nizamuddin Ambala Passenger,Nizamuddin Ambala Passenger,Pass,NZM,UMB,1111111,SL|3A,25.9
+54540,Ambala Delhi Passenger,Ambala Delhi Passenger,Pass,UMB,NZM,1111111,SL|3A,25.7
+54541,MEERUT AMBALA PASS,MEERUT AMBALA PASS,Pass,MTC,UMB,1111111,SL|3A,31.5
+54556,Bhatinda Ambala Passenger,Bhatinda Ambala Passenger,Pass,BTI,UMB,1111111,SL|3A,37.5
+54561,Firozpur Bhatinda Passenger,Firozpur Bhatinda Passenger,Pass,BTI,FZR,1111111,SL|3A,40.6
+54562,Firozpur Bhatinda Passenger,Firozpur Bhatinda Passenger,Pass,FZR,BTI,1111111,SL|3A,37.7
+54563,Firozpur Bhatinda Passenger,Firozpur Bhatinda Passenger,Pass,BTI,FZR,1111111,SL|3A,40.6
+54564,Firozpur Bhatinda Passenger,Firozpur Bhatinda Passenger,Pass,FZR,BTI,1111111,SL|3A,37.7
+54601,Hisar Amritsar Passenger,Hisar Amritsar Passenger,Pass,HSR,ASR,1111111,SL,31.0
+54603,Hisar Ludhiana Passenger,Hisar Ludhiana Passenger,Pass,HSR,LDH,1111111,SL|3A,40.0
+54605,Hisar Ludhiana Passenger,Hisar Ludhiana Passenger,Pass,HSR,LDH,1111111,SL|3A,34.1
+54633,Hisar Ludhiana Passenger,Hisar Ludhiana Passenger,Pass,HSR,LDH,1111111,SL|3A,39.4
+54634,Ludhiana Hisar Passenger,Ludhiana Hisar Passenger,Pass,LDH,HSR,1111111,SL|3A,37.1
+54636,Ludhiana Hisar Passenger,Ludhiana Hisar Passenger,Pass,LDH,HSR,1111111,SL|3A,41.3
+54641,DELHI - FIROZPUR Passenger,DELHI - FIROZPUR Passenger,Pass,DLI,FZR,1111111,SL|3A,29.2
+54642,FIROZPUR - DELHI Passenger,FIROZPUR - DELHI Passenger,Pass,FZR,DLI,1111111,SL|3A,34.0
+54643,JALANDHAR CITY - FIROZPUR CANT PASSENGER,JALANDHAR CITY - FIROZPUR CANT PASSENGER,Pass,JUC,FZR,1111111,SL|3A,154.3
+54644,FIROZPUR CANT - JALANDHAR CITY PASSENGER,FIROZPUR CANT - JALANDHAR CITY PASSENGER,Pass,FZR,JUC,1111111,SL|3A,540.0
+54645,Ludhiana Firozpur Passenger,Ludhiana Firozpur Passenger,Pass,LDH,FZR,1111111,SL|3A,42.5
+53423,JAMALPUR KIUL PASS,JAMALPUR KIUL PASS,Pass,JMP,KIUL,1111111,SL|3A,36.0
+54635,Hisar Ludhiana Passenger,Hisar Ludhiana Passenger,Pass,HSR,LDH,1111111,SL|3A,35.0
+54646,Ludhiana Firozpur Passenger,Ludhiana Firozpur Passenger,Pass,FZR,LDH,1111111,SL|3A,35.4
+54781,Bhatinda Rewari Passenger,Bhatinda Rewari Passenger,Pass,BTI,RE,1111111,SL|3A,36.4
+54782,Rewari Bhatinda Passenger,Rewari Bhatinda Passenger,Pass,RE,BTI,1111111,SL|3A,37.9
+54794,Mathura Bayana Passenger,Mathura Bayana Passenger,Pass,MTJ,SWM,1111111,SL|3A,37.7
+54805,Ahmedabad Ajmer Passenger,Ahmedabad Ajmer Passenger,Pass,ADI,AII,1111111,SL,30.7
+54806,Ajmer Ahmedabad Passenger,Ajmer Ahmedabad Passenger,Pass,AII,ADI,1111111,SL,28.3
+54807,Ajmer Jaipur Passenger,Ajmer Jaipur Passenger,Pass,AII,JP,1111111,SL|3A,38.4
+54811,Bhopal Jodhpur Passenger,Bhopal Jodhpur Passenger,Pass,BPL,JU,1111111,SL,36.8
+54812,Jodhpur Bhopal Passenger,Jodhpur Bhopal Passenger,Pass,JU,BPL,1111111,SL,37.1
+55002,Ayodhya Gorakhpur Passenger,Ayodhya Gorakhpur Passenger,Pass,AY,GKP,1111111,SL|3A,28.8
+55012,Gorakhpur Siwan Passenger,Gorakhpur Siwan Passenger,Pass,GKP,SV,1111111,SL|3A,31.0
+55013,Chhapra Varanasi Passenger,Chhapra Varanasi Passenger,Pass,CPR,BSB,1111111,SL|3A,24.4
+55017,Chhapra-Mau Passenger,Chhapra-Mau Passenger,Pass,CPR,MAU,1111111,SL|3A,25.9
+55019,Chhapra Gorakhpur Passenger,Chhapra Gorakhpur Passenger,Pass,CPR,GKP,1111111,SL|3A,29.6
+56605,Coimbatore Thrissur Passenger,Coimbatore Thrissur Passenger,Pass,CBE,TCR,1111111,SL|3A,32.8
+53430,JAMALPUR RAMPURHAT PASS,JAMALPUR RAMPURHAT PASS,Pass,JMP,BGP,1111111,SL|3A,36.6
+54801,JODHPUR - AJMER Fast Passenger,JODHPUR - AJMER Fast Passenger,Pass,JU,AII,1111111,3A|SL,41.2
+54802,AJMER - JODHPUR Fast Passenger,AJMER - JODHPUR Fast Passenger,Pass,AII,JU,1111111,3A|SL,48.8
+54803,JODHPUR - AHMEDABAD Passenger,JODHPUR - AHMEDABAD Passenger,Pass,JU,ADI,1111111,SL|3A,35.4
+54804,AHMEDABAD - JODHPUR Passenger,AHMEDABAD - JODHPUR Passenger,Pass,ADI,JU,1111111,SL|3A,31.7
+54819,JAISALMER - JODHPUR PASSENGER,JAISALMER - JODHPUR PASSENGER,Pass,JSM,JU,1111111,SL|3A,44.4
+54820,JODHPUR - JAISALMER PASSENGER,JODHPUR - JAISALMER PASSENGER,Pass,JU,JSM,1111111,SL|3A,42.9
+54823,Jodhpur Hissar passenger,Jodhpur Hissar passenger,Pass,JU,HSR,1111111,SL|3A,45.9
+54824,Hissar Jodhpur passenger,Hissar Jodhpur passenger,Pass,HSR,JU,1111111,SL|3A,41.5
+55018,Mau- Chhapra Passenger,Mau- Chhapra Passenger,Pass,MAU,CPR,1111111,SL|3A,29.2
+55020,Gorakhpur Chhapra Passenger,Gorakhpur Chhapra Passenger,Pass,GKP,CPR,1111111,SL|3A,27.3
+55024,Raxaul Muzaffarpur Passenger,Raxaul Muzaffarpur Passenger,Pass,RXL,MFP,1111111,SL|3A,28.4
+55030,Lucknow Gonda Passenger,Lucknow Gonda Passenger,Pass,GKP,MFP,1111111,SL|3A,29.8
+55115,Chhapra sv Passenger,Chhapra sv Passenger,Pass,CPR,SV,1111111,SL|3A,45.8
+55116,Siwan Chhapra Passenger,Siwan Chhapra Passenger,Pass,SV,CPR,1111111,SL|3A,38.5
+14313,MUMBAI LTT - BAREILLY Weekly Exp,MUMBAI LTT - BAREILLY Weekly Exp,Exp,LTT,BE,1111111,2A|3A|SL,50.9
+53422,KIUL JAMALPUR PASS,KIUL JAMALPUR PASS,Pass,KIUL,JMP,1111111,SL|3A,46.3
+53424,KIUL JAMALPUR PASS,KIUL JAMALPUR PASS,Pass,KIUL,JMP,1111111,SL|3A,36.0
+53425,Jamalpur Kiul Passenger,Jamalpur Kiul Passenger,Pass,JMP,KIUL,1111111,SL|3A,31.8
+53427,Jamalpur Kiul Passenger,Jamalpur Kiul Passenger,Pass,JMP,KIUL,1111111,SL|3A,30.7
+53615,Jamalpur Gaya Passenger,Jamalpur Gaya Passenger,Pass,JMP,GAYA,1111111,SL|3A,29.8
+55119,Gorakhpur Varanasi Passenger,Gorakhpur Varanasi Passenger,Pass,GKP,BSB,1111111,SL|3A,25.2
+55120,Varanasi Gorakhpur Passenger,Varanasi Gorakhpur Passenger,Pass,BSB,GKP,1111111,SL|3A,29.8
+55131,Chhapra Varanasi Passenger,Chhapra Varanasi Passenger,Pass,CPR,BSB,1111111,SL|3A,23.9
+55207,Muzaffarpur Gorakhpur Passenger,Muzaffarpur Gorakhpur Passenger,Pass,MFP,GKP,1111111,SL|3A,32.9
+55211,Muzaffarpur Raxaul Passenger,Muzaffarpur Raxaul Passenger,Pass,MFP,RXL,1111111,SL|3A,25.6
+55212,Raxaul Muzaffarpur Passenger,Raxaul Muzaffarpur Passenger,Pass,RXL,MFP,1111111,SL|3A,26.0
+55238,Samastipur-Barauni Passenger,Samastipur-Barauni Passenger,Pass,SPJ,BJU,1111111,SL|3A,31.6
+55239,Samastipur Muzaffarpur Passenger,Samastipur Muzaffarpur Passenger,Pass,SPJ,MFP,1111111,SL|3A,34.7
+55240,Muzaffarpur-Samastipur Passenger,Muzaffarpur-Samastipur Passenger,Pass,MFP,SPJ,1111111,SL|3A,31.2
+55301,Moradabad Kathgodam Passenger,Moradabad Kathgodam Passenger,Pass,MB,KGM,1111111,SL|3A,30.9
+55501,Samastipur-Darbhanga Passenger,Samastipur-Darbhanga Passenger,Pass,SPJ,DBG,1111111,SL|3A,24.0
+55502,Darbhanga-Samastipur Passenger,Darbhanga-Samastipur Passenger,Pass,DBG,SPJ,1111111,SL|3A,24.0
+55503,Samastipur-Darbhanga Passenger,Samastipur-Darbhanga Passenger,Pass,SPJ,DBG,1111111,SL|3A,24.0
+55504,Darbhanga-Samastipur Passenger,Darbhanga-Samastipur Passenger,Pass,DBG,SPJ,1111111,SL|3A,25.4
+55513,Samastipur Jaynagar Passenger,Samastipur Jaynagar Passenger,Pass,SPJ,JYG,1111111,SL|3A,22.9
+55514,Jaynagar Samastipur Passenger,Jaynagar Samastipur Passenger,Pass,JYG,SPJ,1111111,SL|3A,22.9
+55515,Samastipur-Jaynagar Passenger,Samastipur-Jaynagar Passenger,Pass,SPJ,JYG,1111111,SL|3A,20.8
+55516,Jaynagar-Samastipur Passenger,Jaynagar-Samastipur Passenger,Pass,JYG,SPJ,1111111,SL|3A,25.6
+55517,Darbhanga Jaynagar Passenger,Darbhanga Jaynagar Passenger,Pass,DBG,JYG,1111111,SL|3A,31.6
+55518,Jaynagar-Darbhanga Passenger,Jaynagar-Darbhanga Passenger,Pass,JYG,DBG,1111111,SL|3A,27.4
+55519,Darbhanga-Jaynagar Passenger,Darbhanga-Jaynagar Passenger,Pass,DBG,JYG,1111111,SL|3A,28.3
+55520,Jaynagar Darbhanga Passenger,Jaynagar Darbhanga Passenger,Pass,JYG,DBG,1111111,SL|3A,27.4
+55528,Samastipur-Barauni Passenger,Samastipur-Barauni Passenger,Pass,SPJ,BJU,1111111,SL|3A,31.6
+55529,Samastipur-Raxaul Passenger,Samastipur-Raxaul Passenger,Pass,SPJ,RXL,1111111,SL|3A,29.1
+55530,Raxaul-Samastipur Passenger,Raxaul-Samastipur Passenger,Pass,RXL,SPJ,1111111,SL|3A,26.6
+55531,Katihar-Barauni Passenger,Katihar-Barauni Passenger,Pass,KIR,BJU,1111111,SL|3A,36.6
+55535,Katihar Darbhanga Passenger,Katihar Darbhanga Passenger,Pass,KIR,DBG,1111111,SL|3A,23.8
+55536,Darbhanga Katihar Passenger,Darbhanga Katihar Passenger,Pass,DBG,KIR,1111111,SL|3A,28.1
+55537,Katihar-Samastipur Passenger,Katihar-Samastipur Passenger,Pass,KIR,SPJ,1111111,SL|3A,29.1
+55538,Samastipur-Katihar Passenger,Samastipur-Katihar Passenger,Pass,SPJ,KIR,1111111,SL|3A,32.5
+55559,Khagaria Samastipur Passenger,Khagaria Samastipur Passenger,Pass,KGG,SPJ,1111111,SL|3A,29.1
+55560,Samastipur Khagaria Passenger,Samastipur Khagaria Passenger,Pass,SPJ,KGG,1111111,SL|3A,30.9
+55565,Saharsa Samastipur Passenger,Saharsa Samastipur Passenger,Pass,SHC,SPJ,1111111,SL|3A,30.2
+55566,Samastipur Saharsa Passenger,Samastipur Saharsa Passenger,Pass,SPJ,SHC,1111111,SL|3A,28.6
+55567,Saharsa Samastipur Passenger,Saharsa Samastipur Passenger,Pass,SHC,SPJ,1111111,SL|3A,29.7
+55568,Samastipur Saharsa Passenger,Samastipur Saharsa Passenger,Pass,SPJ,SHC,1111111,SL|3A,29.1
+55618,Guwahati New Bongaigaon Passenger,Guwahati New Bongaigaon Passenger,Pass,GHY,NBQ,1111111,SL|3A,40.1
+55711,Malda Town New Jalpaiguri Passenger,Malda Town New Jalpaiguri Passenger,Pass,MLDT,NJP,1111111,SL|3A,29.9
+55712,New Jalpaiguri Malda Town Passenger,New Jalpaiguri Malda Town Passenger,Pass,NJP,MLDT,1111111,SL|3A,26.5
+55725,New Jalpaiguri Alipurduar Passenger,New Jalpaiguri Alipurduar Passenger,Pass,NJP,APDJ,1111111,SL|3A,34.4
+55726,Alipur Duar New Jalpaiguri Passenger,Alipur Duar New Jalpaiguri Passenger,Pass,APDJ,NJP,1111111,SL|3A,38.3
+55811,Guwahati Lumding Passenger,Guwahati Lumding Passenger,Pass,GHY,LMG,1111111,SL|3A,31.8
+53429,Bhagalpur Jamalpur Passenger,Bhagalpur Jamalpur Passenger,Pass,BGP,JMP,1111111,SL|3A,42.4
+55754,GUWAHATI - ALIPUR DUAR SIFUNG Pass,GUWAHATI - ALIPUR DUAR SIFUNG Pass,Pass,GHY,APDJ,1111111,SL|3A,38.0
+55791,Alipur Dwar Bamanhat Passenger,Alipur Dwar Bamanhat Passenger,Pass,APDJ,NCB,1111111,SL|3A,28.1
+55792,Bxt Alipur Duar Passenger,Bxt Alipur Duar Passenger,Pass,NCB,APDJ,1111111,SL|3A,24.0
+55793,New Jalpaiguri Bamanhat Passenger,New Jalpaiguri Bamanhat Passenger,Pass,NJP,NCB,1111111,SL|3A,31.4
+55802,Manas Rhino Passenger,Manas Rhino Passenger,Pass,GHY,NBQ,1111111,SL|3A,36.2
+55805,New Bongaigaon Guwahati Passenger,New Bongaigaon Guwahati Passenger,Pass,NBQ,GHY,1111111,SL|3A,41.7
+55806,Guwahati New Bongaigaon Passenger,Guwahati New Bongaigaon Passenger,Pass,GHY,NBQ,1111111,SL|3A,41.7
+55809,New Bongaigaon Guwahati Passenger,New Bongaigaon Guwahati Passenger,Pass,NBQ,GHY,1111111,SL|3A,33.1
+55812,Lumding Guwahati Passenger,Lumding Guwahati Passenger,Pass,LMG,GHY,1111111,SL|3A,28.6
+56001,Chennai Arakkonam Passenger,Chennai Arakkonam Passenger,Pass,MAS,AJJ,1111111,SL|3A,40.8
+56002,Arakkonam Chennai Passenger,Arakkonam Chennai Passenger,Pass,AJJ,MAS,1111111,SL|3A,40.8
+56007,Arakkonam Katpadi Passenger,Arakkonam Katpadi Passenger,Pass,AJJ,KPD,1111111,SL|3A,38.5
+56008,Katpadi Arakkonam Passenger,Katpadi Arakkonam Passenger,Pass,KPD,AJJ,1111111,SL|3A,34.9
+56045,Nagercoil Cape Passenger,Nagercoil Cape Passenger,Pass,NCJ,CAPE,1111111,SL|3A,45.0
+56046,Kanyakumari Nagercoil Passenger,Kanyakumari Nagercoil Passenger,Pass,CAPE,NCJ,1111111,SL|3A,36.0
+56223,Bangalore Arisikere Passenger,Bangalore Arisikere Passenger,Pass,SBC,ASK,1111111,SL|3A,37.8
+56224,Arisikere Bangalore Passenger,Arisikere Bangalore Passenger,Pass,ASK,SBC,1111111,SL|3A,40.1
+56229,Mysore Bangalore Passenger,Mysore Bangalore Passenger,Pass,MYS,SBC,1111111,SL|3A,35.7
+56230,Bangalore Mysore Passenger,Bangalore Mysore Passenger,Pass,SBC,MYS,1111111,SL|3A,37.4
+56231,Mysore Bangalore (PUSH-PULL) Passenger,Mysore Bangalore (PUSH-PULL) Passenger,Pass,MYS,SBC,1111111,SL|3A,41.1
+56232,Bangalore Mysore (PUSH-PULL) Passenger(Shuttle),Bangalore Mysore (PUSH-PULL) Passenger(Shuttle),Pass,SBC,MYS,1111111,SL|3A,33.6
+56233,Bangalore Mysore Passenger,Bangalore Mysore Passenger,Pass,SBC,MYS,1111111,SL|3A,37.6
+56234,Mysore Bangalore Passenger,Mysore Bangalore Passenger,Pass,MYS,SBC,1111111,SL|3A,38.5
+56237,Mysore Bangalore (PUSH-PULL) Passenger,Mysore Bangalore (PUSH-PULL) Passenger,Pass,MYS,SBC,1111111,SL|3A,38.2
+56238,Bangalore Mysore (PUSH-PULL) Passenger,Bangalore Mysore (PUSH-PULL) Passenger,Pass,SBC,MYS,1111111,SL|3A,37.4
+56241,Salem Yesvantpur passenger,Salem Yesvantpur passenger,Pass,SA,YPR,1111111,SL|3A,41.5
+56242,Yesvantpur Salem passenger,Yesvantpur Salem passenger,Pass,YPR,SA,1111111,SL|3A,42.2
+56262,BANGALORE - ARAKKONAM Passenger,BANGALORE - ARAKKONAM Passenger,Pass,SBC,AJJ,1111111,SL|3A,25.2
+56263,Night Queen Passenger,Night Queen Passenger,Pass,MYS,SBC,1111111,SL,34.0
+56264,Night Queen Passenger,Night Queen Passenger,Pass,SBC,MYS,1111111,SL,34.0
+56265,Arsikere Mysore Passenger,Arsikere Mysore Passenger,Pass,ASK,MYS,1111111,SL|3A,39.3
+56266,Mysore Arsikere Passenger,Mysore Arsikere Passenger,Pass,MYS,ASK,1111111,SL|3A,40.9
+56268,Mysore Arsikere Passenger,Mysore Arsikere Passenger,Pass,MYS,ASK,1111111,SL|3A,39.3
+56273,Arsikere Hubli Passenger,Arsikere Hubli Passenger,Pass,ASK,UBL,1111111,SL|3A,41.9
+56274,Hubli Arsikere Passenger,Hubli Arsikere Passenger,Pass,UBL,ASK,1111111,SL|3A,41.5
+56300,Kollam Alappuzha Passenger,Kollam Alappuzha Passenger,Pass,QLN,ALLP,1111111,SL|3A,39.2
+56301,Alappuzha Kollam Passenger,Alappuzha Kollam Passenger,Pass,ALLP,QLN,1111111,SL|3A,39.2
+56302,Alappuzha Ernakulam Passenger,Alappuzha Ernakulam Passenger,Pass,ALLP,ERS,1111111,SL|3A,34.2
+56303,Ernakulam Alappuzha Passenger,Ernakulam Alappuzha Passenger,Pass,ERS,ALLP,1111111,SL|3A,34.2
+56307,Kollam Tiruvananthapuram Passenger,Kollam Tiruvananthapuram Passenger,Pass,QLN,TVC,1111111,SL|3A,32.0
+56308,Tiruvananthapuram Kollam Passenger,Tiruvananthapuram Kollam Passenger,Pass,TVC,QLN,1111111,SL|3A,33.4
+56309,Kollam Tiruvananthapuram Passenger,Kollam Tiruvananthapuram Passenger,Pass,QLN,TVC,1111111,SL|3A,30.7
+56310,Nagercoil Tiruvananthapuram Passenger,Nagercoil Tiruvananthapuram Passenger,Pass,NCJ,TVC,1111111,SL|3A,34.1
+56311,Tiruvananthapuram Nagercoil Passenger,Tiruvananthapuram Nagercoil Passenger,Pass,TVC,NCJ,1111111,SL|3A,34.1
+56312,Tirunelveli Nagercoil Passenger,Tirunelveli Nagercoil Passenger,Pass,TEN,NCJ,1111111,SL|3A,40.4
+56313,Tiruvananthapuram Nagercoil Passenger,Tiruvananthapuram Nagercoil Passenger,Pass,TVC,NCJ,1111111,SL|3A,34.1
+56315,Tiruvananthapuram Nagercoil Passenger,Tiruvananthapuram Nagercoil Passenger,Pass,TVC,NCJ,1111111,SL|3A,34.1
+56316,Nagercoil Tiruvananthapuram Passenger,Nagercoil Tiruvananthapuram Passenger,Pass,NCJ,TVC,1111111,SL|3A,37.0
+56319,Nagercoil Coimbatore Passenger,Nagercoil Coimbatore Passenger,Pass,NCJ,CBE,1111111,SL|3A,40.2
+56321,Kanyakumari Tirunelveli Passenger,Kanyakumari Tirunelveli Passenger,Pass,CAPE,TEN,1111111,SL|3A,35.6
+56323,Coimbatore Mangalore Fast Passenger,Coimbatore Mangalore Fast Passenger,Pass,CBE,MAQ,1111111,SL|3A,33.1
+56324,Coimbatore Fast Passenger,Coimbatore Fast Passenger,Pass,MAQ,CBE,1111111,SL|3A,34.5
+56325,Nagercoil Cape Passenger,Nagercoil Cape Passenger,Pass,NCJ,CAPE,1111111,SL|3A,45.0
+56503,Yesvantapur-Vijayawada Passenger,Yesvantapur-Vijayawada Passenger,Pass,YPR,BZA,1111111,SL,34.1
+56504,Vijayawada Yesvantapur Passenger,Vijayawada Yesvantapur Passenger,Pass,BZA,YPR,1111111,SL,36.3
+56515,BANGALORE CITY - HUBLI Pass,BANGALORE CITY - HUBLI Pass,Pass,SBC,UBL,1111111,SL|3A,37.7
+56516,HUBLI - BANGALORE CY Passenger,HUBLI - BANGALORE CY Passenger,Pass,UBL,SBC,1111111,SL|3A,36.9
+55525,Barauni-Samastipur Passenger,Barauni-Samastipur Passenger,Pass,BJU,SPJ,1111111,SL|3A,31.6
+56377,Allepey Kayankulam Passenger,Allepey Kayankulam Passenger,Pass,ALLP,KYJ,1111111,SL|3A,37.7
+56379,Ernakulam Alappuzha Passenger,Ernakulam Alappuzha Passenger,Pass,ERS,ALLP,1111111,SL|3A,28.5
+56380,Kayankulam Ernakulam Passenger,Kayankulam Ernakulam Passenger,Pass,KYJ,ERS,1111111,SL|3A,32.8
+56381,Ernakulam Kayankulam Passenger,Ernakulam Kayankulam Passenger,Pass,ERS,KYJ,1111111,SL|3A,43.3
+56382,Kayankulam Ernakulam Passenger,Kayankulam Ernakulam Passenger,Pass,KYJ,ERS,1111111,SL|3A,41.8
+56383,Ernakulam Kayankulam Passenger,Ernakulam Kayankulam Passenger,Pass,ERS,KYJ,1111111,SL|3A,31.1
+56384,Alappuzha Ernakulam Passenger,Alappuzha Ernakulam Passenger,Pass,ALLP,ERS,1111111,SL|3A,32.6
+56391,Ernakulam Kollam Passenger,Ernakulam Kollam Passenger,Pass,ERS,QLN,1111111,SL|3A,34.7
+56392,Kollam Ernakulam Passenger,Kollam Ernakulam Passenger,Pass,QLN,ERS,1111111,SL|3A,36.0
+56501,Vijayawada Hubli Passenger,Vijayawada Hubli Passenger,Pass,BZA,UBL,1111111,SL,32.5
+56502,Hubli Vijayawada Passenger,Hubli Vijayawada Passenger,Pass,UBL,BZA,1111111,SL,36.5
+56513,Salem Bangalore passenger,Salem Bangalore passenger,Pass,SA,SBC,1111111,SL|3A,39.6
+56514,Bangalore Salem Passenger,Bangalore Salem Passenger,Pass,SBC,SA,1111111,SL|3A,39.0
+56527,Kanyakumari Nagercoil Passenger,Kanyakumari Nagercoil Passenger,Pass,CAPE,NCJ,1111111,SL|3A,45.0
+56528,Nagercoil Kanyakumari Passenger,Nagercoil Kanyakumari Passenger,Pass,NCJ,CAPE,1111111,SL|3A,36.0
+56601,Shoranur Kozhikode Passenger,Shoranur Kozhikode Passenger,Pass,SRR,CLT,1111111,SL|3A,38.2
+56651,Coimbatore Kannur Fast Passenger,Coimbatore Kannur Fast Passenger,Pass,CBE,CAN,1111111,SL|3A,37.8
+56700,Madurai-Kollam Passenger,Madurai-Kollam Passenger,Pass,MDU,QLN,1111111,SL|FC,35.7
+56701,Madurai Passenger,Madurai Passenger,Pass,QLN,MDU,1111111,SL|FC,31.8
+56602,Kannur Shoranur Passenger,Kannur Shoranur Passenger,Pass,CAN,SRR,1111111,SL|3A,30.4
+56603,Thrissur Kannur Passenger,Thrissur Kannur Passenger,Pass,TCR,CAN,1111111,SL|3A,32.4
+56604,Shoranur Coimbatore Passenger,Shoranur Coimbatore Passenger,Pass,SRR,CBE,1111111,SL|3A,36.7
+56606,Ernakulam Shoranur Passenger,Ernakulam Shoranur Passenger,Pass,ERS,SRR,1111111,SL|3A,31.3
+56607,Shoranur Ernakulam Passenger,Shoranur Ernakulam Passenger,Pass,SRR,ERS,1111111,SL|3A,33.8
+56608,Ernakulam Shoranur Passenger,Ernakulam Shoranur Passenger,Pass,ERS,SRR,1111111,SL|3A,28.5
+56609,Shoranur Ernakulam Passenger,Shoranur Ernakulam Passenger,Pass,SRR,ERS,1111111,SL|3A,35.7
+56650,Kannur Coimbatore Fast Passenger,Kannur Coimbatore Fast Passenger,Pass,CAN,CBE,1111111,SL|3A,36.0
+56652,Kannur Kozhikkode Passenger,Kannur Kozhikkode Passenger,Pass,CAN,CLT,1111111,SL|3A,36.8
+56653,Kozhikode Kannur Passenger,Kozhikode Kannur Passenger,Pass,CLT,CAN,1111111,SL|3A,36.8
+56654,Kozhikode Passenger,Kozhikode Passenger,Pass,MAQ,CLT,1111111,SL|3A,39.0
+56655,Kannur Mangalore Passenger,Kannur Mangalore Passenger,Pass,CAN,MAQ,1111111,SL|3A,38.6
+56656,Kannur Passenger,Kannur Passenger,Pass,MAQ,CAN,1111111,SL|3A,33.0
+56657,Calicut Kannur Passenger,Calicut Kannur Passenger,Pass,CLT,CAN,1111111,SL|3A,38.1
+56703,TIRUCHCHIRAPALI  - DINDIGUL PASSENGER,TIRUCHCHIRAPALI  - DINDIGUL PASSENGER,Pass,TPJ,DG,1111111,SL|3A,70.3
+56707,Dindigul Madurai Passenger,Dindigul Madurai Passenger,Pass,DG,MDU,1111111,SL|3A,49.6
+56708,Madurai Dindigul Passenger,Madurai Dindigul Passenger,Pass,MDU,DG,1111111,SL|3A,41.3
+56709,Dindigul Madurai Passenger,Dindigul Madurai Passenger,Pass,DG,MDU,1111111,SL|3A,39.2
+56710,Madurai Dindigul Passenger,Madurai Dindigul Passenger,Pass,MDU,DG,1111111,SL|3A,41.3
+56808,Tiruchchirapalli Villupuram Passenger,Tiruchchirapalli Villupuram Passenger,Pass,TPJ,VRI,1111111,SL|3A,32.8
+56826,Tirnunelveli Erode Passenger,Tirnunelveli Erode Passenger,Pass,TEN,ED,1111111,SL|3A,40.5
+56829,Tiruchchirapalli Rameswaram Passenger,Tiruchchirapalli Rameswaram Passenger,Pass,TPJ,RMM,1111111,SL|3A,40.9
+14523,Harihar Express,Harihar Express,Exp,MFP,UMB,1111111,3A|SL,49.0
+53426,KIUL JAMALPUR PASS,KIUL JAMALPUR PASS,Pass,KIUL,JMP,1111111,SL|3A,46.3
+53428,KIUL JAMALPUR PASS,KIUL JAMALPUR PASS,Pass,KIUL,JMP,1111111,SL|3A,43.2
+56704,DINDIGUL - TIRUCHCHIRAPALI PASSENGER,DINDIGUL - TIRUCHCHIRAPALI PASSENGER,Pass,DG,TPJ,1111111,SL|3A,75.6
+56705,VILLUPURAM  - MADURAI PASSENGER,VILLUPURAM  - MADURAI PASSENGER,Pass,VM,MDU,1111111,SL|3A,34.3
+56706,MADURAI - VILLUPURAM PASSENGER,MADURAI - VILLUPURAM PASSENGER,Pass,MDU,VM,1111111,SL|3A,29.3
+56721,Madurai Rameswaram Passenger,Madurai Rameswaram Passenger,Pass,MDU,RMM,1111111,SL|3A,44.9
+56722,Rameswaram Madurai Passenger,Rameswaram Madurai Passenger,Pass,RMM,MDU,1111111,SL|3A,40.2
+56724,Rameswaram Madurai Passenger,Rameswaram Madurai Passenger,Pass,RMM,MDU,1111111,SL|3A,41.1
+56725,Madurai Rameswaram Passenger,Madurai Rameswaram Passenger,Pass,MDU,RMM,1111111,SL|3A,37.2
+56726,Rameswaram Madurai Passenger,Rameswaram Madurai Passenger,Pass,RMM,MDU,1111111,SL|3A,42.9
+56807,Vriddhachalam Tiruchchirapalli Passenger,Vriddhachalam Tiruchchirapalli Passenger,Pass,VRI,TPJ,1111111,SL|3A,35.1
+56830,Rameswaram Trichy Passenger,Rameswaram Trichy Passenger,Pass,RMM,TPJ,1111111,SL|3A,38.9
+56835,Vriddhachalam Salem Passenger,Vriddhachalam Salem Passenger,Pass,VRI,SA,1111111,SL|3A,43.5
+56836,Salem Vriddhachalam Passenger,Salem Vriddhachalam Passenger,Pass,SA,VRI,1111111,SL|3A,40.5
+56837,Vriddhachalam Salem Passenger,Vriddhachalam Salem Passenger,Pass,VRI,SA,1111111,SL|3A,38.7
+56838,Salem Vriddhachalam Passenger,Salem Vriddhachalam Passenger,Pass,SA,VRI,1111111,SL|3A,44.6
+56839,Jolarpettai Erode Passenger,Jolarpettai Erode Passenger,Pass,JTJ,ED,1111111,SL|3A,42.8
+56840,Erode Jolarpettai Passenger,Erode Jolarpettai Passenger,Pass,ED,JTJ,1111111,SL|3A,35.8
+56845,Jolarpettai Erode Passenger,Jolarpettai Erode Passenger,Pass,JTJ,ED,1111111,SL|3A,42.0
+56846,Erode Jolarpettai Passenger,Erode Jolarpettai Passenger,Pass,ED,JTJ,1111111,SL|3A,37.0
+56859,Tambaram Villupuram Passenger,Tambaram Villupuram Passenger,Pass,TBM,VM,1111111,SL|3A,44.3
+56904,Dharwar Solapur Passenger,Dharwar Solapur Passenger,Pass,DWR,SUR,1111111,SL,38.4
+56905,Solapur-Hubli Passenger,Solapur-Hubli Passenger,Pass,SUR,UBL,1111111,SL|3A,38.8
+56906,Hubli - Solapur Passenger,Hubli - Solapur Passenger,Pass,UBL,SUR,1111111,SL|3A,37.8
+55029,Muzaffarpur Gorakhpur Passenger,Muzaffarpur Gorakhpur Passenger,Pass,MFP,GKP,1111111,SL|3A,29.1
+56841,Tiruchchirapalli Erode Passenger,Tiruchchirapalli Erode Passenger,Pass,TPJ,ED,1111111,SL|3A,33.2
+56843,Tiruchchirapalli Erode Passenger,Tiruchchirapalli Erode Passenger,Pass,TPJ,ED,1111111,SL|3A,35.2
+56902,Dharwar Hubil Passenger,Dharwar Hubil Passenger,Pass,DWR,UBL,1111111,SL|3A,25.2
+56907,Hubli Dharwar Passenger,Hubli Dharwar Passenger,Pass,UBL,DWR,1111111,SL|3A,28.0
+56909,Bangalore Hospet Passenger,Bangalore Hospet Passenger,Pass,SBC,UBL,1111111,SL,37.5
+56912,Hubli Bangalore Passenger,Hubli Bangalore Passenger,Pass,UBL,SBC,1111111,SL,39.4
+56913,Bangalore Hubli Fast Passenger,Bangalore Hubli Fast Passenger,Pass,SBC,UBL,1111111,SL|3A,41.9
+56914,Hubli Bangalore passenger,Hubli Bangalore passenger,Pass,UBL,SBC,1111111,SL|3A,41.3
+57201,Vijayawada Rajahmundry Passenger,Vijayawada Rajahmundry Passenger,Pass,BZA,RJY,1111111,SL|3A,33.1
+57235,Rajamundry Visakhapatnam Passenger,Rajamundry Visakhapatnam Passenger,Pass,RJY,VSKP,1111111,SL|3A,42.6
+53131,Sealdah Muzaffarpur Fast Passenger,Sealdah Muzaffarpur Fast Passenger,Pass,SDAH,MFP,1111111,SL|3A,31.1
+57121,Kazipet Balharshah Passenger,Kazipet Balharshah Passenger,Pass,KZJ,BPQ,1111111,SL|3A,42.7
+57135,Nagpur Kazipet Passenger,Nagpur Kazipet Passenger,Pass,NGP,KZJ,1111111,SL|3A,32.0
+57136,Kazipet Nagpur Passenger,Kazipet Nagpur Passenger,Pass,KZJ,NGP,1111111,SL|3A,30.9
+57155,Gulbarga-Hyderabad Passenger,Gulbarga-Hyderabad Passenger,Pass,WADI,HYB,1111111,SL|3A,39.2
+57209,Tenali Guntur Passenger,Tenali Guntur Passenger,Pass,TEL,GNT,1111111,SL|3A,26.0
+57210,Guntur Tenali Passenger,Guntur Tenali Passenger,Pass,GNT,TEL,1111111,SL|3A,34.7
+57216,Guntur Tenali Passenger,Guntur Tenali Passenger,Pass,GNT,TEL,1111111,SL|3A,34.7
+57225,Vijayawada Visakhapatnam Passenger,Vijayawada Visakhapatnam Passenger,Pass,BZA,VSKP,1111111,SL|3A,33.2
+57226,Visakhapatnam Vijayawada Passenger,Visakhapatnam Vijayawada Passenger,Pass,VSKP,BZA,1111111,SL|3A,36.2
+57271,Rayagada Passenger,Rayagada Passenger,Pass,BZA,RGDA,1111111,SL,32.8
+57272,Rayagada Vijayawada Passenger,Rayagada Vijayawada Passenger,Pass,RGDA,BZA,1111111,SL,31.1
+57274,Tirupati Hubli InterCity Passenger,Tirupati Hubli InterCity Passenger,Pass,TPTY,UBL,1111111,SL,38.0
+57427,Raichur Guntakal Passenger,Raichur Guntakal Passenger,Pass,RC,GTL,1111111,SL|3A,46.8
+57428,Guntakal Raichur Passenger,Guntakal Raichur Passenger,Pass,GTL,RC,1111111,SL|3A,42.7
+57547,Hyderabad Purna Passenger,Hyderabad Purna Passenger,Pass,HYB,PAU,1111111,SL|3A,34.3
+57237,Kazipet Vijayawada Passenger,Kazipet Vijayawada Passenger,Pass,KZJ,BZA,1111111,SL|3A,39.6
+57238,Vijaywada Kazipet Passenger,Vijaywada Kazipet Passenger,Pass,BZA,KZJ,1111111,SL|3A,34.4
+57273,Hubli Tirupati InterCity Passenger,Hubli Tirupati InterCity Passenger,Pass,UBL,TPTY,1111111,SL,38.5
+57305,Kacheguda Guntur Fast Passenger,Kacheguda Guntur Fast Passenger,Pass,KCG,GNT,1111111,SL,37.5
+57306,Guntur Secunderabad Passenger,Guntur Secunderabad Passenger,Pass,GNT,SC,1111111,SL,37.1
+57426,Gunatkal Secunderabad Passenger,Gunatkal Secunderabad Passenger,Pass,GTL,SC,1111111,SL|3A,36.2
+57475,Tirupati Guntakal Passenger,Tirupati Guntakal Passenger,Pass,TPTY,GTL,1111111,SL|3A,32.2
+57476,Guntakal Tirupati Passenger,Guntakal Tirupati Passenger,Pass,GTL,TPTY,1111111,SL|3A,33.9
+57512,Parbhani Purna Passenger,Parbhani Purna Passenger,Pass,PBN,NED,1111111,SL|3A,29.5
+57516,Nanded-Daund Junction Passenger,Nanded-Daund Junction Passenger,Pass,NED,DD,1111111,SL,38.9
+57542,Nanded Manmad Passenger,Nanded Manmad Passenger,Pass,NED,MMR,1111111,SL|3A,33.1
+57561,Kacheguda Manmad Passenger,Kacheguda Manmad Passenger,Pass,KCG,MMR,1111111,SL|3A,38.6
+57581,Akola Purna Passenger,Akola Purna Passenger,Pass,AK,PAU,1111111,SL|3A,40.8
+57583,Akola Purna Passenger,Akola Purna Passenger,Pass,AK,PAU,1111111,SL|3A,37.6
+57548,Purna Hyderabad Passenger,Purna Hyderabad Passenger,Pass,PAU,HYB,1111111,SL|3A,34.0
+57549,Hyderabad Aurangabad Passenger,Hyderabad Aurangabad Passenger,Pass,HYB,AWB,1111111,SL,34.7
+57550,Aurangabad-Hyderabad Passenger,Aurangabad-Hyderabad Passenger,Pass,AWB,HYB,1111111,SL,37.3
+57563,Hyderabad-Parbhani PASS,Hyderabad-Parbhani PASS,Pass,HYB,PBN,1111111,3A|SL|FC,33.2
+57564,Nanded Hyderabad Passenger,Nanded Hyderabad Passenger,Pass,NED,HYB,1111111,3A|SL|FC,35.1
+57582,Purna Akola Passenger,Purna Akola Passenger,Pass,PAU,AK,1111111,SL|3A,37.1
+57640,Guntur Tirupati Passanger,Guntur Tirupati Passanger,Pass,GNT,TPTY,1111111,SL,35.0
+58000,Puri -- Santragachi Passenger,Puri -- Santragachi Passenger,Pass,PURI,KGP,1111111,SL|3A,33.3
+58001,Howrah Puri Santragachi Passenger,Howrah Puri Santragachi Passenger,Pass,HWH,PURI,1111111,SL|3A,27.1
+58003,Howrah Bhadrak Passenger,Howrah Bhadrak Passenger,Pass,HWH,BHC,1111111,SL|3A,43.6
+58005,Kharagpur Khurda Fast Passenger,Kharagpur Khurda Fast Passenger,Pass,KGP,KUR,1111111,SL|3A,45.0
+58006,Kurdha road Kharagpur passenger,Kurdha road Kharagpur passenger,Pass,KUR,KGP,1111111,SL|3A,46.0
+58007,Kharagpur Balasore Bhadrakh Passenger,Kharagpur Balasore Bhadrakh Passenger,Pass,KGP,BHC,1111111,SL|3A,40.5
+58014,Bokaro Steel City-Howrah Fast Passenger,Bokaro Steel City-Howrah Fast Passenger,Pass,BKSC,HWH,1111111,3A|SL|FC,30.6
+51886,DAMOH BINA PASS,DAMOH BINA PASS,Pass,DMO,BINA,1111111,SL|3A,42.4
+57584,Purna Akola Passenger,Purna Akola Passenger,Pass,PAU,AK,1111111,SL|3A,37.6
+57639,Tirupati Guntur Passenger,Tirupati Guntur Passenger,Pass,TPTY,GNT,1111111,SL|3A,32.5
+57650,Wadi Solapur Passenger,Wadi Solapur Passenger,Pass,WADI,SUR,1111111,SL|3A,37.2
+58008,Jajpur Keonjhar kharagpur,Jajpur Keonjhar kharagpur,Pass,JJKR,KGP,1111111,SL|3A,41.0
+58009,Kharagpur Jajpur Keonjhar Road Passenger,Kharagpur Jajpur Keonjhar Road Passenger,Pass,KGP,JJKR,1111111,SL|3A,36.5
+58010,Chakradharpur Adra Passenger,Chakradharpur Adra Passenger,Pass,JJKR,KGP,1111111,SL|3A,41.0
+58017,Kharagpur Asansol Passenger,Kharagpur Asansol Passenger,Pass,KGP,ASN,1111111,SL|3A,35.8
+58018,Asansol Adra Kharagpur Passenger,Asansol Adra Kharagpur Passenger,Pass,ASN,KGP,1111111,SL|3A,39.2
+58021,Kharagpur Tatanagar Passenger,Kharagpur Tatanagar Passenger,Pass,KGP,TATA,1111111,SL|3A,38.6
+58022,Tatanagar Kharagpur MEMU Passenger,Tatanagar Kharagpur MEMU Passenger,Pass,TATA,KGP,1111111,SL|3A,47.6
+58113,TATA BSP PASS,TATA BSP PASS,Pass,TATA,BSP,1111111,SL|3A,35.0
+58114,BSP TATA PASSENGER,BSP TATA PASSENGER,Pass,BSP,TATA,1111111,SL|3A,31.4
+58201,Bilaspur Raipur Passenger,Bilaspur Raipur Passenger,Pass,BSP,R,1111111,SL|3A,41.2
+58202,Raipur Bilaspur MEMU Local,Raipur Bilaspur MEMU Local,Pass,R,BSP,1111111,SL|3A,33.8
+58117,Jharsuguda Gondia Passenger,Jharsuguda Gondia Passenger,Pass,JSG,G,1111111,SL|3A,31.9
+58118,Gondia Jharsuguda Passenger,Gondia Jharsuguda Passenger,Pass,G,JSG,1111111,SL|3A,31.9
+58125,Sambalpur Jharsuguda Passenger,Sambalpur Jharsuguda Passenger,Pass,SBP,JSG,1111111,SL|3A,35.3
+58131,Rourkela-Puri Passenger,Rourkela-Puri Passenger,Pass,ROU,PURI,1111111,SL|3A,31.8
+58132,Puri Rourkela Passenger,Puri Rourkela Passenger,Pass,PURI,ROU,1111111,SL|3A,32.8
+58133,Rourkela Jharsuguda Passenger,Rourkela Jharsuguda Passenger,Pass,ROU,JSG,1111111,SL|3A,43.3
+58134,Jhsrsuguda Rourkela Passenger,Jhsrsuguda Rourkela Passenger,Pass,JSG,ROU,1111111,SL|3A,46.6
+58213,Jharsuguda Bilaspur Passenger,Jharsuguda Bilaspur Passenger,Pass,JSG,BSP,1111111,SL|3A,47.3
+58214,Bilaspur Jharsuguda Passenger,Bilaspur Jharsuguda Passenger,Pass,BSP,JSG,1111111,SL|3A,40.3
+58407,Khurda Puri Passenger,Khurda Puri Passenger,Pass,KUR,PURI,1111111,SL|3A,27.8
+58408,Puri Khurda Road Passenger,Puri Khurda Road Passenger,Pass,PURI,KUR,1111111,SL|3A,27.8
+58409,Khurda Puri Passenger,Khurda Puri Passenger,Pass,KUR,PURI,1111111,SL|3A,29.3
+58410,Puri Khurda Road Passenger,Puri Khurda Road Passenger,Pass,PURI,KUR,1111111,SL|3A,26.4
+58415,Puri Cuttack Passenger,Puri Cuttack Passenger,Pass,CTC,PURI,1111111,SL|3A,32.1
+58416,Cuttack Puri Passenger,Cuttack Puri Passenger,Pass,PURI,CTC,1111111,SL|3A,29.5
+58423,Bhadrak Cuttack Passenger,Bhadrak Cuttack Passenger,Pass,BHC,CTC,1111111,SL|3A,33.1
+58424,Cuttack Bhadrakh Passenger,Cuttack Bhadrakh Passenger,Pass,CTC,BHC,1111111,SL|3A,34.8
+58435,Bhadrakh Cuttack Fast Passenger,Bhadrakh Cuttack Fast Passenger,Pass,BHC,CTC,1111111,SL|3A,38.7
+58436,Cuttack Bhadrakh Fast Passenger,Cuttack Bhadrakh Fast Passenger,Pass,CTC,BHC,1111111,SL|3A,39.8
+58527,Raipur Vishakhapatnam Passenger,Raipur Vishakhapatnam Passenger,Pass,R,VSKP,1111111,SL|3A,32.1
+58528,Visakhapatnam Raipur Passenger,Visakhapatnam Raipur Passenger,Pass,VSKP,R,1111111,SL|3A,32.4
+58603,Kharagpur-Dhanbad Passenger,Kharagpur-Dhanbad Passenger,Pass,KGP,DHN,1111111,SL|3A,31.8
+58604,Dhanbad Kharagpur Passenger,Dhanbad Kharagpur Passenger,Pass,DHN,KGP,1111111,SL|3A,33.0
+58605,Kharagpur Tatanagar Passenger,Kharagpur Tatanagar Passenger,Pass,KGP,TATA,1111111,SL|3A,40.5
+58606,Tatanagar Kharagpur Passenger,Tatanagar Kharagpur Passenger,Pass,TATA,KGP,1111111,SL|3A,40.5
+58433,Cuttack Berhampur Fast Passenger,Cuttack Berhampur Fast Passenger,Pass,CTC,BAM,1111111,SL|3A,48.5
+58434,Berhampur Cuttack Fast Passenger,Berhampur Cuttack Fast Passenger,Pass,BAM,CTC,1111111,SL|3A,45.6
+58529,Durg Visakhapatnam Passenger,Durg Visakhapatnam Passenger,Pass,DURG,VSKP,1111111,SL,30.9
+58530,Visakhapatnam Durg Passenger,Visakhapatnam Durg Passenger,Pass,VSKP,DURG,1111111,SL,34.5
+58537,Rayagada Vishakhapatnam Passenger,Rayagada Vishakhapatnam Passenger,Pass,RGDA,VSKP,1111111,SL|3A,39.9
+58538,Visakhapatnam Rayagada Passenger,Visakhapatnam Rayagada Passenger,Pass,VSKP,RGDA,1111111,SL|3A,37.8
+58703,Durg Gondia Passenger,Durg Gondia Passenger,Pass,R,G,1111111,SL|3A,41.3
+58704,Gondia Durg Passenger,Gondia Durg Passenger,Pass,G,R,1111111,SL|3A,39.7
+58802,Gondia Nagbhir Ballarshah Passenger,Gondia Nagbhir Ballarshah Passenger,Pass,G,BPQ,1111111,SL|3A,40.9
+58839,Nagpur Nainpur Jabalpur Fast Passenger,Nagpur Nainpur Jabalpur Fast Passenger,Pass,NGP,JBP,1111111,SL,20.4
+59013,Bhusaval Passenger,Bhusaval Passenger,Pass,ST,BSL,1111111,SL,34.2
+59023,Mumbai Valsad Passenger,Mumbai Valsad Passenger,Pass,BCT,BL,1111111,SL|3A,41.1
+59025,Surat Amrawati Fast Passenger,Surat Amrawati Fast Passenger,Pass,ST,AMI,1111111,SL|3A,48.3
+58840,Jabalpur Nir Nagpur Passenger,Jabalpur Nir Nagpur Passenger,Pass,JBP,NGP,1111111,SL,20.9
+59026,Surat Fast Passenger,Surat Fast Passenger,Pass,AMI,ST,1111111,SL|3A,46.0
+59045,Vapi Passenger,Vapi Passenger,Pass,BDTS,VAPI,1111111,FC,41.5
+59046,Valsad-Bandra Passenger,Valsad-Bandra Passenger,Pass,BL,BDTS,1111111,SL|3A,39.4
+59075,Bhusaval Passenger,Bhusaval Passenger,Pass,ST,BSL,1111111,SL,27.8
+59077,Surat-Bhusaval Passenger,Surat-Bhusaval Passenger,Pass,ST,BSL,1111111,SL,36.0
+59078,Bhusaval-Surat Passenger,Bhusaval-Surat Passenger,Pass,BSL,ST,1111111,SL,36.0
+59115,Anand Godhra Passenger,Anand Godhra Passenger,Pass,ANND,GDA,1111111,SL|3A,32.3
+59116,Godhra Anand Passenger,Godhra Anand Passenger,Pass,GDA,ANND,1111111,SL|3A,31.2
+59158,Anand Vadodara Passenger,Anand Vadodara Passenger,Pass,ANND,BRC,1111111,SL|3A,24.0
+59165,Anand Godhra Passenger,Anand Godhra Passenger,Pass,ANND,GDA,1111111,SL|3A,30.2
+59166,Godhra Anand Passenger,Godhra Anand Passenger,Pass,GDA,ANND,1111111,SL|3A,31.2
+59031,Surat Bharuch Passenger,Surat Bharuch Passenger,Pass,ST,BH,1111111,SL|3A,42.4
+59032,Bharuch Surat Passenger,Bharuch Surat Passenger,Pass,BH,ST,1111111,SL|3A,37.9
+59230,Bhavnagar Botad Passenger,Bhavnagar Botad Passenger,Pass,BVC,ST,1111111,SL|3A,40.5
+59306,Ujjain-Indore Passenger,Ujjain-Indore Passenger,Pass,UJN,INDB,1111111,3A,39.5
+59318,Ujjain Nagda Passenger,Ujjain Nagda Passenger,Pass,UJN,NAD,1111111,SL|3A,39.5
+59319,Ujjain Bhopal Passenger,Ujjain Bhopal Passenger,Pass,UJN,BPL,1111111,SL|3A,38.7
+59320,Bhopal Ujjain Passenger,Bhopal Ujjain Passenger,Pass,BPL,UJN,1111111,SL|3A,42.5
+59341,Nagda Bina Passenger,Nagda Bina Passenger,Pass,NAD,BINA,1111111,SL|3A,36.3
+59342,Bina Nagda Passenger,Bina Nagda Passenger,Pass,BINA,NAD,1111111,SL|3A,39.0
+59345,Ratlam Nagda Passenger,Ratlam Nagda Passenger,Pass,RTM,NAD,1111111,SL|3A,41.0
+59346,Nagda Ratlam Passenger,Nagda Ratlam Passenger,Pass,NAD,RTM,1111111,SL|3A,44.7
+59355,Ratlam Mathura Passenger,Ratlam Mathura Passenger,Pass,RTM,MTJ,1111111,SL|3A,36.0
+59356,Mathura Ratlam Passenger,Mathura Ratlam Passenger,Pass,MTJ,RTM,1111111,SL|3A,37.5
+59379,Indore Maksi Passenger,Indore Maksi Passenger,Pass,INDB,MKC,1111111,SL|3A,42.9
+59317,Nagda Ujjain Passenger,Nagda Ujjain Passenger,Pass,NAD,UJN,1111111,SL|3A,35.4
+59354,Ujjain Nagda Passenger,Ujjain Nagda Passenger,Pass,UJN,NAD,1111111,SL|3A,35.4
+59387,Nagda Indore Bg Passenger,Nagda Indore Bg Passenger,Pass,NAD,INDB,1111111,SL|3A,33.1
+59388,Indore Bg Nagda Passenger,Indore Bg Nagda Passenger,Pass,INDB,NAD,1111111,SL|3A,31.2
+59389,Indore-Bhopal Fast Passenger,Indore-Bhopal Fast Passenger,Pass,INDB,BPL,1111111,SL|FC,45.7
+59390,Bhopal-Indore Fast Passenger,Bhopal-Indore Fast Passenger,Pass,BPL,INDB,1111111,SL|FC,45.7
+59421,Rajkot Veraval Passenger,Rajkot Veraval Passenger,Pass,RJT,VRL,1111111,SL|3A,41.1
+59424,Veraval Rajkot Passenger,Veraval Rajkot Passenger,Pass,VRL,RJT,1111111,SL|3A,41.1
+59439,Ahmadabad Passenger,Ahmadabad Passenger,Pass,BCT,ADI,1111111,SL,29.9
+59440,Ahmedabad Passenger,Ahmedabad Passenger,Pass,ADI,BVI,1111111,SL|3A,30.8
+59441,Mumbai Central-Ahmedabad Passenger,Mumbai Central-Ahmedabad Passenger,Pass,BCT,ADI,1111111,2A|SL,30.2
+59459,Rajkot Veraval Passenger,Rajkot Veraval Passenger,Pass,RJT,VRL,1111111,1A|2A|3A,42.7
+59460,Veraval Mumbai Central Passenger Express,Veraval Mumbai Central Passenger Express,Pass,VRL,BCT,1111111,1A|2A|3A|SL,50.3
+59603,Ajmer Udaipur Passenger,Ajmer Udaipur Passenger,Pass,AII,UDZ,1111111,SL|3A,33.6
+59604,Udaipur Ajmer Passenger,Udaipur Ajmer Passenger,Pass,UDZ,AII,1111111,SL|3A,36.0
+59605,Chittaurgarh Udaipur Passenger,Chittaurgarh Udaipur Passenger,Pass,COR,UDZ,1111111,SL|3A,40.2
+59606,Udaipur Chittaurgarh Passenger,Udaipur Chittaurgarh Passenger,Pass,UDZ,COR,1111111,SL|3A,37.0
+59702,Hisar-Jaipur Passenger,Hisar-Jaipur Passenger,Pass,HSR,JP,1111111,SL,37.7
+59703,Hisar Rewari Passenger,Hisar Rewari Passenger,Pass,HSR,RE,1111111,SL|3A,38.1
+59704,Gondia Durg Passenger,Gondia Durg Passenger,Pass,RE,HSR,1111111,SL|3A,38.1
+59721,Jaipur Hisar Passenger,Jaipur Hisar Passenger,Pass,JP,HSR,1111111,SL|3A,43.8
+59722,Hisar - Jaipur Fast Passenger,Hisar - Jaipur Fast Passenger,Pass,HSR,JP,1111111,SL|3A,42.2
+59723,Rewari Sadulpur Passenger,Rewari Sadulpur Passenger,Pass,RE,HSR,1111111,SL,42.2
+59724,Sadulpur Rewari Passenger,Sadulpur Rewari Passenger,Pass,HSR,RE,1111111,SL,39.6
+59725,Rewari Sadulpur Passenger,Rewari Sadulpur Passenger,Pass,RE,HSR,1111111,SL,39.0
+59726,Sadulpur Rewari Passenger,Sadulpur Rewari Passenger,Pass,HSR,RE,1111111,SL,39.0
+59801,Kota Jaipur Passenger,Kota Jaipur Passenger,Pass,KOTA,JP,1111111,2A|3A|SL,50.5
+59802,Jaipur Nagda Fast Passenger,Jaipur Nagda Fast Passenger,Pass,JP,NAD,1111111,2A|3A|SL,39.6
+59831,Vadodara Kota Passenger,Vadodara Kota Passenger,Pass,BRC,KOTA,1111111,SL|3A,35.1
+61135,Badnera Amravati Passenger,Badnera Amravati Passenger,MEMU,BD,AMI,1111111,SL|3A,24.0
+63217,Mokama Danapur Passenger,Mokama Danapur Passenger,MEMU,MKA,DNR,1111111,SL|3A,29.0
+63218,Danapur Mokameh passenger,Danapur Mokameh passenger,MEMU,DNR,MKA,1111111,SL|3A,29.0
+63223,Patna Ara Passenger DEMU,Patna Ara Passenger DEMU,MEMU,PNBE,ARA,1111111,SL|3A,26.7
+63224,Ara Patna MEMU,Ara Patna MEMU,MEMU,ARA,PNBE,1111111,SL|3A,29.4
+63225,Patna Buxar Passenger MEMU,Patna Buxar Passenger MEMU,MEMU,PNBE,BXR,1111111,SL|3A,36.0
+63226,Buxar Patna Passenger,Buxar Patna Passenger,MEMU,BXR,PNBE,1111111,SL|3A,30.5
+63227,Patna Buxar Passenger MEMU,Patna Buxar Passenger MEMU,MEMU,PNBE,BXR,1111111,SL|3A,35.1
+63228,Baxur Patna Passenger MEMU,Baxur Patna Passenger MEMU,MEMU,BXR,PNBE,1111111,SL|3A,23.8
+63231,Patna Buxar Passenger DMU,Patna Buxar Passenger DMU,MEMU,PNBE,BXR,1111111,SL|3A,28.7
+63232,Buxar Patna Passenger,Buxar Patna Passenger,MEMU,BXR,PNBE,1111111,SL|3A,29.2
+63243,Patna Gaya Passenger MEMU,Patna Gaya Passenger MEMU,MEMU,PNBE,GAYA,1111111,SL|3A,26.9
+63244,Gaya Patna Passenger MEMU,Gaya Patna Passenger MEMU,MEMU,GAYA,PNBE,1111111,SL|3A,26.3
+63245,Patna Gaya Passenger MEMU,Patna Gaya Passenger MEMU,MEMU,PNBE,GAYA,1111111,SL|3A,29.1
+63246,Gaya Patna Passenger MEMU,Gaya Patna Passenger MEMU,MEMU,GAYA,PNBE,1111111,SL|3A,29.1
+63247,Patna Gaya Passenger MEMU,Patna Gaya Passenger MEMU,MEMU,PNBE,GAYA,1111111,SL|3A,33.5
+63248,Gaya Patna Passenger MEMU,Gaya Patna Passenger MEMU,MEMU,GAYA,PNBE,1111111,SL|3A,26.9
+63249,Patna Gaya Passenger MEMU,Patna Gaya Passenger MEMU,MEMU,PNBE,GAYA,1111111,SL|3A,30.7
+63250,Gaya Patna Passenger MEMU,Gaya Patna Passenger MEMU,MEMU,GAYA,PNBE,1111111,SL|3A,31.5
+63251,Patna Gaya Passenger MEMU,Patna Gaya Passenger MEMU,MEMU,PNBE,GAYA,1111111,SL|3A,27.6
+63252,Gaya Patna Passenger MEMU,Gaya Patna Passenger MEMU,MEMU,GAYA,PNBE,1111111,SL|3A,30.7
+63253,Patna Gaya Passenger MEMU,Patna Gaya Passenger MEMU,MEMU,PNBE,GAYA,1111111,SL|3A,33.5
+63254,Gaya Patna Passenger MEMU,Gaya Patna Passenger MEMU,MEMU,GAYA,PNBE,1111111,SL|3A,26.9
+63255,Patna Gaya Passenger MEMU,Patna Gaya Passenger MEMU,MEMU,PNBE,GAYA,1111111,SL|3A,30.7
+63256,Gaya Patna Passenger MEMU,Gaya Patna Passenger MEMU,MEMU,GAYA,PNBE,1111111,SL|3A,34.3
+63501,HWH BWN FAST,HWH BWN FAST,MEMU,HWH,BWN,1111111,FC,58.4
+63502,BWN Howrah EMU,BWN Howrah EMU,MEMU,BWN,HWH,1111111,SL|3A,44.4
+63505,Barddhaman Asansol mEMU,Barddhaman Asansol mEMU,MEMU,BWN,ASN,1111111,SL|3A,55.3
+63509,Barddhaman Asansol mEMU,Barddhaman Asansol mEMU,MEMU,BWN,ASN,1111111,SL|3A,57.8
+63511,Barddhaman Asansol mEMU,Barddhaman Asansol mEMU,MEMU,BWN,ASN,1111111,SL|3A,55.3
+63513,Barddhaman Asansol mEMU,Barddhaman Asansol mEMU,MEMU,BWN,ASN,1111111,SL|3A,57.8
+63515,Barddhaman Asansol mEMU,Barddhaman Asansol mEMU,MEMU,BWN,ASN,1111111,SL|3A,57.8
+63519,Barddhaman Asansol mEMU,Barddhaman Asansol mEMU,MEMU,BWN,ASN,1111111,SL|3A,55.3
+63521,Barddhaman Asansol mEMU,Barddhaman Asansol mEMU,MEMU,BWN,ASN,1111111,SL|3A,57.8
+63523,Barddhaman Asansol mEMU,Barddhaman Asansol mEMU,MEMU,BWN,ASN,1111111,SL|3A,55.3
+63597,Ranchi Asansol MEMU,Ranchi Asansol MEMU,MEMU,RNC,ASN,1111111,SL|3A,31.8
+63598,Asansol Ranchi MEMU,Asansol Ranchi MEMU,MEMU,ASN,RNC,1111111,SL|3A,34.4
+53042,JAYNAGAR - HOWRAH Passenger,JAYNAGAR - HOWRAH Passenger,Pass,JYG,HWH,1111111,SL|3A,25.8
+63525,Barddhaman Asansol mEMU,Barddhaman Asansol mEMU,MEMU,BWN,ASN,1111111,SL|3A,55.3
+63546,Dhanbad Asansol Passenger MEMU,Dhanbad Asansol Passenger MEMU,MEMU,DHN,ASN,1111111,SL|3A,43.5
+63550,Koderma Dhanbad Passenger MEMU,Koderma Dhanbad Passenger MEMU,MEMU,KQR,DHN,1111111,SL|3A,55.0
+63551,Asansol Dhanbad Passenger MEMU,Asansol Dhanbad Passenger MEMU,MEMU,ASN,DHN,1111111,SL|3A,43.5
+63552,Dhanbad Asansol Passenger MEMU,Dhanbad Asansol Passenger MEMU,MEMU,DHN,ASN,1111111,SL|3A,43.5
+63591,Bokaro Steel City-Asansol Memu,Bokaro Steel City-Asansol Memu,MEMU,BKSC,ASN,1111111,SL|3A,44.2
+63592,Asansol-Bokaro Steel City MEMU,Asansol-Bokaro Steel City MEMU,MEMU,ASN,BKSC,1111111,SL|3A,41.0
+63595,Bokaro Steel City-Asansol MEMU,Bokaro Steel City-Asansol MEMU,MEMU,BKSC,ASN,1111111,SL|3A,37.5
+63596,Asansol-Bokaro Steel City MEMU,Asansol-Bokaro Steel City MEMU,MEMU,ASN,BKSC,1111111,SL|3A,31.3
+64001,Delhi Panipat EMU,Delhi Panipat EMU,MEMU,DLI,PNP,1111111,SL|3A,39.1
+64002,Panipat Delhi EMU,Panipat Delhi EMU,MEMU,PNP,DLI,1111111,SL|3A,39.1
+64449,Ghaziabad New Delhi Ladies Special,Ghaziabad New Delhi Ladies Special,MEMU,GZB,NDLS,1111111,SL|3A,30.0
+64450,New Delhi Ghaziabad Ladies Special,New Delhi Ghaziabad Ladies Special,MEMU,NDLS,GZB,1111111,SL|3A,33.3
+12374,RAMPURHAT - SEALDAH Intercity SF Exp,RAMPURHAT - SEALDAH Intercity SF Exp,Express,RPH,SDAH,1111111,SL|3A,55.0
+12373,SEALDAH - RAMPURHAT Intercity SF Exp,SEALDAH - RAMPURHAT Intercity SF Exp,Express,SDAH,RPH,1111111,SL|3A,55.0
+13258,ANAND VIHAR DELHI - DANAPUR JanSadharan Exp,ANAND VIHAR DELHI - DANAPUR JanSadharan Exp,Express,ANVT,DNR,1111111,SL|3A,55.0
+13257,DANAPUR - DELHI ANAND VIHAR Jan Sadharan Express,DANAPUR - DELHI ANAND VIHAR Jan Sadharan Express,Express,DNR,ANVT,1111111,SL|3A,55.0
+57326,GUNTUR - KACHEGUDA PASS,GUNTUR - KACHEGUDA PASS,Express,GNT,KCG,1111111,SL|3A,55.0
+57325,KACHEGUDA - GUNTUR PASS,KACHEGUDA - GUNTUR PASS,Express,KCG,GNT,1111111,SL|3A,55.0
+11064,SALEM - CHENNAI EGMORE Exp,SALEM - CHENNAI EGMORE Exp,Exp,SA,MS,1111111,1A|2A|3A|SL,45.1
+11272,BHOPAL - ITARSI Vindhyachal Exp,BHOPAL - ITARSI Vindhyachal Exp,Exp,BPL,ET,1111111,SL,40.3
+12163,DADAR - CHENNAI EGMORE SF Exp,DADAR - CHENNAI EGMORE SF Exp,Express,DR,MS,1111111,1A|2A|3A|SL,55.0
+12164,DADAR - CHENNAI EGMORE SF Exp,DADAR - CHENNAI EGMORE SF Exp,Express,MS,DR,1111111,1A|2A|3A|SL,55.0
+12319,KOLKATA CHITPUR - AGRA CANTT SF Exp,KOLKATA CHITPUR - AGRA CANTT SF Exp,SF,KOAA,AGC,1111111,2A|3A|SL,61.5
+12407,NEW JALPAIGURI - AMRITSAR Karmabhoomi Exp,NEW JALPAIGURI - AMRITSAR Karmabhoomi Exp,SF,NJP,ASR,1111111,SL|3A,55.0
+12495,BIKANER - KOLKATA CHITPUR Pratap Exp,BIKANER - KOLKATA CHITPUR Pratap Exp,SF,BKN,KOAA,1111111,2A|3A|SL,59.0
+12513,SECUNDERABAD - GUWAHATI Exp,SECUNDERABAD - GUWAHATI Exp,SF,SC,GHY,1111111,2A|3A|SL,55.1
+12591,GORAKHPUR - YESVANTPUR SF Exp,GORAKHPUR - YESVANTPUR SF Exp,SF,GKP,YPR,1111111,2A|3A|SL,55.3
+12624,Tiruvananthapuram Chennai SF Mail,Tiruvananthapuram Chennai SF Mail,SF,TVC,MAS,1111111,1A|2A|3A|SL,55.4
+12735,SECUNDERABAD - YESVANTPUR Garib Rath Exp,SECUNDERABAD - YESVANTPUR Garib Rath Exp,Express,SC,YPR,1111111,3A,55.0
+12736,YESVANTPUR - SECUNDERABAD Garib Rath Exp,YESVANTPUR - SECUNDERABAD Garib Rath Exp,Express,YPR,SC,1111111,3A,55.0
+12840,Chennai-Howrah SF Mail,Chennai-Howrah SF Mail,SF,MAS,HWH,1111111,1A|2A|3A|SL,58.3
+12889,TATANAGAR - YESVANTPUR SF Exp,TATANAGAR - YESVANTPUR SF Exp,Express,TATA,YPR,1111111,2A|3A|SL,55.0
+12890,YESVANTPUR - TATANAGAR SF Exp,YESVANTPUR - TATANAGAR SF Exp,Express,YPR,TATA,1111111,2A|3A|SL,55.0
+12993,GANDHIDHAM - PURI SF Exp,GANDHIDHAM - PURI SF Exp,SF,GIMB,PURI,1111111,2A|3A|SL,55.0
+12994,PURI - GANDHIDHAM SF Exp,PURI - GANDHIDHAM SF Exp,SF,PURI,GIMB,1111111,2A|3A|SL,55.0
+13158,MUZAFFARPUR - KOLKATA CHITPUR Tirhut Exp,MUZAFFARPUR - KOLKATA CHITPUR Tirhut Exp,Exp,MFP,KOAA,1111111,3A|SL,43.8
+13351,DHANBAD - ALAPPUZHA Exp,DHANBAD - ALAPPUZHA Exp,Exp,DHN,ALLP,1111111,2A|3A|SL,44.0
+15015,GORAKHPUR - YESVANTPUR Exp,GORAKHPUR - YESVANTPUR Exp,Exp,GKP,YPR,1111111,2A|3A|SL,49.6
+15024,YESVANTPUR - GORAKHPUR Exp,YESVANTPUR - GORAKHPUR Exp,Exp,YPR,GKP,1111111,2A|3A|SL,46.1
+15234,DARBHANGA - KOLKATA CHITPUR Maithili Exp,DARBHANGA - KOLKATA CHITPUR Maithili Exp,Exp,DBG,KOAA,1111111,2A|3A|SL,49.0
+18311,SAMBALPUR - VARANASI Exp,SAMBALPUR - VARANASI Exp,Exp,SBP,BSB,1111111,2A|3A|SL,45.4
+37855,Howrah-Barddhaman Local,Howrah-Barddhaman Local,MEMU,HWH,BWN,1111111,SL|3A,44.3
+51158,Itarsi Bhusaval Passenger,Itarsi Bhusaval Passenger,Pass,ET,BSL,1111111,SL|3A,24.3
+51671,ITARSI - KATNI Fast Passenger,ITARSI - KATNI Fast Passenger,Pass,ET,KTE,1111111,SL|3A,55.1
+53041,HOWRAH - JAYNAGAR Passenger,HOWRAH - JAYNAGAR Passenger,Pass,HWH,JYG,1111111,SL|3A,23.4
+63548,Gaya Koderma Passenger MEMU,Gaya Koderma Passenger MEMU,MEMU,GAYA,KQR,1111111,SL|3A,43.4
+06012,Kollam Chennai Central (Weekly) SF Special,Kollam Chennai Central (Weekly) SF Special,SF,QLN,MAS,1111111,2A|3A|SL,53.1
+12689,CHENNAI CENTRAL - NAGERCOIL SF Exp,CHENNAI CENTRAL - NAGERCOIL SF Exp,SF,MAS,NCJ,1111111,3A|SL,55.1
+15619,GAYA - KAMAKHYA Weekly Exp,GAYA - KAMAKHYA Weekly Exp,Exp,GAYA,KYQ,1111111,3A|SL,46.1
+16222,Kaveri Express,Kaveri Express,Exp,MAS,MYS,1111111,2A|3A|SL,47.6
+16627,West Coast Express,West Coast Express,Exp,MAS,MAQ,1111111,2A|3A|SL|FC,52.8
+17311,CHENNAI CENT - VASCO DA GAMA Exp,CHENNAI CENT - VASCO DA GAMA Exp,Exp,MAS,VSG,1111111,2A|3A|SL,46.9
+17604,Prashanti Nilayam Express,Prashanti Nilayam Express,Exp,YPR,KCG,1111111,1A|2A|3A|SL,52.1
+51285,Bhusaval Nagpur Passenger,Bhusaval Nagpur Passenger,Pass,BSL,NGP,1111111,SL|3A,29.6
+53069,Barddhaman Rampurhat Passenger,Barddhaman Rampurhat Passenger,Pass,BWN,RPH,1111111,SL|3A,44.8
+55617,New Bongaigaon Guwahati Passenger,New Bongaigaon Guwahati Passenger,Pass,NBQ,GHY,1111111,SL|3A,41.7
+55801,Manas Rhino Passenger,Manas Rhino Passenger,Pass,NBQ,GHY,1111111,SL|3A,35.5
+57631,Solapur-Raichur Passenger,Solapur-Raichur Passenger,Pass,SUR,RC,1111111,SL|3A,44.1
+59014,Surat Passenger,Surat Passenger,Pass,BSL,ST,1111111,SL,34.5
+59076,Surat Passenger,Surat Passenger,Pass,BSL,ST,1111111,SL,30.1
+59380,Maksi Indore Bg Passenger,Maksi Indore Bg Passenger,Pass,MKC,INDB,1111111,SL|3A,45.0
+59803,Nagda Kota Passenger,Nagda Kota Passenger,Pass,NAD,KOTA,1111111,2A|3A|SL,45.8
+63518,Asansol Barddhaman Passenger,Asansol Barddhaman Passenger,MEMU,ASN,BWN,1111111,SL|3A,57.3
+12221,PUNE - HOWRAH AC Duronto Exp,PUNE - HOWRAH AC Duronto Exp,Drnt,PUNE,HWH,1111111,1A|2A|3A,71.1
+12786,Bangalore-Kacheguda SF Express,Bangalore-Kacheguda SF Express,SF,SBC,KCG,1111111,1A|2A|3A|SL,55.1
+17639,KACHEGUDA - AKOLA Intercity Exp,KACHEGUDA - AKOLA Intercity Exp,Exp,KCG,AK,1111111,CC,46.7
+17640,AKOLA - KACHEGUDA Intercity Exp,AKOLA - KACHEGUDA Intercity Exp,Exp,AK,KCG,1111111,CC,47.8
+17651,Chennai Egmore Kacheguda Express,Chennai Egmore Kacheguda Express,Exp,MS,KCG,1111111,2A|3A|SL,51.8
+17652,Kacheguda Chennai Egmore Express,Kacheguda Chennai Egmore Express,Exp,KCG,MS,1111111,2A|3A|SL,50.6
+18474,JODHPUR - PURI Express,JODHPUR - PURI Express,Exp,JU,PURI,1111111,1A|2A|3A|SL,52.3
+54704,Jodhpur Bhatinda Passenger,Jodhpur Bhatinda Passenger,Pass,JU,BTI,1111111,SL|3A,36.8
+55011,Siwan Gorakhpur Passenger,Siwan Gorakhpur Passenger,Pass,SV,GKP,1111111,SL|3A,31.7
+55021,Samastipur Siwan InterCity Fast Passenger,Samastipur Siwan InterCity Fast Passenger,Pass,SPJ,SV,1111111,SL|3A,31.5
+55022,Siwan Samastipur Intercity Passenger,Siwan Samastipur Intercity Passenger,Pass,SV,SPJ,1111111,SL|3A,30.8
+57425,Kacheguda Guntakal Passenger,Kacheguda Guntakal Passenger,Pass,KCG,GTL,1111111,SL|3A,37.7
+57562,Manmad - Kacheguda Passenger,Manmad - Kacheguda Passenger,Pass,MMR,KCG,1111111,SL|3A,36.5
+57594,Nanded Kacheguda Passenger,Nanded Kacheguda Passenger,Pass,NED,KCG,1111111,SL,32.2
+59353,Nagda Ujjain Passenger,Nagda Ujjain Passenger,Pass,NAD,UJN,1111111,SL|3A,35.4
+12240,Jaipur-Mumbai Central AC Duronto Express,Jaipur-Mumbai Central AC Duronto Express,Drnt,JP,BCT,1111111,1A|2A|3A,68.9
+12335,BHAGALPUR - MUMBAI LTT SF Exp,BHAGALPUR - MUMBAI LTT SF Exp,SF,BGP,LTT,1111111,2A|3A|SL,54.8
+12349,Bhagalpur-NewDelhi Weekly SF Express,Bhagalpur-NewDelhi Weekly SF Express,SF,BGP,NDLS,1111111,3A|SL,62.6
+12409,Gondwana Express,Gondwana Express,SF,RIG,NZM,1111111,2A|3A|SL,58.2
+12980,Jaipur - Mumbai Bandra (T.) (Triweekly) SF Express,Jaipur - Mumbai Bandra (T.) (Triweekly) SF Express,SF,JP,BDTS,1111111,1A|2A|3A|SL,64.4
+13402,InterCity Express,InterCity Express,Exp,DNR,BGP,1111111,CC,36.0
+13409,InterCity Express,InterCity Express,Exp,MLDT,BGP,1111111,SL|3A,38.8
+17016,Visakha Express,Visakha Express,Exp,SC,BBS,1111111,2A|3A|SL,50.6
+18411,Bhubaneswar-Visakhapatnam Inter City Express,Bhubaneswar-Visakhapatnam Inter City Express,Exp,BBS,VSKP,1111111,SL|3A,55.4
+19047,SURAT - BHAGALPUR Tapti Ganga Exp,SURAT - BHAGALPUR Tapti Ganga Exp,Exp,ST,BGP,1111111,3A|SL,54.3
+50103,Dadar Ratnagiri Passenger,Dadar Ratnagiri Passenger,Pass,DR,RN,1111111,SL|3A,51.2
+52974,Akola Ratlam Fast Passenger,Akola Ratlam Fast Passenger,Pass,AK,RTM,1111111,SL,27.8
+53521,ASANSOL VARANASI PASSENGER,ASANSOL VARANASI PASSENGER,Pass,ASN,BSB,1111111,SL|3A,32.1
+53660,Sasaram-Patna Passenger,Sasaram-Patna Passenger,Pass,SSM,PNBE,1111111,SL|3A,26.3
+54571,Ludhiana Firozpur Passenger,Ludhiana Firozpur Passenger,Pass,LDH,FZR,1111111,SL|3A,34.6
+54604,Ludhiana Hisar Passenger,Ludhiana Hisar Passenger,Pass,LDH,HSR,1111111,SL|3A,33.2
+54808,Jaipur Ajmer Passenger,Jaipur Ajmer Passenger,Pass,JP,AII,1111111,SL|3A,39.4
+56378,Kayankulam Alappuzha Passenger,Kayankulam Alappuzha Passenger,Pass,KYJ,ALLP,1111111,SL|3A,44.0
+56825,Erode Tirunelveli Passenger,Erode Tirunelveli Passenger,Pass,ED,TEN,1111111,SL|3A,40.5
+56844,Erode-Tiruchchirapalli Passenger,Erode-Tiruchchirapalli Passenger,Pass,ED,TPJ,1111111,SL|3A,36.8
+56903,Solapur - Dharwar Passenger,Solapur - Dharwar Passenger,Pass,SUR,DWR,1111111,SL,40.1
+57515,Daund Nanded Passenger,Daund Nanded Passenger,Pass,DD,NED,1111111,SL,38.6
+57624,Guntur Kacheguda Pass,Guntur Kacheguda Pass,Pass,GNT,KCG,1111111,SL|3A,36.5
+58027,Bhubaneswar-Khurda Road passenger,Bhubaneswar-Khurda Road passenger,Pass,BBS,KUR,1111111,SL|3A,17.5
+59307,Indore Jaipur link Express,Indore Jaipur link Express,Pass,INDB,JP,1111111,3A|SL,44.4
+59701,Jaipur Hisar Passenger,Jaipur Hisar Passenger,Pass,JP,HSR,1111111,SL,37.7
+63242,Gaya Patna Passenger MEMU,Gaya Patna Passenger MEMU,MEMU,GAYA,PNBE,1111111,SL|3A,33.5
+63554,Asansol-Bokaro Steel City MEMU Passenger,Asansol-Bokaro Steel City MEMU Passenger,MEMU,ASN,BKSC,1111111,SL|3A,42.0
+22406,AnandVihar Terminal-Bhagalpur Garib Rath,AnandVihar Terminal-Bhagalpur Garib Rath,GR,ANVT,BGP,1111111,3A|CC,65.2
+06001,Chennai Central-Kollam SF Special,Chennai Central-Kollam SF Special,SF,MAS,QLN,1111111,2A|3A|SL,59.2
+01102,Gwalior Mumbai LTT (Weekly) Special,Gwalior Mumbai LTT (Weekly) Special,Exp,GWL,LTT,1111111,3A|SL,57.7
+09001,Mumbai Central - Ahmedabad SF Special,Mumbai Central - Ahmedabad SF Special,SF,BCT,ADI,1111111,2A|3A|SL,60.7
+04204,Delhi Jn. -Varanasi Special,Delhi Jn. -Varanasi Special,Exp,DLI,BSB,1111111,2A|3A|SL,50.5
+11098,ERNAKULAM - PUNE Poorna Exp,ERNAKULAM - PUNE Poorna Exp,Exp,ERS,PUNE,1111111,2A|3A|SL,48.5
+07143,Hyderabad - C.Shahu Maharaj T. Kolhapur Special,Hyderabad - C.Shahu Maharaj T. Kolhapur Special,Exp,HYB,KOP,1111111,2A|3A|SL,42.3
+08060,Howrah - Mumbai LTT SF Special,Howrah - Mumbai LTT SF Special,SF,HWH,LTT,1111111,2A|3A|SL,59.8
+05649,Mumbai LTT - Kamakhya (Weekly) Special,Mumbai LTT - Kamakhya (Weekly) Special,Exp,LTT,KYQ,1111111,3A|SL,49.3
+01101,Mumbai LTT - Gwalior (Weekly) Special,Mumbai LTT - Gwalior (Weekly) Special,Exp,LTT,GWL,1111111,3A|SL,51.2
+04727,Bikaner-Mumbai BandraT SF Special,Bikaner-Mumbai BandraT SF Special,SF,BKN,BDTS,1111111,2A|3A|SL,55.3
+06010,KollamChennai Central SF Special,KollamChennai Central SF Special,SF,QLN,MAS,1111111,2A|3A|SL,55.4
+04012,H. Nizamuddin - Sainagar Shirdi (Weekly) Special,H. Nizamuddin - Sainagar Shirdi (Weekly) Special,Exp,NZM,SNSI,1111111,2A|3A|SL,62.1
+11701,JABALPUR - INDORE Intercity Exp,JABALPUR - INDORE Intercity Exp,Exp,JBP,INDB,1111111,CC,48.6
+07106,Hyderabad-Ajmer Weekly Special,Hyderabad-Ajmer Weekly Special,Exp,HYB,AII,1111111,2A|3A|SL,49.7
+08056,Tirupati-Kolkata Shalimar Special,Tirupati-Kolkata Shalimar Special,SF,TPTY,SHM,1111111,2A|3A|SL,59.3
+11034,DARBHANGA - PUNE Gyan Ganga Exp,DARBHANGA - PUNE Gyan Ganga Exp,Exp,DBG,PUNE,1111111,2A|3A|SL,49.8
+11013,Mumbai LTT-Coimbatore Express,Mumbai LTT-Coimbatore Express,Exp,LTT,CBE,1111111,1A|2A|3A|SL,47.6
+09722,Delhi Sarai Rohilla -Jaipur SF Special,Delhi Sarai Rohilla -Jaipur SF Special,SF,DEE,JP,1111111,2A|3A|CC,67.3
+11097,PUNE - ERNAKULAM Poorna Exp,PUNE - ERNAKULAM Poorna Exp,Exp,PUNE,ERS,1111111,2A|3A|SL,49.2
+11046,DHANBAD - KOLHAPUR CSMT Deekshabhoomi Exp,DHANBAD - KOLHAPUR CSMT Deekshabhoomi Exp,Exp,DHN,KOP,1111111,3A|SL,47.7
+11061,MUMBAI LTT - DARBHANGA Pawan Exp,MUMBAI LTT - DARBHANGA Pawan Exp,Exp,LTT,DBG,1111111,2A|3A|SL,51.9
+12027,CHENNAI CENT - BANGALORE CITY Shatabdi Exp,CHENNAI CENT - BANGALORE CITY Shatabdi Exp,Shtb,MAS,SBC,1111111,1A|CC,72.4
+12030,Amritsar-New Delhi Swarna Shatabdi Express,Amritsar-New Delhi Swarna Shatabdi Express,Shtb,ASR,NDLS,1111111,1A|CC,72.6
+12077,Chennai Vijayawada Jan Shatabdi Express,Chennai Vijayawada Jan Shatabdi Express,JShtb,MAS,BZA,1111111,CC,65.5
+12121,JABALPUR - DELHI H NIZAMUDDIN S Kranti Exp,JABALPUR - DELHI H NIZAMUDDIN S Kranti Exp,SKr,JBP,NZM,1111111,1A|2A|3A|SL,65.3
+12182,AJMER - JABALPUR Dayodaya Express,AJMER - JABALPUR Dayodaya Express,SF,AII,JBP,1111111,1A|2A|3A|SL,57.1
+12283,ERNAKULAM - DELHI H NIZAMUDDIN Duronto Exp,ERNAKULAM - DELHI H NIZAMUDDIN Duronto Exp,Drnt,ERS,NZM,1111111,1A|2A|3A|SL,66.9
+12146,PURI - MUMBAI LTT SF Exp,PURI - MUMBAI LTT SF Exp,SF,PURI,LTT,1111111,2A|3A|SL,56.1
+12471,Mumbai Bandra (T.) - Jammu Tawi SF Swaraj Express,Mumbai Bandra (T.) - Jammu Tawi SF Swaraj Express,SF,BDTS,JAT,1111111,2A|3A|SL,63.2
+12317,KOLKATA SEALDAH - AMRITSAR Akal Takht Exp,KOLKATA SEALDAH - AMRITSAR Akal Takht Exp,SF,SDAH,ASR,1111111,2A|3A|SL,57.2
+12619,MUMBAI LTT - MANGALORE CENT Matsyagandha Exp,MUMBAI LTT - MANGALORE CENT Matsyagandha Exp,SF,LTT,MAQ,1111111,2A|3A|SL,73.3
+12193,Bhopal Partapgarh Express,Bhopal Partapgarh Express,SF,BPL,PBH,1111111,2A|3A|SL,55.3
+12165,MUMBAI LTT - VARANASI Ratnagiri Exp,MUMBAI LTT - VARANASI Ratnagiri Exp,SF,LTT,BSB,1111111,2A|3A|SL,57.6
+12286,Hazrat Nizamuddin-Secunderabad Duronto Express,Hazrat Nizamuddin-Secunderabad Duronto Express,Drnt,NZM,SC,1111111,1A|2A|3A|SL,74.9
+12395,RajendraNagar-Ajmer Ibadat Express,RajendraNagar-Ajmer Ibadat Express,SF,RJPB,AII,1111111,2A|3A|SL,63.4
+12463,Rajasthan Sampark Kranti Express,Rajasthan Sampark Kranti Express,SKr,DEE,JU,1111111,1A|2A|3A|SL,62.6
+12227,Mumbai Central- Indore Duronto Express,Mumbai Central- Indore Duronto Express,Drnt,BCT,INDB,1111111,1A|2A|3A,69.1
+12181,JABALPUR - AJMER Dayodaya Exp,JABALPUR - AJMER Dayodaya Exp,SF,JBP,AII,1111111,1A|2A|3A|SL,58.8
+12350,NewDelhi-Bhagalpur Weekly SF Express,NewDelhi-Bhagalpur Weekly SF Express,SF,NDLS,BGP,1111111,3A|SL,60.2
+12546,MUMBAI LTT - RAXAUL Karmabhoomi Exp,MUMBAI LTT - RAXAUL Karmabhoomi Exp,SF,LTT,RXL,1111111,SL|3A,55.6
+12336,MUMBAI LTT - BHAGALPUR SF Exp,MUMBAI LTT - BHAGALPUR SF Exp,SF,LTT,BGP,1111111,2A|3A|SL,55.7
+12467,Bikaner Jaipur InterCity,Bikaner Jaipur InterCity,SF,BKN,JP,1111111,SL|3A,57.3
+12315,Ananya Express,Ananya Express,SF,SDAH,UDZ,1111111,2A|3A|SL,56.6
+12633,CHENNAI EGMORE - KANNIYAKUMARI SF Exp,CHENNAI EGMORE - KANNIYAKUMARI SF Exp,SF,MS,CAPE,1111111,1A|2A|3A|SL,55.6
+12542,Mumbai LTT-Gorakhpur SF Express,Mumbai LTT-Gorakhpur SF Express,SF,LTT,GKP,1111111,2A|3A|SL,54.9
+12653,Tiruchirappalli Mangalore Weekly Superfast Express,Tiruchirappalli Mangalore Weekly Superfast Express,SF,TPJ,MAQ,1111111,1A|2A|3A|SL,55.6
+12641,KANYAKUMARI - D H NIZAMUDDIN Thirukkural Exp,KANYAKUMARI - D H NIZAMUDDIN Thirukkural Exp,SF,CAPE,NZM,1111111,2A|3A|SL,62.5
+12739,Visakhapatnam Secunderabad Garib Rath Express,Visakhapatnam Secunderabad Garib Rath Express,GR,VSKP,SC,1111111,3A,60.1
+12652,DELHI H NIZAMUDDIN - MADURAI Tamil Nadu S Kranti,DELHI H NIZAMUDDIN - MADURAI Tamil Nadu S Kranti,SKr,NZM,MDU,1111111,1A|2A|3A|SL,60.4
+12782,Nizamuddin-Mysore Swarna Jayanti Express,Nizamuddin-Mysore Swarna Jayanti Express,SF,NZM,MYS,1111111,2A|3A|SL,55.6
