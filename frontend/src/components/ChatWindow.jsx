@@ -43,9 +43,9 @@ export default function ChatWindow() {
   const activeChips = lastBotWithChips ? lastBotWithChips.quickReplies : suggestions;
 
   return (
-    <div className="flex flex-col h-[calc(100dvh-7.5rem)] max-w-2xl mx-auto">
+    <div className="flex flex-col h-[calc(100dvh-7.5rem)] max-w-4xl mx-auto">
       {!isOnline && (
-        <div className="flex items-center gap-2 bg-amber-100 text-amber-900 text-xs px-3 py-2 rounded-lg mb-2">
+        <div className="flex items-center gap-2 bg-amber-100/95 backdrop-blur-sm text-amber-900 text-xs px-3 py-2 rounded-xl border border-amber-200 mb-2 shadow-sm">
           <WifiOff className="w-4 h-4 shrink-0" />
           <span>{t.offlineBanner}</span>
         </div>
@@ -53,10 +53,18 @@ export default function ChatWindow() {
 
       <div className="flex-1 overflow-y-auto space-y-3 px-1 py-2">
         {messages.length === 0 && (
-          <div className="bg-white border border-slate-200 rounded-xl p-4 text-sm text-slate-600 shadow-sm">
-            <p className="font-medium text-slate-800 mb-1">{t.appTitle} — {t.subtitle}</p>
-            <p className="text-xs">
-              Ask in English, Hindi, Hinglish, or Marathi. Tap a suggestion below to start.
+          <div className="bg-white/95 backdrop-blur-md border border-slate-200/90 rounded-2xl p-5 text-sm text-slate-600 shadow-sm space-y-2.5">
+            <div className="flex items-center justify-between gap-2 flex-wrap">
+              <p className="font-bold text-base text-slate-900">
+                {t.appTitle} — {t.subtitle}
+              </p>
+              <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-blue-50 border border-blue-200 text-[10px] font-semibold text-blue-800">
+                EN • हिंदी • मराठी • Hinglish
+              </span>
+            </div>
+            <p className="text-xs text-slate-600 leading-relaxed">
+              Ask about live running status, delays, expected platforms, or trains between stations.
+              Grounded strictly in RailMitra&apos;s verified schedule &amp; live status feed.
             </p>
           </div>
         )}
@@ -75,7 +83,7 @@ export default function ChatWindow() {
         <div ref={endRef} />
       </div>
 
-      <div className="pt-2 space-y-2 border-t border-slate-200 bg-slate-50">
+      <div className="pt-2.5 px-2.5 pb-2 space-y-2 border border-slate-200/90 bg-white/90 backdrop-blur-md rounded-2xl shadow-sm">
         <QuickReplies items={activeChips} onSelect={sendMessage} />
 
         <form onSubmit={handleSubmit} className="flex items-center gap-2">
@@ -86,13 +94,13 @@ export default function ChatWindow() {
             onChange={(e) => setInput(e.target.value)}
             placeholder={t.inputPlaceholder}
             maxLength={500}
-            className="flex-1 bg-white border border-slate-300 rounded-full px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600"
+            className="flex-1 bg-white border border-slate-300 rounded-full px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600 shadow-inner"
           />
           <button
             type="submit"
             disabled={isSending || !input.trim()}
             aria-label={t.send}
-            className="p-2.5 rounded-full bg-blue-800 text-white hover:bg-blue-900 disabled:opacity-40 transition"
+            className="p-2.5 rounded-full bg-blue-800 text-white hover:bg-blue-900 disabled:opacity-40 transition shadow-sm"
           >
             <Send className="w-4 h-4" />
           </button>

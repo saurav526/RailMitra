@@ -1,4 +1,5 @@
 ﻿import { useState } from "react";
+import { useSearchParams } from "react-router-dom";
 import { useQuery } from "@tanstack/react-query";
 import { Search } from "lucide-react";
 import { api } from "../api/client.js";
@@ -18,9 +19,13 @@ function fmtTime(iso) {
 }
 
 export default function StationBoard() {
+  const [params, setParams] = useSearchParams();
+  const initialStation = (params.get("station") || "PUNE").toUpperCase();
   const [searchText, setSearchText] = useState("");
-  const [selectedCode, setSelectedCode] = useState("PUNE");
+  const [selectedCode, setSelectedCode] = useState(initialStation);
   const t = useStrings();
+
+  const quickStations = ["PUNE", "CSMT", "BCT", "NDLS", "HWH", "SBC"];
 
   const searchQuery = useQuery({
     queryKey: ["station-search", searchText],
@@ -36,9 +41,9 @@ export default function StationBoard() {
   });
 
   return (
-    <div className="max-w-2xl mx-auto space-y-3 pb-16">
-      <div className="relative">
-        <div className="flex items-center bg-white border border-slate-300 rounded-lg px-3 py-2 gap-2">
+    <div className="max-w-4xl mx-auto space-y-3 pb-16">
+      <div className="bg-white/95 backdrop-blur-md border border-slate-200/90 rounded-2xl p-3.5 shadow-sm space-y-2.5 relative">
+        <div className="flex items-center bg-white border border-slate-300 rounded-xl px-3.5 py-2 gap-2">
           <Search className="w-4 h-4 text-slate-400" />
           <input
             type="text"
@@ -48,14 +53,35 @@ export default function StationBoard() {
             className="flex-1 text-sm focus:outline-none"
           />
         </div>
+        <div className="flex items-center gap-1.5 flex-wrap text-[11px]">
+          <span className="text-slate-500">Major hubs:</span>
+          {quickStations.map((code) => (
+            <button
+              key={code}
+              type="button"
+              onClick={() => {
+                setSelectedCode(code);
+                setParams({ station: code });
+              }}
+              className={`px-2.5 py-0.5 rounded-full font-mono border transition ${
+                selectedCode === code
+                  ? "bg-blue-900 text-white border-blue-900"
+                  : "bg-slate-50 text-slate-700 border-slate-200 hover:bg-blue-50"
+              }`}
+            >
+              {code}
+            </button>
+          ))}
+        </div>
         {searchQuery.data && searchQuery.data.length > 0 && searchText.trim().length >= 2 && (
-          <ul className="absolute z-10 w-full mt-1 bg-white border border-slate-200 rounded-lg shadow-lg divide-y divide-slate-100">
+          <ul className="absolute left-0 right-0 z-10 mt-1 bg-white border border-slate-200 rounded-xl shadow-lg divide-y divide-slate-100">
             {searchQuery.data.map((m) => (
               <li key={m.station.code}>
                 <button
                   type="button"
                   onClick={() => {
                     setSelectedCode(m.station.code);
+                    setParams({ station: m.station.code });
                     setSearchText("");
                   }}
                   className="w-full text-left px-3 py-2 text-sm hover:bg-blue-50 flex justify-between"

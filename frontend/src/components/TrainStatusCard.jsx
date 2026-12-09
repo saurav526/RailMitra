@@ -34,7 +34,7 @@ export default function TrainStatusCard({ card, compact = false }) {
   const pct = Math.max(0, Math.min(100, Number(card.progress_percent || 0)));
 
   return (
-    <div className="bg-white border border-slate-200 rounded-xl p-3.5 shadow-sm space-y-2.5 text-slate-800">
+    <div className="bg-white/95 backdrop-blur-md border border-slate-200/90 rounded-2xl p-4 shadow-sm space-y-3 text-slate-800">
       <div className="flex items-start justify-between gap-2">
         <div className="flex items-center gap-2 min-w-0">
           <Train className="w-4 h-4 text-blue-800 shrink-0" />
