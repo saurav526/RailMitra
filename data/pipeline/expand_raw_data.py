@@ -99,15 +99,14 @@ def add_stations_batch(source_dir: Path, batch_num: int, limit: int, no_commit: 
     for feat in stations_geo.get("features", []):
         props = feat.get("properties") or {}
         geom = feat.get("geometry") or {}
-        coords = geom.get("coordinates") or [None, None]
+        coords = geom.get("coordinates") or []
         code = (props.get("code") or "").strip().upper()
         name = (props.get("name") or "").strip()
 
         if not code or not name or code in existing_codes:
             continue
-        lon, lat = coords[0], coords[1]
-        if lat is None or lon is None:
-            continue
+        lon = coords[0] if len(coords) > 0 else None
+        lat = coords[1] if len(coords) > 1 else None
 
         existing_codes.add(code)
         is_jn = "JN" in name.upper() or "JUNCTION" in name.upper()
@@ -119,8 +118,8 @@ def add_stations_batch(source_dir: Path, batch_num: int, limit: int, no_commit: 
                 "name_mr": name,
                 "state": (props.get("state") or "Unknown").strip(),
                 "zone": (props.get("zone") or "IR").strip(),
-                "latitude": f"{float(lat):.4f}",
-                "longitude": f"{float(lon):.4f}",
+                "latitude": f"{float(lat):.4f}" if lat is not None else "",
+                "longitude": f"{float(lon):.4f}" if lon is not None else "",
                 "is_junction": "true" if is_jn else "false",
             }
         )
