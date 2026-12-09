@@ -50,8 +50,8 @@ def build_route_graph(
             name=str(stn["name"]),
             state=str(stn["state"]),
             zone=str(stn["zone"]),
-            latitude=float(stn["latitude"]),
-            longitude=float(stn["longitude"]),
+            latitude=None if pd.isna(stn["latitude"]) else float(stn["latitude"]),
+            longitude=None if pd.isna(stn["longitude"]) else float(stn["longitude"]),
         )
 
     trains_meta = trains_df.set_index("number").to_dict(orient="index")
