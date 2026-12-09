@@ -313,7 +313,11 @@ async def get_train_location_service(
     coords: dict[str, tuple[float, float]] = {}
     if codes:
         rows = (await db.scalars(select(Station).where(Station.code.in_(codes)))).all()
-        coords = {s.code: (s.latitude, s.longitude) for s in rows}
+        coords = {
+            s.code: (s.latitude, s.longitude)
+            for s in rows
+            if s.latitude is not None and s.longitude is not None
+        }
     return estimate_train_location(detail, coords)
 
 
