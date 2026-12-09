@@ -2,6 +2,7 @@
 
 import re
 import time
+import time
 from typing import Any
 
 from sqlalchemy.ext.asyncio import AsyncSession
@@ -41,6 +42,27 @@ from app.utils.logger import get_logger
 from app.utils.pii import scrub_pii
 
 logger = get_logger(__name__)
+
+_CATALOG_CACHE: dict[str, tuple[float, EntityCatalog]] = {}
+_CATALOG_TTL_SECONDS = 120.0
+
+
+async def _get_cached_catalog(db: AsyncSession) -> EntityCatalog:
+    """Cache EntityCatalog briefly per DB URL to avoid reloading all tables per chat turn."""
+    bind = None
+    if hasattr(db, "get_bind"):
+        bind = db.get_bind()
+    elif hasattr(db, "_sync") and hasattr(db._sync, "get_bind"):
+        bind = db._sync.get_bind()
+    url_key = str(getattr(bind, "url", id(bind) if bind is not None else "default"))
+    now = time.monotonic()
+    cached = _CATALOG_CACHE.get(url_key)
+    if cached is not None and (now - cached[0]) < _CATALOG_TTL_SECONDS:
+        return cached[1]
+    loaded = await EntityCatalog.load_from_db(db)
+    if loaded.trains_by_number:
+        _CATALOG_CACHE[url_key] = (now, loaded)
+    return loaded
 
 _CONTROL_CHARS_RE = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f\x7f]")
 
@@ -118,7 +140,7 @@ class ChatEngine:
         clf_text = prepare_for_classifier(masked_text)
 
         # 5. Load catalog, extract entities & classify intent
-        entity_catalog = catalog or await EntityCatalog.load_from_db(db)
+        entity_catalog = catalog or await _get_cached_catalog(db)
         entities = extract_entities(masked_text, norm_text, entity_catalog)
         if pii_data.get("pnr"):
             entities.pnr = pii_data["pnr"][0]

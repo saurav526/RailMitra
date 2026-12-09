@@ -21,6 +21,9 @@ def get_redis_client() -> Redis:
             max_connections=20,
             encoding="utf-8",
             decode_responses=True,
+            socket_connect_timeout=0.3,
+            socket_timeout=0.5,
+            retry_on_timeout=False,
         )
         _redis_client = Redis(connection_pool=_redis_pool)
     return _redis_client
