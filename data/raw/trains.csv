@@ -1049,7 +1049,7 @@ number,name,name_hi,type,source_code,destination_code,runs_on,classes_available,
 15002,Rapti Ganga Express,Rapti Ganga Express,Exp,DDN,MFP,1111111,2A|3A|SL,46.2
 15005,Rapti Ganga Express,Rapti Ganga Express,Exp,GKP,DDN,1111111,2A|3A|SL,48.4
 15006,Rapti Ganga Express,Rapti Ganga Express,Exp,DDN,GKP,1111111,2A|3A|SL,49.4
-15009,Chitrakoot Express,Chitrakoot Express,Exp,LJN,JBP,1111111,2A|3A|SL,41.1
+15009,Chitrakoot Express,Chitrakoot Express,Exp,LJN,ADTL,1111111,2A|3A|SL,41.1
 15010,Chitrakoot Express,Chitrakoot Express,Exp,JBP,LJN,1111111,2A|3A|SL,45.4
 15013,Ranikhet Express,Ranikhet Express,Exp,DLI,KGM,1111111,1A|2A|3A|SL,42.8
 15014,Ranikhet Express,Ranikhet Express,Exp,KGM,DLI,1111111,1A|2A|3A|SL,38.3
@@ -1314,14 +1314,14 @@ number,name,name_hi,type,source_code,destination_code,runs_on,classes_available,
 18102,Jammu-Rourkela Express,Jammu-Rourkela Express,Exp,JAT,ROU,1111111,2A|3A|SL,45.4
 18105,Rourkela-Bhubaneswar InterCity,Rourkela-Bhubaneswar InterCity,Exp,ROU,BBS,1111111,3A|CC,55.9
 18106,Bhubaneswar-Rourkela InterCity,Bhubaneswar-Rourkela InterCity,Exp,BBS,ROU,1111111,3A|CC,52.9
-18190,Allapuzha Dhanbad Slip Express,Allapuzha Dhanbad Slip Express,Exp,ROU,TATA,1111111,2A|3A|SL,55.9
+18190,Allapuzha Dhanbad Slip Express,Allapuzha Dhanbad Slip Express,Exp,ALLP,TATA,1111111,2A|3A|SL,55.9
 18208,Jaipur Durg Express,Jaipur Durg Express,Exp,JP,DURG,1111111,2A|3A|SL,51.4
 18236,Bilaspur Express Cum Passenger,Bilaspur Express Cum Passenger,Exp,BSP,BPL,1111111,SL|FC,32.8
 18240,Nagpur Bilaspur Express,Nagpur Bilaspur Express,Exp,NGP,BSP,1111111,2A|3A|SL,53.7
 18301,Rayagada Express,Rayagada Express,Exp,SBP,RGDA,1111111,CC,47.1
 12380,Amritsar - Sealdah Superfast Express,Amritsar - Sealdah Superfast Express,SF,ASR,SDAH,1111111,2A|3A|SL,61.9
 12663,Howrah-Tiruchirappalli Express,Howrah-Tiruchirappalli Express,SF,HWH,TPJ,1111111,2A|3A|SL,55.9
-15901,BENGALURU - NEW TINSUKIA Weekly Exp,BENGALURU - NEW TINSUKIA Weekly Exp,Exp,SBC,NTSK,1111111,2A|3A|SL,52.4
+15901,BENGALURU - NEW TINSUKIA Weekly Exp,BENGALURU - NEW TINSUKIA Weekly Exp,Exp,SBC,DBRG,1111111,2A|3A|SL,52.4
 16515,Yesvantpur - Karwar Express,Yesvantpur - Karwar Express,Exp,YPR,KAWR,1111111,CC,51.2
 17038,BIKANER - SECUNDERABAD Express,BIKANER - SECUNDERABAD Express,Exp,BKN,SC,1111111,2A|3A|SL,51.3
 17310,VASCO DA GAMA - YESVANTPUR Exp,VASCO DA GAMA - YESVANTPUR Exp,Exp,VSG,YPR,1111111,2A|3A|SL,47.7
@@ -2225,7 +2225,7 @@ number,name,name_hi,type,source_code,destination_code,runs_on,classes_available,
 12164,DADAR - CHENNAI EGMORE SF Exp,DADAR - CHENNAI EGMORE SF Exp,Express,MS,DR,1111111,1A|2A|3A|SL,55.0
 12319,KOLKATA CHITPUR - AGRA CANTT SF Exp,KOLKATA CHITPUR - AGRA CANTT SF Exp,SF,KOAA,AGC,1111111,2A|3A|SL,61.5
 12407,NEW JALPAIGURI - AMRITSAR Karmabhoomi Exp,NEW JALPAIGURI - AMRITSAR Karmabhoomi Exp,SF,NJP,ASR,1111111,SL|3A,55.0
-12495,BIKANER - KOLKATA CHITPUR Pratap Exp,BIKANER - KOLKATA CHITPUR Pratap Exp,SF,BKN,KOAA,1111111,2A|3A|SL,59.0
+12495,BIKANER - KOLKATA CHITPUR Pratap Exp,BIKANER - KOLKATA CHITPUR Pratap Exp,SF,BKN,BWN,1111111,2A|3A|SL,59.0
 12513,SECUNDERABAD - GUWAHATI Exp,SECUNDERABAD - GUWAHATI Exp,SF,SC,GHY,1111111,2A|3A|SL,55.1
 12591,GORAKHPUR - YESVANTPUR SF Exp,GORAKHPUR - YESVANTPUR SF Exp,SF,GKP,YPR,1111111,2A|3A|SL,55.3
 12624,Tiruvananthapuram Chennai SF Mail,Tiruvananthapuram Chennai SF Mail,SF,TVC,MAS,1111111,1A|2A|3A|SL,55.4
