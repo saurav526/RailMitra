@@ -50,8 +50,8 @@ export const api = {
   /** @param {string} trainNo */
   getTrainRoute: (trainNo) => request(`/trains/${encodeURIComponent(trainNo)}/route`),
 
-  /** @param {number} [limit=200] */
-  listTrains: (limit = 200) => request(`/trains?limit=${limit}`),
+  /** @param {number} [limit=500] */
+  listTrains: (limit = 500) => request(`/trains?limit=${limit}`),
 
   /** @param {boolean} [junctionsOnly=false] */
   listStations: (junctionsOnly = false) =>

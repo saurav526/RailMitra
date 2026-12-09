@@ -233,3 +233,40 @@ number,name,name_hi,type,source_code,destination_code,runs_on,classes_available,
 12798,Tirupati Kacheguda Venkatadri Express,तिरुपति काचीगुडा वेंकटाद्रि एक्सप्रेस,Superfast,TPTY,KCG,1111111,1A|2A|3A|SL,56.0
 12909,Bandra Terminus Hazrat Nizamuddin Garib Rath Express,बांद्रा टर्मिनस निजामुद्दीन गरीब रथ एक्सप्रेस,Garib Rath,BDTS,NZM,0101010,3A,83.0
 12910,Hazrat Nizamuddin Bandra Terminus Garib Rath Express,निजामुद्दीन बांद्रा टर्मिनस गरीब रथ एक्सप्रेस,Garib Rath,NZM,BDTS,0010101,3A,83.0
+12142,Patliputra LTT Superfast Express,पाटलिपुत्र एलटीटी सुपरफास्ट एक्सप्रेस,Superfast,PPTA,LTT,1111111,1A|2A|3A|SL|2S,62.0
+12150,Danapur Pune Superfast Express,दानापुर पुणे सुपरफास्ट एक्सप्रेस,Superfast,DNR,PUNE,1111111,2A|3A|SL|2S,60.0
+12296,Sanghamitra Superfast Express,संघमित्रा सुपरफास्ट एक्सप्रेस,Superfast,DNR,SBC,1111111,2A|3A|SL|2S,61.0
+12577,Bagmati Express,बागमती एक्सप्रेस,Superfast,DBG,MYS,0100000,2A|3A|SL|2S,58.0
+22644,Patna Ernakulam Superfast Express,पटना एर्नाकुलम सुपरफास्ट एक्सप्रेस,Superfast,PNBE,ERS,0001100,2A|3A|SL|2S,59.0
+12521,Barauni Ernakulam Raptisagar Express,बरौनी एर्नाकुलम राप्तीसागर एक्सप्रेस,Superfast,BJU,MAS,1000000,2A|3A|SL|2S,57.0
+12792,Danapur Secunderabad Superfast Express,दानापुर सिकंदराबाद सुपरफास्ट एक्सप्रेस,Superfast,DNR,SC,1111111,2A|3A|SL|2S,60.0
+17008,Darbhanga Secunderabad Express,दरभंगा सिकंदराबाद एक्सप्रेस,Express,DBG,SC,0100100,2A|3A|SL|2S,54.0
+18626,Hatia Patna Vijayawada Link Express,पटना विजयवाड़ा एक्सप्रेस,Express,PNBE,BZA,1111111,2A|3A|SL|2S,55.0
+12948,Azimabad Superfast Express,अजीमाबाद सुपरफास्ट एक्सप्रेस,Superfast,PNBE,ADI,0010100,2A|3A|SL|2S,61.0
+19038,Avadh Express,अवध एक्सप्रेस,Express,BJU,BDTS,1111111,2A|3A|SL|2S,52.0
+12742,Patna Vasco Da Gama Superfast Express,पटना वास्को द गामा सुपरफास्ट एक्सप्रेस,Superfast,PNBE,VSG,0000010,2A|3A|SL|2S,59.0
+13237,Patna Kota Express,पटना कोटा एक्सप्रेस,Express,PNBE,KOTA,0100011,2A|3A|SL|2S,53.0
+19602,New Jalpaiguri Udaipur City Weekly Express,न्यू जलपाईगुड़ी उदयपुर सिटी एक्सप्रेस,Express,KNE,UDZ,1000000,2A|3A|SL|2S,55.0
+19314,Patna Indore Express,पटना इंदौर एक्सप्रेस,Express,PNBE,INDB,0010100,2A|3A|SL|2S,55.0
+13288,South Bihar Express,दक्षिण बिहार एक्सप्रेस,Express,ARA,DURG,1111111,2A|3A|SL|2S,51.0
+18419,Jaynagar Puri Express,जयनगर पुरी एक्सप्रेस,Express,JYG,PURI,0001000,2A|3A|SL|2S,52.0
+15211,Jananayak Express,जननायक एक्सप्रेस,Express,DBG,ASR,1111111,SL|2S,50.0
+15707,Amrapali Express,आम्रपाली एक्सप्रेस,Express,KIR,ASR,1111111,2A|3A|SL|2S,53.0
+12311,Gaya Chandigarh Link Netaji Express,गया चंडीगढ़ नेताजी एक्सप्रेस,Superfast,GAYA,CDG,1111111,1A|2A|3A|SL|2S,58.0
+14673,Shaheed Express via Ambala,शहीद एक्सप्रेस,Express,JYG,UMB,1010110,2A|3A|SL|2S,52.0
+12355,Archana Express,अर्चना एक्सप्रेस,Superfast,PNBE,JAT,0100010,2A|3A|SL|2S,60.0
+15655,Kamakhya Shri Mata Vaishno Devi Katra Express,कामाख्या कटरा एक्सप्रेस,Express,KIR,SVDK,0000001,2A|3A|SL|2S,54.0
+13019,Bagh Express,बाघ एक्सप्रेस,Express,BJU,KGM,1111111,2A|3A|SL|2S,48.0
+12369,Kumbh Express,कुंभ एक्सप्रेस,Superfast,PNBE,DDN,1101101,1A|2A|3A|SL|2S,59.0
+12391,Shramjeevi Superfast Express,श्रमजीवी सुपरफास्ट एक्सप्रेस,Superfast,RJPB,NDLS,1111111,1A|2A|3A|SL|2S,62.0
+15027,Maurya Express,मौर्य एक्सप्रेस,Express,SHC,GKP,1111111,2A|3A|SL|2S,49.0
+12397,Mahabodhi Express,महाबोधि एक्सप्रेस,Superfast,GAYA,NDLS,1111111,1A|2A|3A|SL|2S,63.0
+12505,North East Express,नॉर्थ ईस्ट एक्सप्रेस,Superfast,PPTA,KYQ,1111111,2A|3A|SL|2S,60.0
+15658,Brahmaputra Mail,ब्रह्मपुत्र मेल,Express,PNBE,DBRG,1111111,2A|3A|SL|2S,53.0
+14019,Tripura Sundari Express via Katihar,त्रिपुरा सुंदरी एक्सप्रेस,Express,PPTA,AGTL,0001000,2A|3A|SL|2S,54.0
+20503,Patliputra Dimapur Rajdhani Link,पाटलिपुत्र दीमापुर राजधानी,Rajdhani,PPTA,DMV,1111111,1A|2A|3A,76.0
+12368,Vikramshila Express,विक्रमशिला एक्सप्रेस,Superfast,BGP,ANVT,1111111,1A|2A|3A|SL|2S,62.0
+13106,Ballia Sealdah Express via Chhapra,बलिया सियालदह एक्सप्रेस,Express,CPR,SDAH,1111111,2A|3A|SL|2S,50.0
+22349,Patna Ranchi Vande Bharat Express,पटना रांची वंदे भारत एक्सप्रेस,Vande Bharat,PNBE,RNC,1101111,CC|EC,74.0
+18184,Buxar Tatanagar Superfast Express,बक्सर टाटानगर सुपरफास्ट एक्सप्रेस,Superfast,BXR,TATA,1111111,CC|2S,55.0
+12362,Patna Howrah Superfast Express,पटना हावड़ा सुपरफास्ट एक्सप्रेस,Superfast,PNBE,HWH,1111111,2A|3A|SL|2S,62.0

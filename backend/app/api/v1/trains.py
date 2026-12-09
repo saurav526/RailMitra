@@ -35,7 +35,7 @@ router = APIRouter(prefix="/trains", tags=["trains"])
 
 @router.get("", response_model=list[TrainOut], summary="List all trains")
 async def list_trains_endpoint(
-    limit: int = Query(200, ge=1, le=500),
+    limit: int = Query(500, ge=1, le=1000),
     offset: int = Query(0, ge=0),
     db: AsyncSession = Depends(get_db),
 ) -> list[TrainOut]:

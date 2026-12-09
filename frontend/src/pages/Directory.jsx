@@ -147,7 +147,7 @@ export default function Directory() {
     error: trainsError,
   } = useQuery({
     queryKey: ["all-trains"],
-    queryFn: () => api.listTrains(200),
+    queryFn: () => api.listTrains(500),
     staleTime: 5 * 60_000,
   });
 
