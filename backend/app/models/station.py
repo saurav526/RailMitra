@@ -17,8 +17,8 @@ class Station(Base):
     name_mr: Mapped[str | None] = mapped_column(String(120), nullable=True)
     state: Mapped[str] = mapped_column(String(60), nullable=False, index=True)
     zone: Mapped[str] = mapped_column(String(16), nullable=False, index=True)
-    latitude: Mapped[float] = mapped_column(Float, nullable=False)
-    longitude: Mapped[float] = mapped_column(Float, nullable=False)
+    latitude: Mapped[float | None] = mapped_column(Float, nullable=True)
+    longitude: Mapped[float | None] = mapped_column(Float, nullable=True)
     is_junction: Mapped[bool] = mapped_column(Boolean, nullable=False, default=False)
 
     aliases: Mapped[list["StationAlias"]] = relationship(
