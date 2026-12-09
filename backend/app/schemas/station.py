@@ -41,8 +41,8 @@ class StationOut(BaseModel):
     name_mr: str | None = None
     state: str
     zone: str
-    latitude: float
-    longitude: float
+    latitude: float | None
+    longitude: float | None
     is_junction: bool
 
 
