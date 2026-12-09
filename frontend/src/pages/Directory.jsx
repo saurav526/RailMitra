@@ -141,6 +141,16 @@ export default function Directory() {
   const [junctionsOnly, setJunctionsOnly] = useState(false);
   const [zoneFilter, setZoneFilter] = useState("ALL");
 
+  const [fromStn, setFromStn] = useState("PNBE");
+  const [toStn, setToStn] = useState("NDLS");
+  const [betweenSearch, setBetweenSearch] = useState({ from: "PNBE", to: "NDLS" });
+
+  const betweenQuery = useQuery({
+    queryKey: ["trains-between", betweenSearch.from, betweenSearch.to],
+    queryFn: () => api.getTrainsBetween(betweenSearch.from, betweenSearch.to),
+    enabled: activeTab === "between" && Boolean(betweenSearch.from && betweenSearch.to),
+  });
+
   const {
     data: trains = [],
     isLoading: trainsLoading,
@@ -249,7 +259,7 @@ export default function Directory() {
         </div>
 
         {/* Sub-navigation Tabs */}
-        <div className="flex gap-2 mt-4 pt-3 border-t border-slate-200/80">
+        <div className="flex flex-wrap gap-2 mt-4 pt-3 border-t border-slate-200/80">
           <button
             type="button"
             onClick={() => setActiveTab("trains")}
@@ -261,6 +271,18 @@ export default function Directory() {
           >
             <Train className="w-3.5 h-3.5" />
             All Trains &amp; Routes ({filteredTrains.length})
+          </button>
+          <button
+            type="button"
+            onClick={() => setActiveTab("between")}
+            className={`inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-semibold transition ${
+              activeTab === "between"
+                ? "bg-blue-900 text-white shadow-sm"
+                : "bg-slate-100 text-slate-700 hover:bg-slate-200"
+            }`}
+          >
+            <RouteIcon className="w-3.5 h-3.5" />
+            Find Trains (From → To)
           </button>
           <button
             type="button"
@@ -422,6 +444,111 @@ export default function Directory() {
                 </div>
               );
             })}
+          </div>
+        </div>
+      )}
+
+      {/* FIND TRAINS BETWEEN STATIONS TAB */}
+      {activeTab === "between" && (
+        <div className="space-y-3">
+          <form
+            onSubmit={(e) => {
+              e.preventDefault();
+              if (fromStn.trim() && toStn.trim()) {
+                setBetweenSearch({ from: fromStn.trim(), to: toStn.trim() });
+              }
+            }}
+            className="bg-white/95 backdrop-blur-md border border-slate-200 rounded-2xl p-3.5 shadow-sm space-y-2.5"
+          >
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
+              <input
+                type="text"
+                value={fromStn}
+                onChange={(e) => setFromStn(e.target.value)}
+                placeholder="From (e.g. PNBE, Patna, PUNE)"
+                className="px-3 py-2 rounded-xl border border-slate-200 text-sm bg-white"
+              />
+              <input
+                type="text"
+                value={toStn}
+                onChange={(e) => setToStn(e.target.value)}
+                placeholder="To (e.g. NDLS, LTT, SBC)"
+                className="px-3 py-2 rounded-xl border border-slate-200 text-sm bg-white"
+              />
+              <button
+                type="submit"
+                className="px-4 py-2 rounded-xl bg-blue-900 text-white text-sm font-semibold hover:bg-blue-950 transition"
+              >
+                Find Trains
+              </button>
+            </div>
+            <div className="flex flex-wrap items-center gap-1.5 text-[11px]">
+              <span className="text-slate-500">Popular routes:</span>
+              {[
+                ["PNBE", "NDLS", "Patna → Delhi"],
+                ["PPTA", "LTT", "Patna → Mumbai"],
+                ["DNR", "PUNE", "Patna → Pune"],
+                ["DNR", "SBC", "Patna → Bengaluru"],
+                ["PUNE", "NDLS", "Pune → Delhi"],
+              ].map(([f, t, label]) => (
+                <button
+                  key={label}
+                  type="button"
+                  onClick={() => {
+                    setFromStn(f);
+                    setToStn(t);
+                    setBetweenSearch({ from: f, to: t });
+                  }}
+                  className="px-2.5 py-0.5 rounded-full bg-slate-100 hover:bg-blue-50 text-slate-700 border border-slate-200 font-medium"
+                >
+                  {label}
+                </button>
+              ))}
+            </div>
+          </form>
+
+          {betweenQuery.isLoading && (
+            <div className="bg-white/95 rounded-2xl p-6 text-center text-sm text-slate-500 border border-slate-200">
+              Searching direct trains...
+            </div>
+          )}
+
+          {betweenQuery.data && betweenQuery.data.length === 0 && (
+            <div className="bg-white/95 rounded-2xl p-6 text-center text-sm text-slate-500 border border-slate-200">
+              No direct trains found between {betweenSearch.from} and {betweenSearch.to}.
+            </div>
+          )}
+
+          <div className="space-y-2">
+            {(betweenQuery.data || []).map((item) => (
+              <div
+                key={`${item.train.number}-${item.from_station_code}-${item.to_station_code}`}
+                className="bg-white/95 backdrop-blur-md border border-slate-200 rounded-2xl p-3.5 shadow-sm flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2"
+              >
+                <div>
+                  <div className="flex items-center gap-2 flex-wrap">
+                    <span className="font-mono text-xs font-bold px-2 py-0.5 rounded bg-blue-900 text-white">
+                      {item.train.number}
+                    </span>
+                    <span className="font-semibold text-sm text-slate-900">{item.train.name}</span>
+                    <span className="text-[10px] px-2 py-0.5 rounded-full bg-slate-100 text-slate-700 font-semibold">
+                      {item.train.type}
+                    </span>
+                  </div>
+                  <div className="text-xs text-slate-600 mt-1">
+                    <strong>{item.from_station_code}</strong> ({formatTime(item.departure_time)}) →{" "}
+                    <strong>{item.to_station_code}</strong> ({formatTime(item.arrival_time)}) •{" "}
+                    {Math.round(item.distance_km)} km
+                  </div>
+                </div>
+                <Link
+                  to={`/track?train=${item.train.number}`}
+                  className="shrink-0 px-3 py-1.5 rounded-xl bg-slate-900 text-white text-xs font-semibold hover:bg-slate-800 text-center"
+                >
+                  Track Live →
+                </Link>
+              </div>
+            ))}
           </div>
         </div>
       )}
