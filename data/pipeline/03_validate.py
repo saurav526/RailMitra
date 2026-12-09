@@ -76,11 +76,21 @@ def validate_dataframes(
         errors.append(f"Duplicate train numbers: {sorted(set(dup_trains))}")
 
     # 2. India lat/lon bounding box
+    has_latitude = stations_df["latitude"].notna()
+    has_longitude = stations_df["longitude"].notna()
+    partial_geo = stations_df[has_latitude != has_longitude]
+    for _, row in partial_geo.iterrows():
+        errors.append(f"Station {row['code']} must have both coordinates or neither")
+
+    has_coordinates = has_latitude & has_longitude
     bad_geo = stations_df[
-        (stations_df["latitude"] < INDIA_LAT_MIN)
-        | (stations_df["latitude"] > INDIA_LAT_MAX)
-        | (stations_df["longitude"] < INDIA_LON_MIN)
-        | (stations_df["longitude"] > INDIA_LON_MAX)
+        has_coordinates
+        & (
+            (stations_df["latitude"] < INDIA_LAT_MIN)
+            | (stations_df["latitude"] > INDIA_LAT_MAX)
+            | (stations_df["longitude"] < INDIA_LON_MIN)
+            | (stations_df["longitude"] > INDIA_LON_MAX)
+        )
     ]
     for _, row in bad_geo.iterrows():
         errors.append(
