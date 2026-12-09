@@ -507,7 +507,9 @@ export default function Directory() {
                     <span>{stn.state}</span>
                     <span>• Zone: {stn.zone}</span>
                     <span className="font-mono text-[10px] text-slate-400">
-                      ({stn.latitude.toFixed(2)}, {stn.longitude.toFixed(2)})
+                      {stn.latitude != null && stn.longitude != null
+                        ? `(${stn.latitude.toFixed(2)}, ${stn.longitude.toFixed(2)})`
+                        : "Coordinates unavailable"}
                     </span>
                   </div>
                 </div>
