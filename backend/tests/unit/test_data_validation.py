@@ -119,6 +119,26 @@ def test_catches_lat_lon_outside_india() -> None:
     assert any("bounding box" in e.lower() for e in report["errors"])
 
 
+def test_allows_both_station_coordinates_to_be_missing() -> None:
+    stations, trains, schedules = _base_valid_frames()
+    stations.loc[0, ["latitude", "longitude"]] = [float("nan"), float("nan")]
+
+    report = validate_mod.validate_dataframes(stations, trains, schedules)
+
+    assert report["valid"] is True
+    assert report["error_count"] == 0
+
+
+def test_rejects_station_with_only_one_coordinate() -> None:
+    stations, trains, schedules = _base_valid_frames()
+    stations.loc[0, "latitude"] = float("nan")
+
+    report = validate_mod.validate_dataframes(stations, trains, schedules)
+
+    assert report["valid"] is False
+    assert any("both coordinates or neither" in error for error in report["errors"])
+
+
 def test_allows_valid_overnight_halt() -> None:
     stations, trains, _ = _base_valid_frames()
     stations = pd.concat(
