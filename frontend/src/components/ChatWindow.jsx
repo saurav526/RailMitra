@@ -53,19 +53,44 @@ export default function ChatWindow() {
 
       <div className="flex-1 overflow-y-auto space-y-3 px-1 py-2">
         {messages.length === 0 && (
-          <div className="bg-white/95 backdrop-blur-md border border-slate-200/90 rounded-2xl p-5 text-sm text-slate-600 shadow-sm space-y-2.5">
-            <div className="flex items-center justify-between gap-2 flex-wrap">
-              <p className="font-bold text-base text-slate-900">
-                {t.appTitle} — {t.subtitle}
-              </p>
-              <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-blue-50 border border-blue-200 text-[10px] font-semibold text-blue-800">
+          <div className="bg-white/95 backdrop-blur-md border border-slate-200/90 rounded-2xl p-5 text-sm text-slate-600 shadow-md shadow-slate-900/5 space-y-4">
+            <div className="flex items-start justify-between gap-2 flex-wrap">
+              <div>
+                <p className="font-bold text-lg text-slate-900 tracking-tight">
+                  {t.appTitle} — {t.subtitle}
+                </p>
+                <p className="text-xs text-slate-600 mt-1 leading-relaxed">
+                  Ask about live running status, delays, expected platforms, or trains between
+                  stations. Grounded strictly in RailMitra&apos;s verified schedule &amp; live feed.
+                </p>
+              </div>
+              <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-blue-50 border border-blue-200 text-[10px] font-semibold text-blue-800">
                 EN • हिंदी • मराठी • Hinglish
               </span>
             </div>
-            <p className="text-xs text-slate-600 leading-relaxed">
-              Ask about live running status, delays, expected platforms, or trains between stations.
-              Grounded strictly in RailMitra&apos;s verified schedule &amp; live status feed.
-            </p>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+              {[
+                { label: "Live Running Status", query: "Where is 12951 now?" },
+                { label: "Hinglish Delay Check", query: "Mumbai Rajdhani kitni late hai?" },
+                { label: "Platform Enquiry", query: "Which platform will 12627 come at Pune?" },
+                { label: "Trains Between Stations", query: "Trains from Pune to Delhi tomorrow" },
+              ].map((item) => (
+                <button
+                  key={item.query}
+                  type="button"
+                  onClick={() => sendMessage(item.query)}
+                  className="text-left p-3 rounded-xl border border-slate-200/90 bg-slate-50/70 hover:bg-blue-50/80 hover:border-blue-300 transition group"
+                >
+                  <div className="text-[10px] font-semibold uppercase tracking-wider text-blue-700">
+                    {item.label}
+                  </div>
+                  <div className="text-xs font-medium text-slate-800 mt-0.5 group-hover:text-blue-950">
+                    &ldquo;{item.query}&rdquo;
+                  </div>
+                </button>
+              ))}
+            </div>
           </div>
         )}
 
