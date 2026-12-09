@@ -46,6 +46,12 @@ def _parse_time(val: object) -> time | None:
     return time(hour=int(hh), minute=int(mm))
 
 
+def _parse_optional_float(val: object) -> float | None:
+    if val is None or pd.isna(val):
+        return None
+    return float(val)
+
+
 def load_to_db(
     processed_dir: Path = DEFAULT_PROCESSED_DIR,
     db_url: str | None = None,
@@ -95,8 +101,8 @@ def load_to_db(
                         name_mr=str(row["name_mr"]),
                         state=str(row["state"]),
                         zone=str(row["zone"]),
-                        latitude=float(row["latitude"]),
-                        longitude=float(row["longitude"]),
+                        latitude=_parse_optional_float(row["latitude"]),
+                        longitude=_parse_optional_float(row["longitude"]),
                         is_junction=bool(row["is_junction"]),
                     )
                 )
@@ -107,8 +113,8 @@ def load_to_db(
                 obj.name_mr = str(row["name_mr"])
                 obj.state = str(row["state"])
                 obj.zone = str(row["zone"])
-                obj.latitude = float(row["latitude"])
-                obj.longitude = float(row["longitude"])
+                obj.latitude = _parse_optional_float(row["latitude"])
+                obj.longitude = _parse_optional_float(row["longitude"])
                 obj.is_junction = bool(row["is_junction"])
                 counts["stations"]["updated"] += 1
         session.flush()
