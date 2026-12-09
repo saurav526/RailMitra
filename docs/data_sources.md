@@ -9,4 +9,6 @@ Indian Railways does **not** offer a documented public live-status API.
   3. `ProviderChain` (`PROVIDER_CHAIN=thirdparty,mock`): Falls through on `ProviderUnavailable` or `RateLimited` and serves stale Redis cache if all providers are down.
 
 ## Static Schedule Data
-Files in `data/raw/` (`stations.csv`, `trains.csv`, `schedules.csv`) are **sample development datasets**. For production, replace them with an officially licensed timetable feed from CRIS / IRCTC or an authorized commercial aggregator.
+The files in `data/raw/` are development/reference datasets, not an authoritative current timetable. `trains.csv` includes 2,088 train records from [DataMeet's Indian Railways dataset](https://github.com/datameet/railways). Its README describes the data gathering in 2016 and lists a CC0 license. These records are historical; fields not provided by the source, including operating days and Hindi names, use development defaults. The other raw records and schedule details are sample data and may contain approximations.
+
+For production, replace these files with a current, officially licensed timetable feed from CRIS / IRCTC or an authorized commercial aggregator.
