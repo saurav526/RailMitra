@@ -154,7 +154,7 @@ def add_trains(source_dir: Path, limit: int, no_commit: bool) -> None:
         src = (props.get("from_station_code") or "").strip().upper()
         dst = (props.get("to_station_code") or "").strip().upper()
 
-        if not num or not name or num in existing_train_nums:
+        if not num.isdigit() or not name or num in existing_train_nums:
             continue
         if src not in valid_station_codes or dst not in valid_station_codes:
             continue
