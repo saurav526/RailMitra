@@ -1,6 +1,10 @@
-﻿import { Suspense, lazy, useState } from "react";
+﻿import { Suspense, lazy, useEffect, useState } from "react";
 import { useSearchParams } from "react-router-dom";
+import { useQuery } from "@tanstack/react-query";
 import { MapPin, RefreshCw, Search } from "lucide-react";
+import { api } from "../api/client.js";
+import BoardingProgressTracker from "../components/BoardingProgressTracker.jsx";
+import JourneyTools from "../components/JourneyTools.jsx";
 import RouteTimeline from "../components/RouteTimeline.jsx";
 import TrainStatusCard from "../components/TrainStatusCard.jsx";
 import { useLiveStatus } from "../hooks/useLiveStatus.js";
@@ -14,9 +18,30 @@ export default function TrackTrain() {
   const [input, setInput] = useState(initialTrain);
   const [activeTrain, setActiveTrain] = useState(initialTrain);
   const [showMap, setShowMap] = useState(false);
+  const [boardingCode, setBoardingCode] = useState("");
+  const [destCode, setDestCode] = useState("");
+  const [alarmCode, setAlarmCode] = useState("");
   const t = useStrings();
 
   const { status, isLoading, error, refetch, location } = useLiveStatus(activeTrain, showMap);
+  const { data: trainMeta } = useQuery({
+    queryKey: ["train-meta", activeTrain],
+    queryFn: () => api.getTrainMeta(activeTrain),
+    enabled: Boolean(activeTrain),
+    staleTime: 5 * 60_000,
+  });
+
+  useEffect(() => {
+    const stops = status?.stations || [];
+    if (stops.length >= 2) {
+      setBoardingCode((prev) =>
+        stops.some((s) => s.station_code === prev) ? prev : stops[0].station_code
+      );
+      setDestCode((prev) =>
+        stops.some((s) => s.station_code === prev) ? prev : stops[stops.length - 1].station_code
+      );
+    }
+  }, [status]);
 
   const handleSearch = (e) => {
     e.preventDefault();
@@ -88,11 +113,20 @@ export default function TrackTrain() {
         <>
           <TrainStatusCard card={status} />
 
+          <BoardingProgressTracker
+            status={status}
+            trainMeta={trainMeta}
+            boardingCode={boardingCode}
+            destCode={destCode}
+            onChangeBoarding={setBoardingCode}
+            onChangeDest={setDestCode}
+          />
+
           <div className="flex items-center justify-between gap-2">
             <button
               type="button"
               onClick={() => setShowMap((v) => !v)}
-              className="px-3 py-1.5 rounded-lg bg-white border border-slate-300 text-xs font-medium text-slate-700 flex items-center gap-1.5 hover:bg-slate-50"
+              className="px-3.5 py-2 rounded-xl bg-white/95 border border-slate-200 text-xs font-semibold text-slate-700 flex items-center gap-1.5 hover:bg-blue-50 shadow-sm"
             >
               <MapPin className="w-3.5 h-3.5 text-blue-700" />
               <span>{showMap ? t.hideMap : t.showMap}</span>
@@ -100,7 +134,7 @@ export default function TrackTrain() {
             <button
               type="button"
               onClick={() => refetch()}
-              className="px-3 py-1.5 rounded-lg bg-white border border-slate-300 text-xs font-medium text-slate-700 flex items-center gap-1.5 hover:bg-slate-50"
+              className="px-3.5 py-2 rounded-xl bg-white/95 border border-slate-200 text-xs font-semibold text-slate-700 flex items-center gap-1.5 hover:bg-blue-50 shadow-sm"
             >
               <RefreshCw className="w-3.5 h-3.5" />
               <span>Refresh</span>
@@ -110,7 +144,7 @@ export default function TrackTrain() {
           {showMap && (
             <Suspense
               fallback={
-                <div className="bg-white border border-slate-200 rounded-xl p-6 text-center text-xs text-slate-500">
+                <div className="bg-white/95 border border-slate-200 rounded-2xl p-6 text-center text-xs text-slate-500">
                   Loading map...
                 </div>
               }
@@ -119,7 +153,21 @@ export default function TrackTrain() {
             </Suspense>
           )}
 
-          <RouteTimeline stations={status.stations} />
+          <JourneyTools
+            status={status}
+            trainMeta={trainMeta}
+            alarmCode={alarmCode}
+            onSetAlarm={(code) => setAlarmCode((prev) => (prev === code ? "" : code))}
+          />
+
+          <RouteTimeline
+            stations={status.stations}
+            boardingCode={boardingCode}
+            destCode={destCode}
+            nextStationCode={status.next_station?.code}
+            alarmCode={alarmCode}
+            onSetAlarm={(code) => setAlarmCode((prev) => (prev === code ? "" : code))}
+          />
         </>
       )}
     </div>
