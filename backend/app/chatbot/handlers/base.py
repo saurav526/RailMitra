@@ -18,6 +18,9 @@ class HandlerContext:
     db: AsyncSession
     cache: CacheService
     chain: ProviderChain
+    masked_text: str = ""
+    reply_lang: str = "en"
+    llm_client: Any | None = None
 
 
 @dataclass
