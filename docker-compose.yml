@@ -48,6 +48,7 @@ services:
     volumes:
       - ./backend:/app
       - ./data:/data
+      - ./config:/config
     depends_on:
       postgres:
         condition: service_healthy
@@ -77,6 +78,7 @@ services:
     volumes:
       - ./backend:/app
       - ./data:/data
+      - ./config:/config
     depends_on:
       postgres:
         condition: service_healthy

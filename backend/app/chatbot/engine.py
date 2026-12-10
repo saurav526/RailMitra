@@ -17,6 +17,7 @@ from app.chatbot.handlers.delay_info import DelayInfoHandler
 from app.chatbot.handlers.live_status import LiveStatusHandler
 from app.chatbot.handlers.platform_info import PlatformInfoHandler
 from app.chatbot.handlers.pnr_status import PNRStatusHandler
+from app.chatbot.handlers.rules_kb import RulesKBHandler
 from app.chatbot.handlers.seat_availability import SeatAvailabilityHandler
 from app.chatbot.handlers.smalltalk import SmalltalkHandler
 from app.chatbot.handlers.train_schedule import TrainScheduleHandler
@@ -34,6 +35,11 @@ from app.chatbot.llm.prompts import (
 from app.chatbot.nlu.entity_extractor import EntityCatalog, extract_date, extract_entities
 from app.chatbot.nlu.intent_classifier import IntentClassifier, get_intent_classifier
 from app.chatbot.responses.builder import ResponseBuilder, get_response_builder
+from app.chatbot.safety.detector import (
+    build_emergency_reply,
+    detect_emergency,
+    increment_emergency_metric,
+)
 from app.models.chat_log import ChatLog
 from app.providers.provider_factory import ProviderChain
 from app.schemas.chat import ChatReply, QuickReply
@@ -85,6 +91,7 @@ def _build_handlers() -> dict[str, BaseHandler]:
         "cancellations": CancellationsHandler(),
         "pnr_status": PNRStatusHandler(),
         "seat_availability": SeatAvailabilityHandler(),
+        "rules_question": RulesKBHandler(),
         "greeting": SmalltalkHandler("greeting"),
         "thanks": SmalltalkHandler("thanks"),
         "goodbye": SmalltalkHandler("goodbye"),
@@ -124,8 +131,45 @@ class ChatEngine:
         metrics = get_llm_metrics()
         metrics.total_chat_turns += 1
 
-        # 1. Sanitize & 2. PII scrub
+        # 1. Sanitize
         sanitized = sanitize_message(raw_message)
+
+        # 1a. Emergency & Safety bypass (before PII scrub, language, NLU, LLM, or rate limit)
+        emerg = detect_emergency(sanitized)
+        if emerg.is_emergency:
+            increment_emergency_metric(emerg.category)
+            masked_emerg, _ = scrub_pii(sanitized)
+            reply = build_emergency_reply(
+                sanitized,
+                session_id=session_id,
+                category=emerg.category,
+                language_hint=language_hint,
+            )
+            try:
+                db.add(
+                    ChatLog(
+                        session_id=session_id,
+                        channel=channel,
+                        language=reply.language,
+                        reply_language=reply.language,
+                        code_mixed=False,
+                        user_message=masked_emerg,
+                        bot_response=reply.text,
+                        intent=reply.intent,
+                        confidence=1.0,
+                        latency_ms=int((time.monotonic() - t0) * 1000),
+                        used_llm=False,
+                        is_emergency=True,
+                        emergency_category=emerg.category,
+                        needs_review=True,
+                    )
+                )
+                await db.commit()
+            except Exception as exc:
+                logger.warning("Failed to persist emergency ChatLog: %s", exc)
+            return reply
+
+        # 2. PII scrub
         masked_text, pii_data = scrub_pii(sanitized)
 
         # 3. Language detection, stickiness & 4. Normalization
@@ -206,7 +250,14 @@ class ChatEngine:
             else:
                 state.consecutive_failures = 0
                 handler = self.handlers.get(final_intent, self.handlers["out_of_scope"])
-                ctx = HandlerContext(db=db, cache=cache, chain=chain)
+                ctx = HandlerContext(
+                    db=db,
+                    cache=cache,
+                    chain=chain,
+                    masked_text=masked_text,
+                    reply_lang=reply_lang,
+                    llm_client=self.llm_client,
+                )
                 bot_reply = await handler.handle(decision.entities, state, ctx)
 
                 # Update dialogue memory after successful turn

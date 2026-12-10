@@ -8,6 +8,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 
 from app.api.router import api_router
+from app.chatbot.safety.detector import check_emergency_contacts_freshness
 from app.config import get_settings
 from app.db.redis_client import close_redis_client
 from app.db.session import get_engine
@@ -22,6 +23,7 @@ logger = get_logger(__name__)
 async def lifespan(app: FastAPI) -> AsyncGenerator[None, None]:
     """Manage startup and shutdown lifecycle."""
     logger.info(f"Starting {settings.APP_NAME} v{settings.APP_VERSION} ({settings.APP_ENV})")
+    check_emergency_contacts_freshness()
     yield
     await close_redis_client()
     await get_engine().dispose()

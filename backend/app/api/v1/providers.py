@@ -6,9 +6,11 @@ from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.api.v1.trains import get_cache_service, get_chain
 from app.chatbot.llm.prompts import get_llm_metrics
+from app.chatbot.safety.detector import get_emergency_metrics_snapshot
 from app.config import get_settings
 from app.db.session import get_db
 from app.models.chat_log import ChatLog
+from app.models.kb_gap import KBGap
 from app.providers.provider_factory import ProviderChain
 from app.schemas.chat import ChatLogOut, PaginatedChatLogs
 from app.services.cache_service import CacheService
@@ -93,10 +95,12 @@ async def simulate_outage_endpoint(
     return {"outage_enabled": enabled}
 
 
-@metrics_router.get("/metrics", summary="Expose LLM fallback and chat metrics")
+@metrics_router.get("/metrics", summary="Expose LLM fallback, safety, and chat metrics")
 async def metrics_endpoint() -> dict[str, object]:
-    """Return LLM call counters, fallback rate, and failure counts."""
-    return get_llm_metrics().snapshot()
+    """Return LLM call counters, emergency triggers, fallback rate, and failure counts."""
+    data = get_llm_metrics().snapshot()
+    data.update(get_emergency_metrics_snapshot())
+    return data
 
 
 @admin_logs_router.get(
@@ -135,3 +139,58 @@ async def list_chat_logs_endpoint(
         page=page,
         page_size=page_size,
     )
+
+
+@admin_logs_router.get(
+    "/safety-triggers",
+    response_model=PaginatedChatLogs,
+    dependencies=[Depends(_verify_admin_key)],
+    summary="List emergency/safety trigger logs for human review (90-day retention)",
+)
+async def list_safety_triggers_endpoint(
+    page: int = Query(1, ge=1),
+    page_size: int = Query(20, ge=1, le=100),
+    db: AsyncSession = Depends(get_db),
+) -> PaginatedChatLogs:
+    """Return paginated emergency trigger logs flagged for review."""
+    total = int(
+        (await db.scalar(select(func.count(ChatLog.id)).where(ChatLog.is_emergency.is_(True)))) or 0
+    )
+    stmt = (
+        select(ChatLog)
+        .where(ChatLog.is_emergency.is_(True))
+        .order_by(ChatLog.id.desc())
+        .offset((page - 1) * page_size)
+        .limit(page_size)
+    )
+    rows = (await db.scalars(stmt)).all()
+    return PaginatedChatLogs(
+        items=[ChatLogOut.model_validate(r) for r in rows],
+        total=total,
+        page=page,
+        page_size=page_size,
+    )
+
+
+@admin_logs_router.get(
+    "/kb-gaps",
+    dependencies=[Depends(_verify_admin_key)],
+    summary="List top unanswered rules questions by frequency",
+)
+async def list_kb_gaps_endpoint(
+    limit: int = Query(25, ge=1, le=100),
+    db: AsyncSession = Depends(get_db),
+) -> list[dict[str, object]]:
+    """Return top unanswered KB questions ordered by hit_count."""
+    stmt = select(KBGap).order_by(KBGap.hit_count.desc(), KBGap.id.desc()).limit(limit)
+    rows = (await db.scalars(stmt)).all()
+    return [
+        {
+            "id": r.id,
+            "query_text": r.query_text,
+            "language": r.language,
+            "hit_count": r.hit_count,
+            "last_asked_at": r.last_asked_at.isoformat(),
+        }
+        for r in rows
+    ]
