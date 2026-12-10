@@ -1,0 +1,30 @@
+# Official Indian Railways & National Emergency Contacts
+# Update last_verified after verifying against official government pages.
+last_verified: "2026-12-10"
+review_after_days: 90
+
+contacts:
+  railway_helpline:
+    number: "139"
+    label_en: "Railway Helpline (Press 1 for Medical/Security)"
+    label_hi: "रेलवे हेल्पलाइन (मेडिकल/सुरक्षा के लिए 1 दबाएं)"
+    label_mr: "रेल्वे हेल्पलाईन (वैद्यकीय/सुरक्षेसाठी 1 दाबा)"
+    source_url: "https://railmadad.indianrailways.gov.in"
+  rpf_security:
+    number: "182"
+    label_en: "RPF Security Helpline"
+    label_hi: "RPF सुरक्षा हेल्पलाइन"
+    label_mr: "RPF सुरक्षा हेल्पलाईन"
+    source_url: "https://rpf.indianrailways.gov.in"
+  national_emergency:
+    number: "112"
+    label_en: "National Emergency (Police / Ambulance / Fire)"
+    label_hi: "राष्ट्रीय आपातकाल (पुलिस / एम्बुलेंस / आग)"
+    label_mr: "राष्ट्रीय आपत्कालीन क्रमांक (पोलीस / रुग्णवाहिका / आग)"
+    source_url: "https://112.gov.in"
+  rail_madad:
+    url: "https://railmadad.indianrailways.gov.in"
+    label_en: "Rail Madad Portal"
+    label_hi: "रेल मदद पोर्टल"
+    label_mr: "रेल मदद पोर्टल"
+    source_url: "https://railmadad.indianrailways.gov.in"
