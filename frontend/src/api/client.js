@@ -60,12 +60,12 @@ export const api = {
     return request(`/trains/between?${params.toString()}`);
   },
 
-  /** @param {number} [limit=500] */
-  listTrains: (limit = 500) => request(`/trains?limit=${limit}`),
+  /** @param {number} [limit=3000] */
+  listTrains: (limit = 3000) => request(`/trains?limit=${limit}`),
 
-  /** @param {boolean} [junctionsOnly=false] */
-  listStations: (junctionsOnly = false) =>
-    request(`/stations?junctions_only=${junctionsOnly}&limit=500`),
+  /** @param {boolean} [junctionsOnly=false] @param {number} [limit=7000] */
+  listStations: (junctionsOnly = false, limit = 7000) =>
+    request(`/stations?junctions_only=${junctionsOnly}&limit=${limit}`),
 
   /** @param {string} query */
   searchStations: (query) =>
