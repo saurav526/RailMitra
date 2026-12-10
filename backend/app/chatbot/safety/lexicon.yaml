@@ -1,0 +1,58 @@
+# Deterministic multilingual emergency lexicon & informational exclusions.
+# Runs BEFORE PII scrub, language detection, NLU classifier, and rate limiting.
+
+informational_exclusions:
+  - '\b(fine|penalty|punishment|jail|section\s*141|rules?|policy|guidelines?|act|law)\b.*\b(chain|safety|women|emergency|alarm|helpline)\b'
+  - '\b(chain|safety|women|alarm|helpline)\b.*\b(fine|penalty|punishment|rules?|policy|guidelines?|kya\s+hai|kitna|kitni|kayda|niyam)\b'
+  - '\b(what\s+is|tell\s+me\s+about|explain|how\s+to\s+file)\b.*\b(139|182|112|rail\s*madad|helpline|complaint)\b'
+  - '(जुर्माना|दंड|सजा|नियम|कायदा|कायदे|धारा\s*141|कितना\s*फाइन|किती\s*दंड)'
+  - '(chain\s+pulling\s+fine|alarm\s+chain\s+fine|chain\s+kheenchna|sankali\s+odhle)'
+
+categories:
+  medical:
+    patterns:
+      - '\b(heart\s*attack|cardiac|unconscious|faint(ed|ing)?|labour\s*pain|labor\s*pain|bleeding|choking|seizure|stroke|breathing\s*problem|medical\s*emergency|ambulance|doctor\s*needed|collapsed)\b'
+      - '\b(behosh|behoosh|chakkar|khoon|dil\s*ka\s*daura|sans\s*nahi|tabiyat\s*bahut\s*kharab|mar\s*raha|prasav\s*peeda)\b'
+      - '\b(beshuddh|chakkar\s*yet|raktasrav|shwas\s*ghyayla\s*tras|aajar|harte\s*attack)\b'
+      - '(हार्ट\s*अटैक|हार्ट\s*अटॅक|बेहोश|चक्कर|खून\s*बह|रक्त\s*येत|रक्तस्राव|प्रसूति|प्रसूती\s*वेदना|प्रसव\s*पीड़ा|सांस\s*नहीं|श्वास\s*घ्यायला\s*त्रास|तबीयत\s*खराब|तब्येत\s*खूप\s*खराब|डॉक्टर\s*चाहिए|बेशुद्ध|अस्वस्थ)'
+
+  fire:
+    patterns:
+      - '\b(fire|smoke|burning|flames|short\s*circuit|coach\s*on\s*fire|aag\s*lag|aag\s*lagli|dhua|dhuan|dhoor)\b'
+      - '(आग\s*लग|आग\s*लाग|आग\s*आहे|धुआँ|धुआं|धूर|जल\s*रहा|धमाका)'
+
+  accident:
+    patterns:
+      - '\b(accident|derail(ed|ment)?|crash(ed)?|collision|train\s*palat|patri\s*se\s*utar|apghat|durghatna)\b'
+      - '(दुर्घटना|अपघात|पटरी\s*से\s*उतर|रुळावरून\s*घसर|गाड़ी\s*पलट|गाडी\s*पलट|ट्रेन\s*पलट|टक्कर)'
+
+  harassment:
+    patterns:
+      - '\b(harass(ment|ing|ed)?|molest(ation|ing|ed)?|stalk(ing|ed)?|eve\s*teas(ing|e)|grop(e|ing)|touching\s*me|misbehav(e|ing)|chhedchhad|chedchad|chhedchad|chedkhani|vinaybhang)\b'
+      - '(छेड़छाड़|छेड़खानी|छेडछाड|विनयभंग|तंग\s*कर|गलत\s*तरीके\s*से\s*छू|पीछा\s*कर)'
+
+  theft:
+    patterns:
+      - '\b(theft|stole(n)?|steal(ing)?|snatch(ed|ing)?|robber(y)?|loot(ed)?|pickpocket|bag\s*gayab|phone\s*chori|chori\s*ho|chori\s*zali|lutmar|chheen)\b'
+      - '(चोरी\s*हो|चोरी\s*झाल|चोरीला|चोर|लुटमार|छीनाझपटी|बैग\s*चोरी|फोन\s*चोरी|पर्स\s*चोरी|सामान\s*चोरी|लूट)'
+
+  missing_child:
+    patterns:
+      - '\b(missing\s*child|lost\s*child|kid\s*missing|child\s*lost|bacha\s*kho|baccha\s*kho|bachcha\s*gum|mul\s*harav\w*|mulga\s*harav\w*)\b'
+      - '(बच्चा\s*खो|बच्चा\s*गुम|लड़का\s*खो|लड़की\s*खो|मूल\s*हरवल|मुलगा\s*हरवला|मुलगी\s*हरवली)'
+
+  threat:
+    patterns:
+      - '\b(threat(en|ening)?|drunk\s*(man|passenger|person)?|intoxicated|weapon|knife|gun|attack(ing)?|fighting|beating|dhamki|maarpeet|marpit|nashe\s*me|daru\s*pi)\b'
+      - '(धमकी|नशे\s*में|दारू\s*पी|दारू\s*पिऊन|शराब\s*पी|मारपीट|मारामारी|चाकू|हथियार|हमला|हल्ला|झगड़ा|दंगा|धोका)'
+
+  unsafe_night:
+    patterns:
+      - '\b(unsafe\s*(here|alone|at\s*night|at\s*station)?|scared\s*alone|afraid\s*alone|dark\s*station|rat\s*ko\s*akeli|raat\s*me\s*akela|asurakshit|ekti\s*aahe\s*bhiti)\b'
+      - '(असुरक्षित|अकेले\s*डर|रात\s*को\s*अकेल|रात्री\s*एकट|भीती\s*वाटत)'
+
+  panic:
+    patterns:
+      - '^\s*(help|sos|emergency|bachao|bchao|vachva|vachava|madad|madat)\s*[!.]*\s*$'
+      - '\b(help\s*me|please\s*help|sos|emergency|save\s*me|in\s*danger|bachao|bchao|bachaao|vachva|vachava|madad|madat|hlep|emergncy)\b'
+      - '(बचाओ|मदद\s*करो|मदद\s*चाहिए|मदत|वाचवा|आपातकाल|आणीबाणी|संकट)'
