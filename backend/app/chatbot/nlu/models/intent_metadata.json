@@ -1,9 +1,9 @@
 {
   "version": "2.0.0-multilingual",
-  "trained_at": "2026-12-08T07:39:23.323079+00:00",
-  "total_samples": 3315,
-  "train_samples": 2652,
-  "eval_samples": 663,
+  "trained_at": "2026-12-10T07:22:51.530665+00:00",
+  "total_samples": 3535,
+  "train_samples": 2828,
+  "eval_samples": 707,
   "languages": [
     "en",
     "hi",
@@ -23,6 +23,7 @@
     "out_of_scope",
     "platform_info",
     "pnr_status",
+    "rules_question",
     "seat_availability",
     "thanks",
     "train_schedule",

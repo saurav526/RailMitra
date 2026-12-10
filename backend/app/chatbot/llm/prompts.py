@@ -24,6 +24,7 @@ ALLOWED_INTENTS = [
     "pnr_status",
     "seat_availability",
     "cancellations",
+    "rules_question",
     "help",
     "greeting",
     "thanks",

@@ -21,6 +21,7 @@ _RULE_PATTERNS: list[tuple[str, re.Pattern[str], float]] = [
     ("thanks", re.compile(r"^\s*(thanks?|thank\s+you|thx|ty|shukriya|dhanyawad|tysm)\b[!.\s]*$", re.I), 0.96),
     ("goodbye", re.compile(r"^\s*(bye+|goodbye|good\s*bye|alvida|see\s+you|cya|exit|quit)\b[!.\s]*$", re.I), 0.96),
     ("help", re.compile(r"^\s*(help|menu|options|commands|what\s+can\s+you\s+do|how\s+to\s+use)\b[?!.\s]*$", re.I), 0.94),
+    ("rules_question", re.compile(r"\b(rules?|policy|guidelines?|refund|tdr|charges?|fee|fine|penalty|section\s*141|luggage|baggage|concession|divyangjan|valid\s*id|photo\s*id|platform\s*ticket|lost\s+and\s+found|amanat|rail\s*madad|complaint|grievance|pets?|dog\s+box|chart\s+prepar|boarding\s+point|tatkal\s+(timing|window|rule|refund)|chain\s+pull|niyam|kayda|jurmana)\b|नियम|जुर्माना|दंड|रिफंड|टीडीआर|सामान|पहचान\s*पत्र|शिकायत|तक्रार|परतावा", re.I), 0.94),
     ("pnr_status", re.compile(r"\b(pnr|\[PNR\]|waitlist|rac\s+status)\b|पीएनआर", re.I), 0.95),
     ("seat_availability", re.compile(r"\b(seat\s+availab|seats?\s+left|berth\s+availab|tatkal|vacancy|seat\s+khali|ticket\s+availab)\b|सीट\s+उपलब्ध", re.I), 0.93),
     ("cancellations", re.compile(r"\b(cancell?ed|cancellation|radd)\b|रद्द|कॅन्सल|कैंसल", re.I), 0.93),
