@@ -136,10 +136,12 @@ export default function Directory() {
   const [trainQuery, setTrainQuery] = useState("");
   const [typeFilter, setTypeFilter] = useState("ALL");
   const [expandedTrain, setExpandedTrain] = useState("12951");
+  const [trainVisibleLimit, setTrainVisibleLimit] = useState(50);
 
   const [stationQuery, setStationQuery] = useState("");
   const [junctionsOnly, setJunctionsOnly] = useState(false);
   const [zoneFilter, setZoneFilter] = useState("ALL");
+  const [stationVisibleLimit, setStationVisibleLimit] = useState(60);
 
   const [fromStn, setFromStn] = useState("PNBE");
   const [toStn, setToStn] = useState("NDLS");
@@ -157,7 +159,7 @@ export default function Directory() {
     error: trainsError,
   } = useQuery({
     queryKey: ["all-trains"],
-    queryFn: () => api.listTrains(500),
+    queryFn: () => api.listTrains(3000),
     staleTime: 5 * 60_000,
   });
 
@@ -167,7 +169,7 @@ export default function Directory() {
     error: stationsError,
   } = useQuery({
     queryKey: ["all-stations"],
-    queryFn: () => api.listStations(false),
+    queryFn: () => api.listStations(false, 7000),
     staleTime: 5 * 60_000,
   });
 
@@ -343,7 +345,7 @@ export default function Directory() {
           )}
 
           <div className="space-y-2.5">
-            {filteredTrains.map((train) => {
+            {filteredTrains.slice(0, trainVisibleLimit).map((train) => {
               const isExpanded = expandedTrain === train.number;
               const badgeClass =
                 TRAIN_TYPE_COLORS[train.type] || "bg-slate-100 text-slate-700 border-slate-200";
@@ -444,6 +446,15 @@ export default function Directory() {
                 </div>
               );
             })}
+            {filteredTrains.length > trainVisibleLimit && (
+              <button
+                type="button"
+                onClick={() => setTrainVisibleLimit((n) => n + 50)}
+                className="w-full py-2.5 rounded-xl bg-white/95 border border-slate-200 text-xs font-semibold text-blue-800 hover:bg-blue-50 shadow-sm"
+              >
+                Show more trains ({filteredTrains.length - trainVisibleLimit} remaining)
+              </button>
+            )}
           </div>
         </div>
       )}
@@ -607,7 +618,7 @@ export default function Directory() {
           )}
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-            {filteredStations.map((stn) => (
+            {filteredStations.slice(0, stationVisibleLimit).map((stn) => (
               <div
                 key={stn.code}
                 className="bg-white/95 backdrop-blur-md border border-slate-200/90 rounded-2xl p-3.5 shadow-sm flex items-start justify-between gap-2 hover:border-blue-300 transition"
@@ -649,6 +660,15 @@ export default function Directory() {
               </div>
             ))}
           </div>
+          {filteredStations.length > stationVisibleLimit && (
+            <button
+              type="button"
+              onClick={() => setStationVisibleLimit((n) => n + 60)}
+              className="w-full py-2.5 rounded-xl bg-white/95 border border-slate-200 text-xs font-semibold text-blue-800 hover:bg-blue-50 shadow-sm"
+            >
+              Show more stations ({filteredStations.length - stationVisibleLimit} remaining)
+            </button>
+          )}
         </div>
       )}
     </div>
