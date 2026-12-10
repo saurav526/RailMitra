@@ -145,3 +145,15 @@ fallback_help_menu:
     • "Mumbai Rajdhani kitni late hai?"
     • "Pune se Delhi kal trains"
     Saare options dekhne ke liye 'help' likhein.
+
+# DRAFT - needs native speaker review
+kb_answer:
+  - >
+    {% if is_draft %}[UNVERIFIED DRAFT — official IRCTC/Indian Railways site par check karein]
+    {% endif %}{{ kb_title }}:
+    {{ kb_body }}
+    Source: {{ source_title }}, verified {{ last_verified }}.
+    Rules badalte rehte hain, official site dekhein: {{ source_url }}
+
+kb_no_match:
+  - "Mere paas is rule ki verified jaankari abhi nahi hai. Kripya 139 par call karein ya https://www.irctc.co.in check karein."

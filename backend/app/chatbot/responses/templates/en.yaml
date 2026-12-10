@@ -153,3 +153,15 @@ fallback_help_menu:
     • "Mumbai Rajdhani kitni late hai?"
     • "Trains from Pune to Delhi tomorrow"
     Type 'help' anytime to see all options.
+
+# DRAFT - needs native speaker review
+kb_answer:
+  - >
+    {% if is_draft %}[UNVERIFIED DRAFT — check official IRCTC/Indian Railways site]
+    {% endif %}{{ kb_title }}:
+    {{ kb_body }}
+    Source: {{ source_title }}, verified {{ last_verified }}.
+    Rules change, check the official site: {{ source_url }}
+
+kb_no_match:
+  - "I don't have verified information on that rule yet. Please call 139 or check https://www.irctc.co.in for official rules."

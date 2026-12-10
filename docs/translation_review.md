@@ -40,3 +40,5 @@
 | `ask_disambiguate_date` | Tomorrow or yesterday? | आने वाला कल या बीता कल? | उद्या की काल? | Aane wala kal ya beeta kal? | TBD | DRAFT |
 | `fallback_clarify` | Didn't quite catch that... | मैं समझ नहीं पाया... | मला नीट समजले नाही... | Mujhe samajh nahi aaya... | TBD | DRAFT |
 | `fallback_help_menu` | Still having trouble... | समझने में दिक्कत हो रही है... | समजण्यात अडचण येत आहे... | Samajhne mein dikkat ho rahi... | TBD | DRAFT |
+| `kb_answer` | `[UNVERIFIED DRAFT]... Source: {{ source_title }}...` | Drafted in `hi.yaml`, `hi_latn.yaml`, `mr.yaml` | Pending | DRAFT |
+| `kb_no_match` | `I don't have verified information on that rule yet...` | Drafted in `hi.yaml`, `hi_latn.yaml`, `mr.yaml` | Pending | DRAFT |
