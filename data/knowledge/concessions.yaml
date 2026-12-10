@@ -1,0 +1,33 @@
+id: concessions
+topic: Railway Concessions (Divyangjan & Children)
+title: Divyangjan Concessions & Child Fare Rules
+body_en: 'Divyangjan (persons with eligible disabilities) receive 25%–75% concessions
+  across eligible classes using a Railway Divyangjan Photo ID Card (divyangjanid.indianrail.gov.in)
+  linked to IRCTC Master List. Note: Check current Indian Railways circulars for senior
+  citizen and other category concession status before booking.'
+body_hi: दिव्यांगजन यात्री रेलवे दिव्यांगजन फोटो आईडी कार्ड (divyangjanid.indianrail.gov.in)
+  को IRCTC मास्टर लिस्ट से जोड़कर 25%–75% तक की छूट पा सकते हैं। वरिष्ठ नागरिक या
+  अन्य छूट की वर्तमान स्थिति के लिए बुकिंग से पहले आधिकारिक सर्कुलर देखें।
+body_hi_latn: Divyangjan passengers Railway Divyangjan Photo ID Card ko IRCTC Master
+  List se link karke 25%-75% concession le sakte hain. Senior citizen ya anya concessions
+  ki current status booking se pehle official IRCTC site par check karein.
+body_mr: दिव्यांग प्रवासी रेल्वे दिव्यांगजन फोटो आयडी कार्ड IRCTC मास्टर लिस्टशी जोडून
+  25%–75% सवलत घेऊ शकतात. ज्येष्ठ नागरिक किंवा इतर सवलतींची सद्यस्थिती बुकिंगपूर्वी
+  अधिकृत संकेतस्थळावर तपासा.
+source_title: Indian Railways Concession Guidelines
+source_url: https://indianrail.gov.in
+retrieved_on: '2026-12-10'
+last_verified: '2026-12-10'
+verified_by: ''
+status: draft
+review_after_days: 90
+tags:
+- concession
+- divyangjan
+- senior citizen
+- child
+- discount
+- छूट
+- सवलत
+applies_to:
+- all_trains

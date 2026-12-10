@@ -1,0 +1,31 @@
+id: chart_preparation_timing
+topic: Chart Preparation Timing
+title: When Reservation Charts Are Prepared
+body_en: First reservation charts are normally prepared 4 hours before the scheduled
+  departure from the train's originating or remote charting station. For early-morning
+  trains departing up to 12:00 noon, charts are usually prepared the previous night.
+  A second/final chart is prepared ~30 minutes before departure for current bookings.
+body_hi: पहला आरक्षण चार्ट सामान्यतः ट्रेन के प्रारंभिक/रिमोट चार्टिंग स्टेशन से प्रस्थान
+  के 4 घंटे पहले बनता है। दोपहर 12 बजे तक खुलने वाली सुबह की ट्रेनों का चार्ट आमतौर
+  पर पिछली रात को तैयार होता है। दूसरा चार्ट लगभग 30 मिनट पहले बनता है।
+body_hi_latn: Pehla reservation chart normally train ke departure se 4 ghante pehle
+  banta hai. Subah 12 baje tak khulne wali trains ka chart aksar pichli raat banta
+  hai. Doosra chart lagbhag 30 min pehle banta hai.
+body_mr: पहिले आरक्षण तक्ता (चार्ट) सामान्यतः गाडी सुटण्यापूर्वी 4 तास आधी तयार केले
+  जाते. सकाळी 12 वाजेपर्यंत सुटणाऱ्या गाड्यांचा चार्ट आदल्या रात्री तयार होतो. दुसरा
+  चार्ट सुमारे 30 मिनिटे आधी तयार होतो.
+source_title: IRCTC Charting Guidelines
+source_url: https://www.irctc.co.in
+retrieved_on: '2026-12-10'
+last_verified: '2026-12-10'
+verified_by: ''
+status: draft
+review_after_days: 90
+tags:
+- chart
+- charting
+- 4 hours
+- चार्ट
+- तक्ता
+applies_to:
+- reserved

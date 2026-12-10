@@ -1,0 +1,36 @@
+id: waitlist_rac_chart
+topic: Waitlist vs RAC vs Confirmed at Chart Preparation
+title: RAC and Waitlisted (WL) Ticket Rules
+body_en: 'Before chart preparation, RAC and WL e-tickets can be cancelled online up
+  to 30 minutes before departure (clerkage ₹60 + GST per passenger). After chart preparation:
+  fully waitlisted e-tickets are automatically cancelled and refunded (you cannot
+  board a train on a fully waitlisted e-ticket). RAC passengers are allowed to board
+  and share a berth, and may be upgraded if confirmed passengers do not turn up.'
+body_hi: चार्ट बनने से पहले RAC और WL ई-टिकट प्रस्थान से 30 मिनट पहले तक ऑनलाइन रद्द
+  हो सकते हैं (क्लर्केज ₹60 + GST प्रति यात्री)। चार्ट बनने के बाद पूरी तरह वेटिंग
+  (WL) ई-टिकट अपने आप रद्द होकर रिफंड हो जाते हैं — उनसे यात्रा की अनुमति नहीं है।
+  RAC यात्री ट्रेन में चढ़ सकते हैं।
+body_hi_latn: Chart banne se pehle RAC aur WL e-ticket 30 min pehle tak online cancel
+  ho sakte hain (clerkage ₹60 + GST). Chart ke baad fully waitlisted e-ticket automatic
+  cancel aur refund ho jaate hain — WL e-ticket par travel allowed nahi hai. RAC passengers
+  travel kar sakte hain.
+body_mr: चार्ट तयार होण्यापूर्वी RAC आणि WL ई-तिकीट सुटण्यापूर्वी 30 मिनिटांपर्यंत
+  ऑनलाइन रद्द करता येतात (क्लर्केज ₹60 + GST). चार्टनंतर पूर्ण वेटलिस्ट (WL) ई-तिकीट
+  आपोआप रद्द होऊन परतावा मिळतो; WL ई-तिकिटावर प्रवास करता येत नाही. RAC प्रवासी प्रवास
+  करू शकतात.
+source_title: IRCTC RAC & Waitlist Rules
+source_url: https://www.irctc.co.in
+retrieved_on: '2026-12-10'
+last_verified: '2026-12-10'
+verified_by: ''
+status: draft
+review_after_days: 90
+tags:
+- waitlist
+- wl
+- rac
+- chart
+- वेटलिस्ट
+- आरएसी
+applies_to:
+- reserved

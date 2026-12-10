@@ -1,0 +1,33 @@
+id: alarm_chain_misuse
+topic: Alarm Chain Pulling Penalty (Section 141)
+title: Penalty for Misusing the Alarm Chain
+body_en: 'Under Section 141 of the Railways Act, 1989, pulling or interfering with
+  the alarm chain without reasonable and sufficient cause is a punishable offense:
+  imprisonment up to 1 year, or fine up to ₹1,000, or both (minimum ₹500 fine for
+  first offense; minimum 3 months imprisonment for repeat offenses).'
+body_hi: 'रेलवे अधिनियम 1989 की धारा 141 के तहत बिना उचित कारण अलार्म चेन खींचना दंडनीय
+  अपराध है: 1 वर्ष तक की कैद, या ₹1,000 तक जुर्माना, या दोनों (पहली बार में न्यूनतम
+  ₹500 जुर्माना; दोबारा करने पर न्यूनतम 3 महीने की सजा)।'
+body_hi_latn: 'Railways Act Section 141 ke tahat bina uchit kaaran alarm chain kheenchna
+  apradh hai: 1 saal tak jail, ya ₹1,000 tak fine, ya dono (pehli baar minimum ₹500
+  fine).'
+body_mr: 'रेल्वे कायदा १९८९ च्या कलम १४१ नुसार योग्य कारणाशिवाय अलार्म चेन ओढणे दंडनीय
+  गुन्हा आहे: १ वर्षापर्यंत तुरुंगवास, किंवा ₹१,००० पर्यंत दंड, किंवा दोन्ही (पहिल्या
+  गुन्ह्यासाठी किमान ₹५०० दंड).'
+source_title: The Railways Act, 1989 - Section 141
+source_url: https://indianrail.gov.in
+retrieved_on: '2026-12-10'
+last_verified: '2026-12-10'
+verified_by: ''
+status: draft
+review_after_days: 90
+tags:
+- chain
+- alarm chain
+- fine
+- '141'
+- चेन
+- जुर्माना
+- दंड
+applies_to:
+- all_trains

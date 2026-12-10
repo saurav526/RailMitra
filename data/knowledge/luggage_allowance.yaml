@@ -1,0 +1,32 @@
+id: luggage_allowance
+topic: Free Luggage Allowance
+title: Free Luggage Limits by Travel Class
+body_en: 'Free personal luggage allowance inside the compartment: 1A/EC: 70 kg, 2A/FC:
+  50 kg, 3A/CC: 40 kg, Sleeper (SL): 35 kg, 2S/General: 25 kg. Oversized trunks/boxes
+  must be booked in the brake van (SLR). Inflammable/explosive items and empty gas
+  cylinders are strictly prohibited.'
+body_hi: 'डिब्बे के अंदर मुफ्त सामान की सीमा: 1A/EC: 70 किग्रा, 2A/FC: 50 किग्रा,
+  3A/CC: 40 किग्रा, स्लीपर (SL): 35 किग्रा, 2S/जनरल: 25 किग्रा। बहुत बड़े बक्से ब्रेक
+  वैन (SLR) में बुक कराने होते हैं। ज्वलनशील/विस्फोटक वस्तुएं सख्त वर्जित हैं।'
+body_hi_latn: 'Free luggage limit: 1A/EC: 70 kg, 2A/FC: 50 kg, 3A/CC: 40 kg, SL: 35
+  kg, 2S/General: 25 kg. Bade trunks brake van (SLR) mein book karne hote hain. Inflammable
+  items strictly banned hain.'
+body_mr: 'डब्यात मोफत सामानाची मर्यादा: 1A/EC: 70 किलो, 2A/FC: 50 किलो, 3A/CC: 40
+  किलो, स्लीपर (SL): 35 किलो, 2S/जनरल: 25 किलो. मोठे ट्रंक ब्रेक व्हॅन (SLR) मध्ये
+  बुक करावे लागतात. ज्वलनशील वस्तूंना सक्त मनाई आहे.'
+source_title: Indian Railways Luggage Rules
+source_url: https://indianrail.gov.in
+retrieved_on: '2026-12-10'
+last_verified: '2026-12-10'
+verified_by: ''
+status: draft
+review_after_days: 90
+tags:
+- luggage
+- baggage
+- weight
+- kg
+- सामान
+- वजन
+applies_to:
+- all_trains

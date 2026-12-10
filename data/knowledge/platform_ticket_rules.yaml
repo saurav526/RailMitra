@@ -1,0 +1,20 @@
+id: platform_ticket_rules
+topic: Platform Ticket Rules
+title: Platform Ticket Validity and Purchase
+body_en: ''
+body_hi: ''
+body_hi_latn: ''
+body_mr: ''
+source_title: Indian Railways Platform Ticket Rules (Draft - Station-Specific Pricing)
+source_url: https://indianrail.gov.in
+retrieved_on: '2026-12-10'
+last_verified: '2026-12-10'
+verified_by: ''
+status: draft
+review_after_days: 90
+tags:
+- platform ticket
+- प्लेटफॉर्म टिकट
+- फलाट तिकीट
+applies_to:
+- stations

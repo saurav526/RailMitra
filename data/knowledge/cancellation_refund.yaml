@@ -1,0 +1,41 @@
+id: cancellation_refund
+topic: Ticket Cancellation and Refund Charges
+title: Confirmed E-Ticket Cancellation & Refund Rules
+body_en: 'For confirmed e-tickets cancelled online before chart preparation: (1) >48
+  hrs before departure: flat ₹240 (1A/EC), ₹200 (2A/FC), ₹180 (3A/CC/3E), ₹120 (SL),
+  ₹60 (2S) per passenger. (2) 48 to 12 hrs before departure: 25% of fare (subject
+  to minimum flat charge). (3) 12 to 4 hrs before departure: 50% of fare (subject
+  to minimum flat charge). After chart preparation, online cancellation is not allowed
+  — you must file a TDR.'
+body_hi: 'चार्ट बनने से पहले कन्फर्म ई-टिकट ऑनलाइन रद्द करने पर: (1) प्रस्थान से 48
+  घंटे से अधिक पहले: ₹240 (1A/EC), ₹200 (2A/FC), ₹180 (3A/CC/3E), ₹120 (SL), ₹60 (2S)
+  प्रति यात्री। (2) 48 से 12 घंटे पहले: किराए का 25% कटौती। (3) 12 से 4 घंटे पहले:
+  किराए का 50% कटौती। चार्ट बनने के बाद ऑनलाइन कैंसिलेशन नहीं होता, TDR फाइल करना
+  होता है।'
+body_hi_latn: 'Chart banne se pehle confirmed e-ticket cancel karne par: (1) 48 ghante
+  se pehle: ₹240 (1A/EC), ₹200 (2A), ₹180 (3A/CC), ₹120 (SL), ₹60 (2S) per passenger.
+  (2) 48 se 12 ghante pehle: 25% charge. (3) 12 se 4 ghante pehle: 50% charge. Chart
+  banne ke baad online cancel nahi hota, TDR file karna padta hai.'
+body_mr: 'चार्ट तयार होण्यापूर्वी कन्फर्म ई-तिकीट रद्द केल्यास: (1) सुटण्यापूर्वी
+  48 तासांपेक्षा जास्त आधी: ₹240 (1A/EC), ₹200 (2A), ₹180 (3A/CC), ₹120 (SL), ₹60
+  (2S) प्रति प्रवासी. (2) 48 ते 12 तास आधी: 25% कपात. (3) 12 ते 4 तास आधी: 50% कपात.
+  चार्ट तयार झाल्यानंतर ऑनलाइन रद्द करता येत नाही; TDR दाखल करावा लागतो.'
+source_title: IRCTC Cancellation & Refund Rules
+source_url: https://www.irctc.co.in/nget/train-search
+retrieved_on: '2026-12-10'
+last_verified: '2026-12-10'
+verified_by: ''
+status: draft
+review_after_days: 90
+tags:
+- cancel
+- cancellation
+- refund
+- charges
+- fee
+- रद्द
+- रिफंड
+- तिकीट
+applies_to:
+- all_trains
+- reserved

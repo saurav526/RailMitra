@@ -1,0 +1,31 @@
+id: valid_id_requirements
+topic: Valid Photo ID Requirements
+title: Accepted Original Photo IDs for Train Travel
+body_en: 'On reserved tickets, at least one passenger on the PNR must carry an original
+  government photo ID: Aadhaar / e-Aadhaar, Voter ID, Passport, Driving Licence, PAN
+  Card, recognized School/College photo ID, or Nationalized Bank Passbook with photo.'
+body_hi: 'आरक्षित टिकट पर यात्रा करते समय PNR में से कम से कम एक यात्री के पास मूल
+  सरकारी फोटो आईडी होना अनिवार्य है: आधार / ई-आधार, वोटर आईडी, पासपोर्ट, ड्राइविंग
+  लाइसेंस, पैन कार्ड, या मान्यता प्राप्त स्कूल/कॉलेज फोटो आईडी।'
+body_hi_latn: 'Reserved ticket par travel karte samay kam se kam ek passenger ke paas
+  original photo ID hona zaroori hai: Aadhaar / e-Aadhaar, Voter ID, Passport, Driving
+  Licence, PAN Card, ya recognized school/college ID.'
+body_mr: 'आरक्षित तिकिटावर प्रवास करताना किमान एका प्रवाशाकडे मूळ शासकीय फोटो ओळखपत्र
+  असणे आवश्यक आहे: आधार / ई-आधार, मतदार ओळखपत्र, पासपोर्ट, ड्रायव्हिंग लायसन्स, पॅन
+  कार्ड किंवा मान्यताप्राप्त शाळा/महाविद्यालय ओळखपत्र.'
+source_title: IRCTC Passenger ID Requirements
+source_url: https://www.irctc.co.in
+retrieved_on: '2026-12-10'
+last_verified: '2026-12-10'
+verified_by: ''
+status: draft
+review_after_days: 90
+tags:
+- id
+- aadhaar
+- identity
+- document
+- पहचान पत्र
+- ओळखपत्र
+applies_to:
+- reserved

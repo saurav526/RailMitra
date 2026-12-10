@@ -1,0 +1,31 @@
+id: cancelled_train_refund
+topic: Refund for Cancelled Trains
+title: Automatic Full Refund for Fully Cancelled Trains
+body_en: If a train is fully cancelled from source to destination by Indian Railways,
+  e-tickets booked through IRCTC receive an automatic full refund to the original
+  payment method — no TDR or manual cancellation is needed. For partially cancelled
+  or short-terminated trains, file a TDR online if you do not travel.
+body_hi: यदि भारतीय रेल द्वारा कोई ट्रेन प्रारंभ से गंतव्य तक पूरी तरह रद्द की जाती
+  है, तो IRCTC ई-टिकट का पूरा रिफंड अपने आप मूल भुगतान माध्यम में आ जाता है — TDR
+  की आवश्यकता नहीं होती। आंशिक रूप से रद्द होने पर यात्रा न करने की स्थिति में ऑनलाइन
+  TDR फाइल करें।
+body_hi_latn: Agar Indian Railways train ko poori tarah cancel karti hai, toh IRCTC
+  e-ticket ka poora refund automatic aa jaata hai — TDR file karne ki zaroorat nahi
+  hoti. Partial cancellation par travel na karne par online TDR file karein.
+body_mr: भारतीय रेल्वेने गाडी पूर्णपणे रद्द केल्यास IRCTC ई-तिकिटाचा पूर्ण परतावा
+  आपोआप मूळ खात्यात जमा होतो — TDR ची गरज नाही. गाडी अंशतः रद्द झाल्यास प्रवास न केल्यास
+  ऑनलाइन TDR दाखल करा.
+source_title: IRCTC Cancelled Train Refund Rules
+source_url: https://www.irctc.co.in
+retrieved_on: '2026-12-10'
+last_verified: '2026-12-10'
+verified_by: ''
+status: draft
+review_after_days: 90
+tags:
+- cancelled train
+- train cancel refund
+- ट्रेन रद्द रिफंड
+- गाडी रद्द
+applies_to:
+- all_trains

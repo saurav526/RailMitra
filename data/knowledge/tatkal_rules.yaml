@@ -1,0 +1,31 @@
+id: tatkal_rules
+topic: Tatkal Booking Window and Cancellation
+title: Tatkal Booking Timings & Refund Rules
+body_en: 'Tatkal booking opens 1 day in advance (excluding journey date from train
+  origin): 10:00 AM IST for AC classes and 11:00 AM IST for Non-AC (SL/2S). Confirmed
+  Tatkal tickets get NO refund on cancellation. Waitlisted/RAC Tatkal tickets follow
+  standard refund rules minus clerkage.'
+body_hi: 'तत्काल बुकिंग यात्रा से 1 दिन पहले खुलती है: AC क्लास के लिए सुबह 10:00
+  बजे और Non-AC (SL/2S) के लिए सुबह 11:00 बजे। कन्फर्म तत्काल टिकट रद्द करने पर कोई
+  रिफंड नहीं मिलता। WL/RAC तत्काल टिकट पर क्लर्केज काटकर रिफंड मिलता है।'
+body_hi_latn: 'Tatkal booking 1 din pehle khulti hai: AC ke liye 10:00 AM aur Non-AC
+  (SL/2S) ke liye 11:00 AM. Confirmed Tatkal ticket cancel karne par koi refund nahi
+  milta. WL/RAC Tatkal par clerkage kat kar refund milta hai.'
+body_mr: 'तत्काळ बुकिंग प्रवासाच्या 1 दिवस आधी सुरू होते: AC साठी सकाळी 10:00 वाजता
+  आणि Non-AC (SL/2S) साठी सकाळी 11:00 वाजता. कन्फर्म तत्काळ तिकीट रद्द केल्यास कोणताही
+  परतावा मिळत नाही.'
+source_title: IRCTC Tatkal Booking Rules
+source_url: https://www.irctc.co.in
+retrieved_on: '2026-12-10'
+last_verified: '2026-12-10'
+verified_by: ''
+status: draft
+review_after_days: 90
+tags:
+- tatkal
+- 10 am
+- 11 am
+- तत्काल
+- तत्काळ
+applies_to:
+- reserved

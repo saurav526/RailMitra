@@ -1,0 +1,33 @@
+id: lost_and_found
+topic: Lost and Found (Operation Amanat)
+title: How to Report Lost Luggage on Trains or Stations
+body_en: 'If you lose belongings on a train or station: immediately inform the onboard
+  TTE, coach attendant, or RPF escort, call 139, or file a report on Rail Madad with
+  your PNR, coach/seat, and item description. RPF tracks and returns recovered belongings
+  under Operation Amanat.'
+body_hi: 'यदि ट्रेन या स्टेशन पर सामान खो जाए: तुरंत TTE, कोच अटेंडेंट या RPF एस्कॉर्ट
+  को बताएं, 139 पर कॉल करें, या Rail Madad ऐप/पोर्टल पर PNR और कोच/सीट विवरण के साथ
+  शिकायत दर्ज करें। RPF ''ऑपरेशन अमानत'' के तहत सामान लौटाता है।'
+body_hi_latn: 'Agar train ya station par saaman kho jaaye: turant TTE, coach attendant
+  ya RPF ko batayein, 139 par call karein, ya Rail Madad par PNR aur coach/seat details
+  ke saath report karein.'
+body_mr: गाडीत किंवा स्थानकावर सामान हरवल्यास लगेच TTE, कोच अटेंडंट किंवा RPF ला कळवा,
+  139 वर कॉल करा, किंवा Rail Madad वर PNR व कोच/सीट तपशीलासह तक्रार नोंदवा. RPF 'ऑपरेशन
+  अमानत' अंतर्गत सामान परत करते.
+source_title: RPF Operation Amanat & Rail Madad
+source_url: https://railmadad.indianrailways.gov.in
+retrieved_on: '2026-12-10'
+last_verified: '2026-12-10'
+verified_by: ''
+status: draft
+review_after_days: 90
+tags:
+- lost
+- found
+- luggage lost
+- amanat
+- खो गया
+- सामान हरवले
+applies_to:
+- all_trains
+- stations

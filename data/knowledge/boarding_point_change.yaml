@@ -1,0 +1,30 @@
+id: boarding_point_change
+topic: Boarding Point Change
+title: How and When to Change Boarding Station
+body_en: Passengers with confirmed or RAC e-tickets can change their boarding station
+  once via IRCTC 'Booked Ticket History' before chart preparation (not allowed for
+  waitlisted tickets, I-tickets, or VIKALP-opted PNRs). Once changed, you forfeit
+  the right to board from the original station.
+body_hi: कन्फर्म या RAC ई-टिकट वाले यात्री चार्ट बनने से पहले IRCTC 'Booked Ticket
+  History' से एक बार अपना बोर्डिंग स्टेशन बदल सकते हैं (WL या VIKALP टिकट पर यह सुविधा
+  नहीं है)। बदलने के बाद पुराने स्टेशन से चढ़ने का अधिकार समाप्त हो जाता है।
+body_hi_latn: Confirmed ya RAC e-ticket par chart banne se pehle IRCTC 'Booked Ticket
+  History' se ek baar boarding station badal sakte hain. Change karne ke baad purane
+  station se board nahi kar sakte.
+body_mr: कन्फर्म किंवा RAC ई-तिकीट असलेले प्रवासी चार्ट तयार होण्यापूर्वी IRCTC 'Booked
+  Ticket History' मधून एकदा बोर्डिंग स्थानक बदलू शकतात. बदल केल्यानंतर मूळ स्थानकावरून
+  गाडीत चढता येत नाही.
+source_title: IRCTC Boarding Point Change Rules
+source_url: https://www.irctc.co.in
+retrieved_on: '2026-12-10'
+last_verified: '2026-12-10'
+verified_by: ''
+status: draft
+review_after_days: 90
+tags:
+- boarding
+- boarding point
+- change station
+- बोर्डिंग
+applies_to:
+- e_ticket

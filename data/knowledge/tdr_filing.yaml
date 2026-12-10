@@ -1,0 +1,36 @@
+id: tdr_filing
+topic: TDR (Ticket Deposit Receipt) Filing
+title: When and Why to File a TDR on IRCTC
+title_hi: TDR कब और क्यों फाइल करें
+body_en: 'File a TDR online under IRCTC ''My Transactions -> File TDR'' when normal
+  cancellation is closed: (1) Train is late by >3 hours at your boarding station and
+  you choose not to travel (file BEFORE actual departure). (2) Train is partially
+  cancelled, diverted, or short-terminated and you do not travel (file within 72 hours
+  of scheduled departure). (3) AC failure or lower-class travel.'
+body_hi: 'जब सामान्य कैंसिलेशन बंद हो, तो IRCTC ''My Transactions -> File TDR'' से
+  ऑनलाइन TDR फाइल करें: (1) ट्रेन आपके बोर्डिंग स्टेशन पर 3 घंटे से अधिक लेट हो और
+  आप यात्रा न करें (वास्तविक प्रस्थान से पहले फाइल करें)। (2) ट्रेन आंशिक रूप से रद्द,
+  डायवर्ट या शॉर्ट-टर्मिनेट हो। (3) AC खराब होने पर।'
+body_hi_latn: 'Jab normal cancel band ho, IRCTC ''My Transactions -> File TDR'' se
+  TDR file karein: (1) Train boarding station par 3 ghante se zyada late ho aur aap
+  travel na karein (actual departure se pehle file karein). (2) Train partially cancel
+  ya divert ho. (3) AC fail hone par.'
+body_mr: 'सामान्य तिकीट रद्द करणे बंद झाल्यावर IRCTC ''My Transactions -> File TDR''
+  मधून ऑनलाइन TDR दाखल करा: (1) गाडी बोर्डिंग स्थानकावर 3 तासांपेक्षा जास्त उशिरा
+  असल्यास आणि तुम्ही प्रवास न केल्यास (प्रत्यक्ष सुटण्यापूर्वी). (2) गाडी अंशतः रद्द
+  किंवा वळवल्यास (72 तासांच्या आत).'
+source_title: IRCTC TDR Filing Guidelines
+source_url: https://www.irctc.co.in
+retrieved_on: '2026-12-10'
+last_verified: '2026-12-10'
+verified_by: ''
+status: draft
+review_after_days: 90
+tags:
+- tdr
+- late 3 hours
+- file tdr
+- टीडीआर
+- 3 घंटे लेट
+applies_to:
+- e_ticket

@@ -1,0 +1,32 @@
+id: rail_madad_complaint
+topic: How to File a Complaint on Rail Madad
+title: Filing Grievances via Rail Madad & 139
+body_en: 'To file a complaint (cleanliness, catering, medical, security, staff behaviour):
+  visit railmadad.indianrailways.gov.in, use the Rail Madad app, or call 139. Enter
+  your PNR/train details and incident type to get a tracking grievance ID.'
+body_hi: सफाई, खानपान, मेडिकल या सुरक्षा से जुड़ी शिकायत के लिए railmadad.indianrailways.gov.in,
+  Rail Madad ऐप या 139 हेल्पलाइन का उपयोग करें। PNR/ट्रेन विवरण भरने पर आपको ट्रैकिंग
+  के लिए शिकायत आईडी मिलती है।
+body_hi_latn: Safai, catering, medical ya security complaint ke liye railmadad.indianrailways.gov.in,
+  Rail Madad app ya 139 helpline par jaayein. PNR/train details dalkar aapko tracking
+  grievance ID milti hai.
+body_mr: स्वच्छता, कॅटरिंग, वैद्यकीय किंवा सुरक्षा तक्रारीसाठी railmadad.indianrailways.gov.in,
+  Rail Madad अ‍ॅप किंवा 139 क्रमांकाचा वापर करा. PNR/गाडी तपशील दिल्यानंतर तक्रार
+  ट्रॅकिंग आयडी मिळतो.
+source_title: Rail Madad Official Portal
+source_url: https://railmadad.indianrailways.gov.in
+retrieved_on: '2026-12-10'
+last_verified: '2026-12-10'
+verified_by: ''
+status: draft
+review_after_days: 90
+tags:
+- rail madad
+- complaint
+- grievance
+- '139'
+- शिकायत
+- तक्रार
+applies_to:
+- all_trains
+- stations
