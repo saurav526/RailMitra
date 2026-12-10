@@ -18,7 +18,7 @@ router = APIRouter(prefix="/stations", tags=["stations"])
 @router.get("", response_model=list[StationOut], summary="List all stations and junctions")
 async def list_stations_endpoint(
     junctions_only: bool = Query(False, description="Return only junction stations"),
-    limit: int = Query(500, ge=1, le=1000),
+    limit: int = Query(7000, ge=1, le=10000),
     offset: int = Query(0, ge=0),
     db: AsyncSession = Depends(get_db),
 ) -> list[StationOut]:
