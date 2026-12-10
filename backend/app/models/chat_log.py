@@ -31,6 +31,9 @@ class ChatLog(Base):
     confidence: Mapped[float | None] = mapped_column(Float, nullable=True, index=True)
     latency_ms: Mapped[int | None] = mapped_column(Integer, nullable=True)
     used_llm: Mapped[bool] = mapped_column(Boolean, nullable=False, default=False)
+    is_emergency: Mapped[bool] = mapped_column(Boolean, nullable=False, default=False, index=True)
+    emergency_category: Mapped[str | None] = mapped_column(String(32), nullable=True)
+    needs_review: Mapped[bool] = mapped_column(Boolean, nullable=False, default=False, index=True)
     created_at: Mapped[datetime] = mapped_column(
         DateTime(timezone=True),
         nullable=False,
