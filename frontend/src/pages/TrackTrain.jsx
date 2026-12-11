@@ -32,6 +32,14 @@ export default function TrackTrain() {
   });
 
   useEffect(() => {
+    const paramTrain = params.get("train");
+    if (paramTrain && /^\d{5}$/.test(paramTrain) && paramTrain !== activeTrain) {
+      setInput(paramTrain);
+      setActiveTrain(paramTrain);
+    }
+  }, [params, activeTrain]);
+
+  useEffect(() => {
     const stops = status?.stations || [];
     if (stops.length >= 2) {
       setBoardingCode((prev) =>
