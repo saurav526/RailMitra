@@ -6,7 +6,7 @@ import uuid
 from fastapi import HTTPException, Request, status
 
 from app.config import get_settings
-from app.db.redis_client import get_redis_client
+from app.db.redis_client import get_redis_client, is_redis_available, mark_redis_unavailable
 from app.utils.logger import get_logger
 
 logger = get_logger(__name__)
@@ -29,6 +29,9 @@ async def check_rate_limit(
     window_start_ms = now_ms - window * 1000
     redis_key = f"ratelimit:{key}"
 
+    if not is_redis_available():
+        return True, limit
+
     try:
         client = get_redis_client()
         pipe = client.pipeline()
@@ -46,7 +49,7 @@ async def check_rate_limit(
         await pipe2.execute()
         return True, max(0, limit - int(current_count) - 1)
     except Exception as exc:
-        logger.warning("Rate limiter Redis unavailable, allowing request: %s", exc)
+        mark_redis_unavailable(exc)
         return True, limit
 
 
