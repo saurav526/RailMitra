@@ -8,10 +8,11 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 
 from app.api.router import api_router
+from app.chatbot.engine import _get_cached_catalog, get_chat_engine
 from app.chatbot.safety.detector import check_emergency_contacts_freshness
 from app.config import get_settings
 from app.db.redis_client import close_redis_client
-from app.db.session import get_engine
+from app.db.session import get_engine, get_session_maker
 from app.utils.logger import configure_logging, get_logger
 
 settings = get_settings()
@@ -24,6 +25,14 @@ async def lifespan(app: FastAPI) -> AsyncGenerator[None, None]:
     """Manage startup and shutdown lifecycle."""
     logger.info(f"Starting {settings.APP_NAME} v{settings.APP_VERSION} ({settings.APP_ENV})")
     check_emergency_contacts_freshness()
+    # Preload NLU classifier and entity catalog at startup so the first user request is fast.
+    if settings.APP_ENV != "test":
+        try:
+            get_chat_engine()
+            async with get_session_maker()() as session:
+                await _get_cached_catalog(session)
+        except Exception as exc:
+            logger.warning("Startup NLU/catalog preload skipped: %s", exc)
     yield
     await close_redis_client()
     await get_engine().dispose()
