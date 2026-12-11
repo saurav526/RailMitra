@@ -77,7 +77,14 @@ trains_between_found:
   - >
     {{ from_code }} ते {{ to_code }} ({{ date_str }}) दरम्यान {{ total_count }} थेट गाड्या सापडल्या:
     {% for t in trains %}
-    • {{ t.number }} {{ t.name }} ({{ t.type }}): {{ t.departure }} → {{ t.arrival }} ({{ t.distance_km }} km)
+    • {{ t.number }} {{ t.name }} ({{ t.type }}): {{ t.departure }} → {{ t.arrival }} ({{ t.distance_km }} km, दिवस: {{ t.runs_on }})
+    {% endfor %}
+
+trains_between_other_days:
+  - >
+    {{ from_code }} ते {{ to_code }} दरम्यान {{ date_str }} रोजी थेट गाडी नाही, परंतु आठवड्याच्या इतर दिवशी {{ total_count }} गाड्या धावतात:
+    {% for t in trains %}
+    • {{ t.number }} {{ t.name }} ({{ t.type }}): {{ t.departure }} → {{ t.arrival }} ({{ t.distance_km }} km, दिवस: {{ t.runs_on }})
     {% endfor %}
 
 trains_between_empty:
