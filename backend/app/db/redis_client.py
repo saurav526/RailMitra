@@ -1,5 +1,7 @@
 """Async Redis client with connection pooling and graceful degradation."""
 
+import time
+
 from redis.asyncio import ConnectionPool, Redis
 
 from app.config import get_settings
@@ -9,6 +11,33 @@ logger = get_logger(__name__)
 
 _redis_pool: ConnectionPool | None = None
 _redis_client: Redis | None = None
+_redis_down_until: float = 0.0
+_REDIS_COOLDOWN_SECONDS: float = 30.0
+
+
+def is_redis_available() -> bool:
+    """Return False while in cooldown after a Redis connection failure."""
+    return time.monotonic() >= _redis_down_until
+
+
+def mark_redis_unavailable(exc: Exception | None = None) -> None:
+    """Enter cooldown so requests skip repeated DNS/TCP timeouts when Redis is down."""
+    global _redis_down_until
+    now = time.monotonic()
+    first_trip = now >= _redis_down_until
+    _redis_down_until = now + _REDIS_COOLDOWN_SECONDS
+    if first_trip and exc is not None:
+        logger.warning(
+            "Redis unavailable (%s); using in-memory fallback for %.0fs.",
+            exc,
+            _REDIS_COOLDOWN_SECONDS,
+        )
+
+
+def reset_redis_availability() -> None:
+    """Clear the Redis cooldown (e.g. after a successful ping or in tests)."""
+    global _redis_down_until
+    _redis_down_until = 0.0
 
 
 def get_redis_client() -> Redis:
@@ -44,7 +73,10 @@ async def check_redis_connection() -> bool:
     """Return True if Redis responds to PING."""
     try:
         client = get_redis_client()
-        return bool(await client.ping())
+        ok = bool(await client.ping())
+        if ok:
+            reset_redis_availability()
+        return ok
     except Exception as exc:
-        logger.warning("Redis ping failed: %s", exc)
+        mark_redis_unavailable(exc)
         return False
