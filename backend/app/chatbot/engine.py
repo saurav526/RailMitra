@@ -2,7 +2,6 @@
 
 import re
 import time
-import time
 from typing import Any
 
 from sqlalchemy.ext.asyncio import AsyncSession
@@ -50,7 +49,7 @@ from app.utils.pii import scrub_pii
 logger = get_logger(__name__)
 
 _CATALOG_CACHE: dict[str, tuple[float, EntityCatalog]] = {}
-_CATALOG_TTL_SECONDS = 120.0
+_CATALOG_TTL_SECONDS = 3600.0
 
 
 async def _get_cached_catalog(db: AsyncSession) -> EntityCatalog:
