@@ -22,6 +22,19 @@ def get_train_start_date(stop_date: date, day_offset: int) -> date:
     return stop_date - timedelta(days=day_offset)
 
 
+_WEEKDAY_SHORT = ("Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun")
+
+
+def format_runs_on(runs_on: str) -> str:
+    """Format a 7-char Mon-Sun bitmask into 'Daily' or 'Mon, Wed, Fri'."""
+    if not runs_on or len(runs_on) != 7:
+        return "Daily"
+    if runs_on == "1111111":
+        return "Daily"
+    days = [_WEEKDAY_SHORT[i] for i, flag in enumerate(runs_on) if flag == "1"]
+    return ", ".join(days) if days else "None"
+
+
 def runs_on_date(runs_on: str, start_date: date) -> bool:
     """Return True if a train with 7-char Mon-Sun bitmask `runs_on` starts on `start_date`."""
     if len(runs_on) != 7:
