@@ -19,8 +19,8 @@ _DATE_MONTH_RE = re.compile(
     r"\b(\d{1,2})\s+(jan|feb|mar|apr|may|jun|jul|aug|sep|sept|oct|nov|dec)[a-z]*\b",
     re.I,
 )
-_NEXT_WEEKDAY_RE = re.compile(
-    r"\bnext\s+(monday|tuesday|wednesday|thursday|friday|saturday|sunday)\b",
+_WEEKDAY_RE = re.compile(
+    r"\b(?:(next|this|on|every)\s+)?(monday|tuesday|wednesday|thursday|friday|saturday|sunday)\b",
     re.I,
 )
 
@@ -222,13 +222,14 @@ def extract_date(text: str, ref_now: datetime | None = None) -> tuple[date | Non
             return today + timedelta(days=1), "kal (tomorrow)", False
         return None, "कल" if "कल" in norm else "kal", True
 
-    m_next = _NEXT_WEEKDAY_RE.search(lower)
-    if m_next:
-        target_wd = _WEEKDAY_MAP[m_next.group(1).lower()]
+    m_wd = _WEEKDAY_RE.search(lower)
+    if m_wd:
+        prefix_kw = (m_wd.group(1) or "").lower()
+        target_wd = _WEEKDAY_MAP[m_wd.group(2).lower()]
         days_ahead = (target_wd - today.weekday()) % 7
-        if days_ahead == 0:
+        if prefix_kw == "next" and days_ahead == 0:
             days_ahead = 7
-        return today + timedelta(days=days_ahead), m_next.group(0), False
+        return today + timedelta(days=days_ahead), m_wd.group(0), False
 
     m_mon = _DATE_MONTH_RE.search(lower)
     if m_mon:
@@ -341,6 +342,8 @@ def _assign_station_roles(
     ):
         return station_hits[0][1], station_hits[1][1], None
 
+    # Pass 1: assign stations with explicit directional/location cues first
+    unassigned: list[str] = []
     for pos, code, span, _ in station_hits:
         prefix = lower[max(0, pos - 24) : pos]
         suffix = lower[pos + len(span) : pos + len(span) + 20]
@@ -356,7 +359,12 @@ def _assign_station_roles(
             s in suffix for s in (" पर", " में", " मध्ये", " ला")
         ):
             at_stn = code
-        elif len(station_hits) == 1:
+        else:
+            unassigned.append(code)
+
+    # Pass 2: assign remaining stations to open slots without overwriting explicit cues
+    for code in unassigned:
+        if len(station_hits) == 1:
             at_stn = code
         elif from_stn is None:
             from_stn = code
