@@ -6,6 +6,7 @@ from app.chatbot.dialogue.state_manager import DialogueState
 from app.chatbot.handlers.base import BaseHandler, BotReply, HandlerContext
 from app.chatbot.nlu.entity_extractor import ExtractedEntities
 from app.services.train_service import get_train_route
+from app.utils.time_utils import format_runs_on
 
 
 def _fmt_time(t: time | None) -> str:
@@ -46,6 +47,7 @@ class TrainScheduleHandler(BaseHandler):
             template_vars={
                 "train_no": route.train.number,
                 "train_name": route.train.name,
+                "runs_on": format_runs_on(route.train.runs_on),
                 "total_stops": len(route.stops),
                 "stops": stops,
                 "has_more": len(route.stops) > 8,
