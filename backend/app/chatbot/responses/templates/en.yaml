@@ -77,7 +77,14 @@ trains_between_found:
   - >
     Found {{ total_count }} direct {{ 'train' if total_count == 1 else 'trains' }} from {{ from_code }} to {{ to_code }} ({{ date_str }}):
     {% for t in trains %}
-    • {{ t.number }} {{ t.name }} ({{ t.type }}): {{ t.departure }} → {{ t.arrival }} ({{ t.distance_km }} km)
+    • {{ t.number }} {{ t.name }} ({{ t.type }}): {{ t.departure }} → {{ t.arrival }} ({{ t.distance_km }} km, Runs: {{ t.runs_on }})
+    {% endfor %}
+
+trains_between_other_days:
+  - >
+    No direct trains from {{ from_code }} to {{ to_code }} on {{ date_str }}, but {{ total_count }} {{ 'train runs' if total_count == 1 else 'trains run' }} on other days of the week:
+    {% for t in trains %}
+    • {{ t.number }} {{ t.name }} ({{ t.type }}): {{ t.departure }} → {{ t.arrival }} ({{ t.distance_km }} km, Runs: {{ t.runs_on }})
     {% endfor %}
 
 trains_between_empty:
@@ -85,7 +92,7 @@ trains_between_empty:
 
 train_schedule:
   - >
-    Schedule for {{ train_no }} {{ train_name }} ({{ total_stops }} stops):
+    Schedule for {{ train_no }} {{ train_name }} (Runs: {{ runs_on }}, {{ total_stops }} stops):
     {% for s in stops %}
     {{ loop.index }}. {{ s.name }} ({{ s.code }}) — Arr {{ s.arr }}, Dep {{ s.dep }} (Day {{ s.day }})
     {% endfor %}
