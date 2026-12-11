@@ -138,10 +138,16 @@ def resolve_slots(
             if _FOLLOWUP_TRAIN_RE.search(text) or state.last_train:
                 entities.train_number = state.last_train
 
-    if active_intent == "trains_between":
-        if entities.from_station is None and state.last_from_station and entities.travel_date:
+    if (
+        active_intent == "trains_between"
+        and entities.travel_date is not None
+        and entities.from_station is None
+        and entities.to_station is None
+        and entities.at_station is None
+    ):
+        if state.last_from_station:
             entities.from_station = state.last_from_station
-        if entities.to_station is None and state.last_to_station and entities.travel_date:
+        if state.last_to_station:
             entities.to_station = state.last_to_station
 
     # 5. Ambiguous train name -> ask user to pick
