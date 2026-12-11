@@ -11,9 +11,11 @@ from sqlalchemy.orm import selectinload
 from app.config import get_settings
 from app.db.session import get_session_maker
 from app.models.route import Route
+from app.models.station import Station
 from app.models.train import Train
 from app.providers.base import LiveDataProvider, ProviderUnavailable, TrainNotFound
 from app.schemas.train import RunningStatusDetail, StationEvent, StationRef
+from app.utils.geo import haversine_km
 from app.utils.logger import get_logger
 from app.utils.time_utils import IST, now_ist, resolve_running_start_date, runs_on_date, to_ist_datetime
 
@@ -117,9 +119,15 @@ class MockLiveDataProvider(LiveDataProvider):
                 .where(Train.number == train_no)
             )
             train = await session.scalar(stmt)
-            if train is None or not train.route_stops:
+            if train is None:
                 return None
-            return _orm_to_spec(train)
+            if train.route_stops:
+                return _orm_to_spec(train)
+            if not (train.source_code and train.destination_code):
+                return None
+            src = await session.get(Station, train.source_code)
+            dst = await session.get(Station, train.destination_code)
+            return _synthesize_spec(train, src, dst)
 
     async def _load_all_trains_from_db(self) -> list[MockTrainSpec]:
         session_maker = get_session_maker()
@@ -397,6 +405,58 @@ def _orm_to_spec(train: Train) -> MockTrainSpec:
             default_platform=r.default_platform,
         )
         for r in ordered
+    ]
+    return MockTrainSpec(
+        number=train.number,
+        name=train.name,
+        runs_on=train.runs_on,
+        stops=stops,
+    )
+
+
+def _synthesize_spec(
+    train: Train, src: Station | None, dst: Station | None
+) -> MockTrainSpec:
+    """Build a 2-stop origin->destination spec when detailed route rows are absent."""
+    dist_km = 400.0
+    if (
+        src is not None
+        and dst is not None
+        and src.latitude is not None
+        and src.longitude is not None
+        and dst.latitude is not None
+        and dst.longitude is not None
+    ):
+        dist_km = max(50.0, round(haversine_km(src.latitude, src.longitude, dst.latitude, dst.longitude) * 1.15, 1))
+    speed = train.avg_speed_kmph or 65.0
+    duration_min = max(60, int(round((dist_km / speed) * 60)))
+    dep_hour = 6 + (_seed_int(f"dep:{train.number}") % 12)
+    dep_dt = datetime(2026, 1, 1, dep_hour, 0)
+    arr_dt = dep_dt + timedelta(minutes=duration_min)
+    day_offset = (arr_dt.date() - dep_dt.date()).days
+    stops = [
+        MockStopSpec(
+            stop_sequence=1,
+            station_code=train.source_code,
+            station_name=src.name if src else train.source_code,
+            arrival_time=None,
+            departure_time=dep_dt.time(),
+            day_offset=0,
+            distance_km=0.0,
+            halt_minutes=0,
+            default_platform="1",
+        ),
+        MockStopSpec(
+            stop_sequence=2,
+            station_code=train.destination_code,
+            station_name=dst.name if dst else train.destination_code,
+            arrival_time=arr_dt.time(),
+            departure_time=None,
+            day_offset=day_offset,
+            distance_km=dist_km,
+            halt_minutes=0,
+            default_platform="1",
+        ),
     ]
     return MockTrainSpec(
         number=train.number,
