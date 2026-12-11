@@ -78,7 +78,14 @@ trains_between_found:
   - >
     {{ from_code }} से {{ to_code }} ({{ date_str }}) के लिए {{ total_count }} सीधी ट्रेनें मिलीं:
     {% for t in trains %}
-    • {{ t.number }} {{ t.name }} ({{ t.type }}): {{ t.departure }} → {{ t.arrival }} ({{ t.distance_km }} km)
+    • {{ t.number }} {{ t.name }} ({{ t.type }}): {{ t.departure }} → {{ t.arrival }} ({{ t.distance_km }} km, दिन: {{ t.runs_on }})
+    {% endfor %}
+
+trains_between_other_days:
+  - >
+    {{ from_code }} से {{ to_code }} के लिए {{ date_str }} को कोई सीधी ट्रेन नहीं है, लेकिन सप्ताह के अन्य दिनों में {{ total_count }} ट्रेनें चलती हैं:
+    {% for t in trains %}
+    • {{ t.number }} {{ t.name }} ({{ t.type }}): {{ t.departure }} → {{ t.arrival }} ({{ t.distance_km }} km, दिन: {{ t.runs_on }})
     {% endfor %}
 
 trains_between_empty:
