@@ -327,7 +327,14 @@ class MockLiveDataProvider(LiveDataProvider):
                 covered_km = last_stop.distance_km
 
         remaining_km = round(max(0.0, total_distance - covered_km), 2)
-        progress = round((covered_km / total_distance) * 100.0, 2) if total_distance > 0 else 0.0
+        if total_distance > 0:
+            progress = round((covered_km / total_distance) * 100.0, 2)
+        elif status == "terminated":
+            progress = 100.0
+        elif status == "running" and len(stops) > 1:
+            progress = round((max(0, last_departed_idx) / (len(stops) - 1)) * 100.0, 2)
+        else:
+            progress = 0.0
 
         next_stn_ref: StationRef | None = None
         next_eta: datetime | None = None
