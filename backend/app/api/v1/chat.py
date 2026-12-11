@@ -80,12 +80,17 @@ async def _get_optional_db(request: Request):
                 return
         yield await res if inspect.isawaitable(res) else res
         return
+    session = None
     try:
         maker = get_session_maker()
-        async with maker() as session:
-            yield session
+        session = maker()
     except Exception:
+        session = None
+    if session is None:
         yield None
+        return
+    async with session:
+        yield session
 
 
 @router.post("", response_model=ChatReply, summary="Send a message to RailMitra")
