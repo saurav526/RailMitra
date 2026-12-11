@@ -72,7 +72,14 @@ trains_between_found:
   - >
     {{ from_code }} se {{ to_code }} ({{ date_str }}) ke liye {{ total_count }} direct trains mili hain:
     {% for t in trains %}
-    • {{ t.number }} {{ t.name }} ({{ t.type }}): {{ t.departure }} → {{ t.arrival }} ({{ t.distance_km }} km)
+    • {{ t.number }} {{ t.name }} ({{ t.type }}): {{ t.departure }} → {{ t.arrival }} ({{ t.distance_km }} km, Runs: {{ t.runs_on }})
+    {% endfor %}
+
+trains_between_other_days:
+  - >
+    {{ from_code }} se {{ to_code }} ke liye {{ date_str }} ko koi direct train nahi hai, par week ke baaki dino mein {{ total_count }} trains chalti hain:
+    {% for t in trains %}
+    • {{ t.number }} {{ t.name }} ({{ t.type }}): {{ t.departure }} → {{ t.arrival }} ({{ t.distance_km }} km, Runs: {{ t.runs_on }})
     {% endfor %}
 
 trains_between_empty:
