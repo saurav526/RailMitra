@@ -30,5 +30,12 @@ trains_between_found:
   - >
     {{ from_code }} te {{ to_code }} ({{ date_str }}) sathi {{ total_count }} gadya sapadlya:
     {% for t in trains %}
-    • {{ t.number }} {{ t.name }} ({{ t.type }}): {{ t.departure }} → {{ t.arrival }}
+    • {{ t.number }} {{ t.name }} ({{ t.type }}): {{ t.departure }} → {{ t.arrival }} (Runs: {{ t.runs_on }})
+    {% endfor %}
+
+trains_between_other_days:
+  - >
+    {{ from_code }} te {{ to_code }} sathi {{ date_str }} la thhet gadi nahi, pan aathavdyachya itar divashi {{ total_count }} gadya dhavtat:
+    {% for t in trains %}
+    • {{ t.number }} {{ t.name }} ({{ t.type }}): {{ t.departure }} → {{ t.arrival }} (Runs: {{ t.runs_on }})
     {% endfor %}
